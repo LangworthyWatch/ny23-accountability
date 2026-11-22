@@ -1,4 +1,4 @@
-# DRAFT Nov 22, 2026 (entry 2026-11-19-nyiso-shortfall-gas-ban, MISSING CONTEXT)
+# SUPERSEDED by nyiso_gas_ban_post_v2.md; draft Nov 22, 2026 (entry 2026-11-19-nyiso-shortfall-gas-ban, MISSING CONTEXT)
 # Card: nyiso_gas_ban_card.png (create_nyiso_gas_ban_card.py, v2 template B)
 
 New York's grid operator warned of a power shortfall, and Rep. Langworthy says it is "exactly" what he predicted about the state's gas ban. The report never mentions that law, and the law is already on hold.
