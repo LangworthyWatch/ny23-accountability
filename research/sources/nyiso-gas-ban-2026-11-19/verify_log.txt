@@ -1,0 +1,14 @@
+200 OK 52938 https://web.archive.org/web/20261119212542/https://langworthy.house.gov/media/press-releases/congressman-langworthy-calls-governor-hochul-permanently-suspend-and-repeal
+200 OK 153302 https://web.archive.org/web/20261119212716/https://www.nyiso.com/-/press-release-nyiso-report-identifies-first-ever-statewide-resource-deficiency
+NOSNAP 2026-11-19T21:28:46Z 429  https://www.nyiso.com/documents/20142/2248793/2026RNA-Report-Final.pdf
+200 OK 206838 https://web.archive.org/web/20261119213002/https://www.nyiso.com/documents/d/guest/2026-rna-fact-sheet-final
+200 OK 321494 https://web.archive.org/web/20261119213124/https://dos.ny.gov/system/files/documents/2026/07/decision-mulhern-gas-v.-mosley-2d-cir.pdf
+200 CHECK 37248 https://web.archive.org/web/20261119213248/https://www.publichealthlawcenter.org/litigation-tracker/mulhern-gas-co-v-mosley-2023
+200 OK 101327 https://web.archive.org/web/20261119213421/https://spectrumlocalnews.com/nys/central-ny/politics/2025/11/12/new-york-agrees-to-delay-all-electric-buildings-mandate
+000 CHECK 101327 https://web.archive.org/web/20261119213552/https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3699.xml
+200 OK 58795 https://web.archive.org/web/20261119213716/https://langworthy.house.gov/media/press-releases/congressman-nick-langworthy-introduces-energy-choice-act-end-blue-state-wars
+NOSNAP 2026-11-19T21:38:53Z 520  https://www.news10.com/news/ny-capitol-news/new-york-energy-policy-debate/
+NOSNAP done
+2026-11-19T21:41:21Z VERIFIED-ON-RECHECK publichealthlawcenter and BILLSTATUS-119hr3699 (gzip decode)
+200 OK same-as-retained https://web.archive.org/web/20261119165438/https://www.nyiso.com/documents/20142/2248793/2026RNA-Report-Final.pdf
+200 OK 911560 https://web.archive.org/web/20251115014505/https://www.news10.com/news/ny-capitol-news/new-york-energy-policy-debate/

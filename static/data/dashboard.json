@@ -1,9 +1,9 @@
 {
-  "generated": "2026-11-20",
-  "total": 190,
+  "generated": "2026-11-22",
+  "total": 191,
   "top_verdict": "MISSING CONTEXT",
   "verdicts": {
-    "MISSING CONTEXT": 67,
+    "MISSING CONTEXT": 68,
     "MISLEADING": 40,
     "DOCUMENTED PATTERN": 36,
     "CONTRADICTION": 13,
@@ -19,23 +19,23 @@
   "verdicts_normalized": [
     {
       "label": "MISSING CONTEXT",
-      "count": 67,
-      "pct": 35.3
+      "count": 68,
+      "pct": 35.6
     },
     {
       "label": "MISLEADING",
       "count": 40,
-      "pct": 21.1
+      "pct": 20.9
     },
     {
       "label": "DOCUMENTED PATTERN",
       "count": 36,
-      "pct": 18.9
+      "pct": 18.8
     },
     {
       "label": "CONTRADICTION",
       "count": 14,
-      "pct": 7.4
+      "pct": 7.3
     },
     {
       "label": "MOSTLY TRUE",
@@ -45,7 +45,7 @@
     {
       "label": "FALSE",
       "count": 10,
-      "pct": 5.3
+      "pct": 5.2
     },
     {
       "label": "FALSE ATTRIBUTION",
@@ -75,7 +75,7 @@
     "Campaign Finance": 13,
     "Immigration": 10,
     "Other": 10,
-    "Energy": 7,
+    "Energy": 8,
     "Local Impact": 7,
     "Credit-Claiming": 6,
     "Agriculture": 6,
@@ -125,9 +125,16 @@
     "2026-08": 8,
     "2026-09": 13,
     "2026-10": 16,
-    "2026-11": 7
+    "2026-11": 8
   },
   "entries": [
+    {
+      "title": "He Says the Grid Operator's Shortfall Warning Is 'Exactly' What He Predicted About the Gas Ban. The Report Never Mentions That Law, Which Is Already on Hold.",
+      "date": "2026-11-19",
+      "verdict": "MISSING CONTEXT",
+      "topic": "Energy",
+      "url": "/fact-checks/2026-11-19-nyiso-shortfall-gas-ban/"
+    },
     {
       "title": "He Blamed Gov. Hochul for a Rikers Island Release. Rikers Is a City Jail, Its Detainer Rules Are City Law, and the State Law She Signed Leaves Local Jails Out.",
       "date": "2026-11-19",
