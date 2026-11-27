@@ -63,8 +63,8 @@ def main():
             pages += 1
             src = os.path.join(root, name)
             html = open(src, encoding="utf-8", errors="ignore").read()
-            for m in re.finditer(r"<del>(.{0,80}?)</del>", html):
-                struck.append(("/" + os.path.relpath(src, public).replace("index.html", ""), m.group(1)))
+            for m in re.finditer(r"<del>(.*?)</del>", html, re.S):
+                struck.append(("/" + os.path.relpath(src, public).replace("index.html", ""), m.group(1)[:80]))
             for url in set(HREF_RE.findall(html)):
                 if url.startswith(SKIP_PREFIXES) or "," in url:  # "," = regex flags in inline JS, not a path
                     continue
