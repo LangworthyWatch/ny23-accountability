@@ -35,7 +35,7 @@ Context: House Energy and Commerce and Ways and Means Committees joint hearings 
 ### Vote 1: OBBB (H.R. 1) — May 22, 2025: **YES**
 
 - Did NOT extend enhanced ACA premium tax credits
-- Cut $911 billion from Medicaid over 10 years
+- In the final form he also voted for on July 3, 2025, cut federal Medicaid spending by $911 billion over 10 years (KFF, from CBO's score of the enacted law)
 - Eliminated automatic reenrollment for subsidized enrollees
 - Enhanced premium tax credits expired December 31, 2025
 
@@ -190,4 +190,6 @@ Meanwhile, Erie County Medical Center laid off 150 employees citing "inadequate 
 
 **Note:** This entry documents publicly available information from congressional records, committee hearings, CBO reports, and news coverage. Readers may draw their own conclusions.
 
-*Last updated: February 4, 2026*
+**Correction (November 27, 2026):** This entry listed a $911 billion Medicaid cut under his May 22, 2025 vote on the House-passed bill. The $911 billion figure is KFF's estimate for the law as enacted, which he voted for on July 3, 2025. The line now says so.
+
+*Last updated: November 27, 2026*

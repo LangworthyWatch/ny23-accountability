@@ -71,7 +71,7 @@ On July 3, 2025, Langworthy voted for H.R. 1, which cuts Medicaid by $840 billio
 1. [Langworthy Floor Remarks in Support of H.R. 1](https://langworthy.house.gov/media/press-releases/congressman-nick-langworthy-gives-remarks-house-floor-support-one-big) — langworthy.house.gov — archive pending
 2. [Roll Call 190, July 3, 2025](https://clerk.house.gov/Votes/2025190) — clerk.house.gov — archive pending
 3. [CBO: Medicaid Provisions in H.R. 1](https://www.cbo.gov/publication/61510) — cbo.gov — archive pending
-4. [CBO: Estimated Budgetary Effects of H.R. 1](https://www.cbo.gov/publication/61461) — cbo.gov — archive pending
+4. [CBO: Estimated Budgetary Effects of H.R. 1, as passed by the House](https://www.cbo.gov/publication/61461) (June 4, 2025) — cbo.gov — archive pending
 5. [AAPD: "This Is A Devastating Day for Disabled Americans"](https://www.aapd.com/aapd-responds-reconciliation-passage/) — aapd.com — archive pending
 6. [ProPublica: Trump SSI Rule Change Targets Disabled Adults Who Live With Families](https://www.propublica.org/article/trump-social-security-ssi-disability-benefits-cuts-parents-children) — propublica.org — archive pending
 7. [CNN: Trump administration aims to penalize disabled adults who live with their families](https://www.cnn.com/2026/04/30/health/disabled-adults-trump-administration-propublica) — cnn.com — archive pending

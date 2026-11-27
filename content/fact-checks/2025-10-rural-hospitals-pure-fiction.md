@@ -105,13 +105,13 @@ Closing inpatient services while adding diagnostic imaging represents an **alter
 
 ### OBBBA Impact
 
-**CBO Scoring of H.R. 1 (One Big Beautiful Bill Act):**
+**Estimates of H.R. 1 as enacted (One Big Beautiful Bill Act):**
 
-| Category | 10-Year Impact |
-|----------|---------------|
-| Medicaid/CHIP cuts | **$1.02 trillion** |
-| Dually eligible losing Medicaid | **1.3 million** people |
-| Rural Medicaid spending decline | **$137 billion** |
+| Category | 10-Year Impact | Source |
+|----------|---------------|--------|
+| Federal Medicaid spending reduction | **$911 billion** | KFF, from CBO's score of the enacted law |
+| Dually eligible losing Medicaid | **1.3 million** people | CBO |
+| Rural Medicaid spending decline | **$137 billion** | KFF |
 
 **Healthcare Association of New York State projects:**
 - **$8 billion** in cuts to New York hospitals
@@ -185,7 +185,8 @@ Whether individual hospitals close depends on multiple variables, but the fiscal
 * Becker's Hospital Review: ["25 States at Most Risk of Rural Hospital Closures"](https://www.beckershospitalreview.com/finance/25-states-at-most-risk-of-rural-hospital-closures/) (August 2025)
 * KFF: ["How Might Federal Medicaid Cuts Affect Rural Areas?"](https://www.kff.org/medicaid/how-might-federal-medicaid-cuts-in-the-enacted-reconciliation-package-affect-rural-areas/) (2025)
 * FactCheck.org: ["Rural Health Fund Falls Short of Estimated Medicaid Cuts"](https://www.factcheck.org/2025/09/rural-health-fund-falls-short-of-estimated-medicaid-cuts/) (September 2025)
-* CBO: [H.R. 1 (One Big Beautiful Bill Act) scoring](https://www.cbo.gov/publication/61461)
+* CBO: [Estimated Budgetary Effects of Public Law 119-21 (enacted law)](https://www.cbo.gov/publication/61570), July 21, 2025
+* KFF: [Allocating CBO's Estimates of Federal Medicaid Spending Reductions Across the States: Enacted Reconciliation Package](https://www.kff.org/medicaid/allocating-cbos-estimates-of-federal-medicaid-spending-reductions-across-the-states-enacted-reconciliation-package/)
 * Related: [Medicaid Coverage Cuts](/fact-checks/2025-05-medicaid-coverage-cuts/)
 * Related: [Rural Hospitals: Praising Temporary Fix](/fact-checks/2025-11-rural-hospitals-medicaid/)
 
@@ -193,4 +194,6 @@ Whether individual hospitals close depends on multiple variables, but the fiscal
 
 **Note:** This entry documents publicly available information from official reports and news sources. Readers may draw their own conclusions.
 
-*Last updated: February 9, 2026*
+**Correction (November 27, 2026):** This entry's table was labeled "CBO Scoring of H.R. 1" and listed "Medicaid/CHIP cuts: $1.02 trillion." That figure matches neither CBO's score of the House-passed bill (publication 61461) nor its score of the enacted law (publication 61570), and the $137 billion rural figure is KFF's, not CBO's. The table now gives KFF's $911 billion federal Medicaid reduction, derived from CBO's enacted-law score, and names the source of each row.
+
+*Last updated: November 27, 2026*

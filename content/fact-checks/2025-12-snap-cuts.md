@@ -5,8 +5,8 @@ draft: false
 topic: "Food Assistance / Healthcare"
 claim_date: "2025"
 source: "WGRZ Debate, Press Statements"
-source_url: "https://www.cbo.gov/publication/61461"
-archived_url: "https://web.archive.org/web/20260502001948/https://www.cbo.gov/publication/61461"
+source_url: "https://www.cbo.gov/publication/61570"
+archived_url: "https://web.archive.org/web/20261116120316/https://www.cbo.gov/publication/61570"
 verdict: "FALSE"
 tags: ["food-assistance", "snap", "healthcare", "rural-impact", "steuben-county", "obbba", "work-requirements"]
 counties: ["steuben", "allegany", "cattaraugus", "chautauqua", "chemung"]
@@ -33,7 +33,7 @@ Langworthy has repeatedly defended the One Big Beautiful Bill Act (H.R. 1) again
 
 ### The $186 Billion Reduction
 
-**Congressional Budget Office Analysis (May 2025):**
+**Congressional Budget Office Analysis (enacted law, July 21, 2025):**
 
 The CBO estimates H.R. 1 would reduce SNAP spending by approximately **$186 billion over 2026-2034** — roughly a **20% reduction** and the **largest cut to SNAP in nearly 30 years**. *(This is CBO's score of the enacted, Senate-amended law; an earlier House-passed version had been scored at a higher $295 billion before the Senate revised the SNAP provisions.)*
 
@@ -164,7 +164,8 @@ The county's own government has warned of devastating local impacts from legisla
 ## Sources
 
 **Congressional Budget Office:**
-- [CBO: Estimated Budgetary Effects of H.R. 1, One Big Beautiful Bill Act](https://www.cbo.gov/publication/61461) (May 2025)
+- [CBO: Estimated Budgetary Effects of Public Law 119-21 (enacted law)](https://www.cbo.gov/publication/61570) (July 21, 2025; archived: https://web.archive.org/web/20261116120316/https://www.cbo.gov/publication/61570)
+- [CBO: Estimated Budgetary Effects of H.R. 1, as passed by the House](https://www.cbo.gov/publication/61461) (June 4, 2025; the $295 billion House-passed SNAP figure)
 - [CBO: Distributional Effects of H.R. 1](https://www.cbo.gov/publication/61387)
 
 **Policy Analysis:**
@@ -199,4 +200,6 @@ The county's own government has warned of devastating local impacts from legisla
 
 **Note:** This entry documents publicly available information from congressional records, CBO analysis, and independent policy research. Readers may draw their own conclusions.
 
-*Last updated: February 9, 2026*
+**Citation correction (November 27, 2026):** This entry cited CBO publication 61461 for the enacted law. That publication scores the House-passed bill (June 4, 2025). The enacted law's score is publication 61570 (July 21, 2025), which puts SNAP reductions at about $186 billion over 2025-2034, the figure this entry uses. The citations now point to it. No figure changed.
+
+*Last updated: November 27, 2026*

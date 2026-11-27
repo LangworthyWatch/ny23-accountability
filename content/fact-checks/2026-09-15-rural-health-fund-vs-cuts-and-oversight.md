@@ -21,8 +21,7 @@ money: "we created the Rural Health Transformation Program" and it "delivers
 on that promise" (September 4); "this historic investment in rural health
 care providers means stronger hospitals" (September 10); "proud to have
 helped deliver $76.2 million... Now they'll have the resources" (September
-11). The fund is real. It is one line in a law he voted for that, by the
-Congressional Budget Office's accounting, cut federal Medicaid spending by
+11). The fund is real. It is one line in a law he voted for that, by estimates built on the Congressional Budget Office's score (KFF for Medicaid, the Committee for a Responsible Federal Budget for the rest), cut federal Medicaid spending by
 $911 billion, cut SNAP and related programs by $206 billion, spent
 $349 billion on defense and immigration enforcement, and cut taxes by $5.4
 trillion, a net revenue loss of $4.5 trillion after the law's own revenue
@@ -288,4 +287,6 @@ tariff projections are uncertain by CBO's own description. Rep. Langworthy's off
 been asked for comment as of this writing; any response will be published
 in full.
 
-*Last updated: October 19, 2026 (sixth post added)*
+**Correction (November 27, 2026):** The summary paragraph credited the $911 billion Medicaid and $206 billion SNAP-and-related figures to "the Congressional Budget Office's accounting." They are KFF's and CRFB's figures, built on CBO's score, as the entry's table already said. The paragraph now matches the table.
+
+*Last updated: November 27, 2026 (attribution correction). Previously updated October 19, 2026 (sixth post added).*

@@ -5,8 +5,8 @@ draft: false
 topic: "Local Impact / Rural"
 claim_date: "2025"
 source: "CBO Analysis, County Government Records, Local News"
-source_url: "https://www.cbo.gov/publication/61461"
-archived_url: ""
+source_url: "https://www.cbo.gov/publication/61570"
+archived_url: "https://web.archive.org/web/20261116120316/https://www.cbo.gov/publication/61570"
 verdict: "FALSE"
 tags: ["food-assistance", "snap", "rural-impact", "steuben-county", "obbba", "work-requirements"]
 counties: ["steuben", "allegany", "cattaraugus", "chautauqua", "chemung"]
@@ -109,7 +109,7 @@ If the government spends $186 billion less on food assistance over 2026–2034, 
 
 ## Sources
 
-* CBO: ["Budgetary Effects of H.R. 1, One Big Beautiful Bill Act" (enacted-bill score)](https://www.cbo.gov/publication/61461)
+* CBO: ["Estimated Budgetary Effects of Public Law 119-21" (enacted law, July 21, 2025)](https://www.cbo.gov/publication/61570) (archived: https://web.archive.org/web/20261116120316/https://www.cbo.gov/publication/61570)
 * Urban Institute: ["SNAP Work Requirements Analysis"](https://www.urban.org/) (2025)
 * Center on Budget and Policy Priorities: ["House Reconciliation Bill Would Cut SNAP for Millions"](https://www.cbpp.org/) (2025)
 * Steuben County HHS Committee: Jack Wheeler statement (August 7, 2025)
@@ -125,5 +125,7 @@ If the government spends $186 billion less on food assistance over 2026–2034, 
 **Note:** This summary draws entirely from the sourced analysis in the [full SNAP fact-check](/fact-checks/2025-12-snap-cuts/). All findings are based on CBO data, county government proceedings, and public records.
 
 **Correction (November 27, 2026):** An earlier version of this entry said the law extended SNAP work requirements "from ages 18-49." That was the range before 2023. When H.R. 1 became law in July 2025, the Fiscal Responsibility Act of 2023 (Pub. L. 118-5, sec. 311) already applied the time limit through age 54; H.R. 1 (Pub. L. 119-21, sec. 10102) raised the upper exemption to "over 65," so the range is now 18-64. The entry now says 18-54 to 18-64.
+
+**Citation correction (November 27, 2026):** This entry cited CBO publication 61461 for the enacted law. That publication scores the House-passed bill (June 4, 2025). The enacted law's score is publication 61570 (July 21, 2025), which puts SNAP reductions at about $186 billion over 2025-2034, the figure this entry uses. The citations now point to it. No figure changed.
 
 *Last updated: November 27, 2026*

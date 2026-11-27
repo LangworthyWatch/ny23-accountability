@@ -202,7 +202,7 @@ Nearly eight months before he championed the war, Langworthy voted **YES** on **
 | **Medicaid** | **$911 billion** | 10 years | [KFF](https://www.kff.org/medicaid/how-might-federal-medicaid-cuts-in-the-enacted-reconciliation-package-affect-rural-areas/) / CBO |
 | **Rural Medicaid (subset)** | **$137 billion** ($50B temporary offset) | 10 years | KFF |
 
-*Note on the Medicaid figure: $911 billion is the reduction in total federal Medicaid spending over ten years (KFF's allocation of CBO's score of the enacted law). Some analyses cite $840 billion for the Medicaid provisions alone, or $1.02 trillion including CHIP; this entry uses the broader federal-Medicaid figure, consistent with our [Medicaid coverage entry](/fact-checks/2025-05-medicaid-coverage-cuts/).*
+*Note on the Medicaid figure: $911 billion is the reduction in total federal Medicaid spending over ten years (KFF's allocation of CBO's score of the enacted law). Before accounting for overlaps between provisions, the same CBO line items sum to about $990 billion; this entry uses the broader federal-Medicaid figure, consistent with our [Medicaid coverage entry](/fact-checks/2025-05-medicaid-coverage-cuts/).*
 
 Langworthy has repeatedly described the SNAP reductions as nonexistent, stating "not a single dollar is cut from benefits" — a claim the CBO's $186 billion score contradicts, examined in [SNAP Benefits: Claiming 'Not a Single Dollar Cut'](/fact-checks/2025-12-snap-cuts/). The Medicaid coverage and rural-hospital consequences are documented in [Medicaid Coverage Cuts](/fact-checks/2025-05-medicaid-coverage-cuts/) and [Rural Hospitals "Pure Fiction"](/fact-checks/2025-10-rural-hospitals-pure-fiction/).
 
@@ -265,4 +265,6 @@ This fits a pattern documented elsewhere on this site: large federal expenditure
 
 **Note:** This entry documents publicly available information from Pentagon testimony, nonpartisan and academic economic analysis, the Congressional Budget Office, and the representative's own statements. War spending and domestic spending are separate budget streams; this entry compares fiscal priorities, not a direct transfer of funds. Readers may draw their own conclusions.
 
-*Last updated: September 17, 2026 (CBO cost letter; ceasefire and casualty figures updated).*
+**Correction (November 27, 2026):** The note on the Medicaid figure said some analyses cite "$1.02 trillion including CHIP." This site could not match that figure to either CBO score of the law and has removed it. The note now gives KFF's $990 billion pre-interaction total alongside the $911 billion figure the entry uses.
+
+*Last updated: November 27, 2026 (Medicaid note corrected). Previously updated September 17, 2026 (CBO cost letter; ceasefire and casualty figures updated).*

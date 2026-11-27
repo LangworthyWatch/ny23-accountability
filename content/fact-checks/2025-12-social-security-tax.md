@@ -184,7 +184,7 @@ And the same bill cuts $911 billion from Medicaid — which many low-income seni
 - SSA: [Income thresholds for benefit taxation](https://www.ssa.gov/benefits/retirement/planner/taxes.html)
 
 **Congressional Budget Office:**
-- CBO: ["Estimated Budgetary Effects of H.R. 1, the One Big Beautiful Bill Act"](https://www.cbo.gov/publication/61461) (May 2025)
+- CBO: ["Estimated Budgetary Effects of H.R. 1, the One Big Beautiful Bill Act"](https://www.cbo.gov/publication/61461) (score of the House-passed bill, June 4, 2025)
 - CBO: ["Distributional Effects of H.R. 1, the One Big Beautiful Bill Act"](https://www.cbo.gov/publication/61387)
 
 **Langworthy Statements:**

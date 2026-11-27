@@ -193,7 +193,7 @@ Langworthy has issued press releases "announcing" federal funding flowing into S
 
 **The record:**
 - Langworthy voted **Yes** on H.R. 1, which passed **218-214** on July 3, 2025
-- CBO estimates (enacted-bill score, pub 61461): **~$1.02 trillion** in Medicaid/CHIP spending reductions, **~$295 billion** in SNAP reductions over the 2026–2034 window
+- CBO's score of the law as enacted ([pub. 61570](https://www.cbo.gov/publication/61570), July 21, 2025) puts SNAP reductions at **about $186 billion** over 2025–2034; KFF, allocating CBO's estimates, puts the reduction in federal Medicaid spending at **$911 billion** over ten years ([KFF](https://www.kff.org/medicaid/allocating-cbos-estimates-of-federal-medicaid-spending-reductions-across-the-states-enacted-reconciliation-package/))
 - SNAP work requirements expanded from ages 18-54 to **ages 18-64**
 - Federal SNAP administrative cost share cut from **50% to 25%** starting FY2027
 - Governor Hochul's office projects **1.5 million New Yorkers** losing Medicaid, **300,000+ households** losing SNAP
@@ -264,7 +264,8 @@ The most consequential verified facts are not about credit-claiming but about po
 * USDA: [Water and Waste Disposal Loan and Grant Program](https://www.rd.usda.gov/programs-services/water-environmental-programs/water-waste-disposal-loan-grant-program)
 * [WSKG](https://wskg.org/): CAREERS Act reporting (Natalie Abruzzo); flood map reporting (September 2021)
 * Steuben County Legislature: April 28, 2025 Risk MAP resolution; October 30, 2025 SNAP/HEAP letter
-* CBO: [Budgetary Effects of H.R. 1 (enacted-bill score)](https://www.cbo.gov/publication/61461)
+* CBO: [Estimated Budgetary Effects of Public Law 119-21 (enacted law)](https://www.cbo.gov/publication/61570), July 21, 2025
+* KFF: [Allocating CBO's Estimates of Federal Medicaid Spending Reductions Across the States: Enacted Reconciliation Package](https://www.kff.org/medicaid/allocating-cbos-estimates-of-federal-medicaid-spending-reductions-across-the-states-enacted-reconciliation-package/), July 23, 2025
 * Related: [Infrastructure: Earmarks vs. Formula Grants](/fact-checks/2025-12-infrastructure-credit/)
 * Related: [FY2026 Appropriations: What Langworthy 'Secured' vs. What Was Bipartisan](/fact-checks/2026-02-11-fy2026-appropriations-credit/)
 * Related: [Steuben County Flooding](/fact-checks/2026-02-07-steuben-flooding-mitigation/)
@@ -278,5 +279,7 @@ The most consequential verified facts are not about credit-claiming but about po
 **Verdict label change (October 20, 2026):** This entry was published with the verdict "MISSING ATTRIBUTION," which is not one of the site's standard verdict labels. It now carries MISSING CONTEXT, the closest standard label: the entry finds the dollar figures largely accurate and the announcements' framing incomplete, because they leave out that the money moved through established agency processes in which he had no documented role. The findings are unchanged. The fact-checks index previously listed this entry as DOCUMENTED PATTERN; it now matches the entry.
 
 **Correction (November 27, 2026):** An earlier version of this entry said the law extended SNAP work requirements "from ages 18-49." That was the range before 2023. When H.R. 1 became law in July 2025, the Fiscal Responsibility Act of 2023 (Pub. L. 118-5, sec. 311) already applied the time limit through age 54; H.R. 1 (Pub. L. 119-21, sec. 10102) raised the upper exemption to "over 65," so the range is now 18-64. The entry now says 18-54 to 18-64.
+
+**Correction (November 27, 2026):** This entry cited CBO publication 61461 as the "enacted-bill score" and gave "~$1.02 trillion" in Medicaid/CHIP reductions and "~$295 billion" in SNAP reductions. Publication 61461 is CBO's June 4, 2025 score of the House-passed bill, where SNAP reductions were $295 billion. The enacted law's score is publication 61570: SNAP reductions of about $186 billion. The $1.02 trillion Medicaid figure matches neither CBO score; the entry now uses KFF's $911 billion, which KFF derives from CBO's enacted-law score.
 
 *Last updated: November 27, 2026*

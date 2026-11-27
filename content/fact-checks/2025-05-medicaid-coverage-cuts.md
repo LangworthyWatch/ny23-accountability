@@ -116,7 +116,7 @@ Langworthy's claim that "not a single person" among protected categories will lo
 
 * BTPM (Buffalo Toronto Public Media): ["Growing number of politicians, organizations speak out on proposed cuts"](https://www.btpm.org/local/2025-05-15/growing-number-of-politicians-organizations-speak-out-on-health-care-cuts) (May 15, 2025)
 * FingerLakes1.com: ["Langworthy defends GOP Medicaid bill"](https://www.fingerlakes1.com/2025/05/15/langworthy-defends-gop-medicaid-bill/) (May 15, 2025)
-* Congressional Budget Office: [OBBBA Coverage Estimates](https://www.cbo.gov/publication/61461) (July 2025)
+* Congressional Budget Office: [Estimated Budgetary Effects of Public Law 119-21 (enacted law)](https://www.cbo.gov/publication/61570) (July 21, 2025; archived: https://web.archive.org/web/20261116120316/https://www.cbo.gov/publication/61570). CBO's estimate of 10 million more uninsured under the enacted law is reported in [KFF's allocation brief](https://www.kff.org/medicaid/allocating-cbos-estimates-of-federal-medicaid-spending-reductions-across-the-states-enacted-reconciliation-package/) (archived: https://web.archive.org/web/20261127195915/https://www.kff.org/medicaid/allocating-cbos-estimates-of-federal-medicaid-spending-reductions-across-the-states-enacted-reconciliation-package/).
 * KFF: ["Allocating CBO's Estimates of Federal Medicaid Spending Reductions"](https://www.kff.org/medicaid/allocating-cbos-estimates-of-federal-medicaid-spending-reductions-across-the-states-enacted-reconciliation-package/) (2025)
 * Center on Budget and Policy Priorities: ["By the Numbers: Harmful Republican Megabill Will Take Health Coverage Away From Millions of People and Raise Families' Costs"](https://www.cbpp.org/research/health/by-the-numbers-harmful-republican-megabill-will-take-health-coverage-away-from) (2025) — projects roughly 15 million will lose coverage by 2034
 * Center on Budget and Policy Priorities: ["Rural Health Fund Will Do Little to Offset Harm"](https://www.cbpp.org/blog/rural-health-fund-will-do-little-to-offset-harm-to-rural-providers-in-republican-megabill) (2025) — rural provider impact
@@ -129,4 +129,6 @@ Langworthy's claim that "not a single person" among protected categories will lo
 
 **Note:** This entry documents publicly available information from official congressional records, CBO reports, and news reports. Readers may draw their own conclusions.
 
-*Last updated: February 9, 2026*
+**Citation correction (November 27, 2026):** This entry linked CBO publication 61461, dated "July 2025," for its coverage estimates. Publication 61461 is CBO's June 4, 2025 score of the House-passed bill. The citation now points to the enacted-law score and to KFF's report of CBO's 10 million uninsured estimate.
+
+*Last updated: November 27, 2026*
