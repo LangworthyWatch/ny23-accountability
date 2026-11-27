@@ -8,7 +8,7 @@ from lib.card_v2 import weekly_roundup
 weekly_roundup(
     week_label="November 14 to 27, 2026",
     rows=[("Rikers release", "City jail", "He blamed Gov. Hochul. Rikers is run by the city under city detainer law. FALSE ATTRIBUTION."),
-          ("Gas ban and the grid", "2033", "He says a shortfall is “at our front door.” The grid operator projects the first one in 2033. MISSING CONTEXT."),
+          ("Gas ban and the grid", "2033", "He says “the facts are at our front door.” The grid operator projects the first statewide shortfall in 2033. MISSING CONTEXT."),
           ("Air traffic control", "No bill", "In May 2025 he vowed to “lead the fight.” Since then: yes votes and one co-signed letter. MISSING CONTEXT.")],
     held_up=("IN HIS FAVOR", "4 of 4", "He voted on every House roll call this stretch. All four bills passed with at least 365 votes."),
     sources="Sources: House Clerk roll calls 324 to 327; NYISO 2026 Reliability Needs Assessment; NYC Admin. Code",
