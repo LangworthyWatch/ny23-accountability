@@ -52,6 +52,7 @@ def main():
         return 2
     redirects = load_redirects(public)
     broken = defaultdict(set)
+    struck = []  # pages rendering <del>: the site never uses strikethrough on purpose
     pages = 0
     for root, _, files in os.walk(public):
         if "/pagefind" in root:
@@ -62,14 +63,21 @@ def main():
             pages += 1
             src = os.path.join(root, name)
             html = open(src, encoding="utf-8", errors="ignore").read()
+            for m in re.finditer(r"<del>(.{0,80}?)</del>", html):
+                struck.append(("/" + os.path.relpath(src, public).replace("index.html", ""), m.group(1)))
             for url in set(HREF_RE.findall(html)):
                 if url.startswith(SKIP_PREFIXES) or "," in url:  # "," = regex flags in inline JS, not a path
                     continue
                 if not resolves(public, url, redirects):
                     broken[url].add("/" + os.path.relpath(src, public).replace("index.html", ""))
+    if struck:
+        # Two single tildes ("~$8 ... ~$40") render as strikethrough. Write "about" or escape as \\~.
+        print(f"check_built_links: {len(struck)} accidental strikethrough(s) (<del>), usually paired '~' in markdown:")
+        for page, txt in struck:
+            print(f"  {page}  <del>{txt}</del>")
     if not broken:
-        print(f"check_built_links: clean ({pages} pages scanned)")
-        return 0
+        print(f"check_built_links: clean ({pages} pages scanned)" if not struck else f"check_built_links: no broken links ({pages} pages scanned)")
+        return 1 if struck else 0
     print(f"check_built_links: {len(broken)} broken internal target(s) across {pages} pages")
     for url in sorted(broken):
         srcs = sorted(broken[url])
