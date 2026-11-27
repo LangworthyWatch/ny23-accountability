@@ -5,8 +5,8 @@ draft: false
 topic: "Local Impact / Rural"
 claim_date: "2025"
 source: "CBO Analysis, Fiscal Policy Institute, KFF, State Data"
-source_url: "https://www.cbo.gov/publication/61387"
-archived_url: "https://web.archive.org/web/20260402050000/https://www.cbo.gov/publication/61387"
+source_url: "https://www.cbo.gov/publication/61367"
+archived_url: "https://web.archive.org/web/20261111082155/https://www.cbo.gov/publication/61367"
 verdict: "FALSE"
 tags: ["healthcare", "medicaid", "rural-hospitals", "rural-impact", "obbba"]
 counties: ["chautauqua", "cattaraugus", "allegany", "chemung", "schuyler", "steuben", "erie"]
@@ -30,7 +30,7 @@ Langworthy says "not a single person" will lose coverage and calls closure warni
 
 ### 1. Coverage losses — including protected populations
 
-The CBO projects **10 million people** will lose health insurance by 2034 under the One Big Beautiful Bill Act. **7.5 million** will lose Medicaid specifically and become uninsured. This includes **1.3 million dually eligible** seniors and disabled people — the exact populations Langworthy says are protected.
+The CBO projects **10 million more people** without health insurance in 2034 under the One Big Beautiful Bill Act as enacted, **7.5 million** of them because of the Medicaid provisions. For the bill as passed by the House, CBO also projected that **1.3 million dually eligible** seniors and disabled people, the exact populations Langworthy says are protected, would lose Medicaid while keeping Medicare.
 
 The bill exempts these groups from work requirements. It does not exempt them from the eligibility verification changes, provider cuts, and administrative procedures that actually cause most coverage losses.
 
@@ -71,7 +71,7 @@ Hospitals are not just healthcare providers in rural NY-23. They are economic an
 
 | Langworthy's Claim | What the Data Shows |
 |---------------------|---------------------|
-| "Not a single person" will lose coverage | CBO: **10 million** lose insurance; **1.3 million** dually eligible lose Medicaid |
+| "Not a single person" will lose coverage | CBO: **10 million** more uninsured (enacted law); **1.3 million** dually eligible lose Medicaid but keep Medicare (House-passed bill) |
 | Hospital closures are "pure fiction" | NY is **#1 in the nation** for at-risk rural hospitals; 6 district hospitals at negative margins |
 | RHTP is "one of the largest federal investments" | RHTP replaces only **37%** of cuts; temporary vs. permanent |
 | Westfield is "expanding its mission" | Westfield **closed** its inpatient unit; patients transfer 30 miles to PA |
@@ -110,7 +110,8 @@ Langworthy's claim that no one will lose coverage and that closure warnings are 
 
 ## Sources
 
-* Congressional Budget Office: [OBBBA Coverage Estimates](https://www.cbo.gov/publication/61387) (July 2025)
+* Congressional Budget Office: [Distributional Effects of Public Law 119-21](https://www.cbo.gov/publication/61367) (August 11, 2025; archived: https://web.archive.org/web/20261111082155/https://www.cbo.gov/publication/61367), supplemental table of changes in the number of people without health insurance ([table archived](https://web.archive.org/web/20260925013747/https://www.cbo.gov/system/files/2025-08/61367-Uninsured-Data.xlsx))
+* Congressional Budget Office: [Information Concerning Medicaid-Related Provisions in Title IV of H.R. 1](https://www.cbo.gov/publication/61510) (June 24, 2025, House-passed bill; archived: https://web.archive.org/web/20260916180452/https://www.cbo.gov/publication/61510), source of the 1.3 million dually eligible figure
 * KFF: ["Allocating CBO's Estimates of Federal Medicaid Spending Reductions"](https://www.kff.org/medicaid/issue-brief/allocating-cbos-estimates-of-federal-medicaid-spending-reductions/) (2025); ["How Might Federal Medicaid Cuts Affect Rural Areas?"](https://www.kff.org/medicaid/issue-brief/how-might-federal-medicaid-cuts-affect-rural-areas/) (2025)
 * Fiscal Policy Institute: ["New York Hospitals will Close under the OBBBA"](https://fiscalpolicy.org/) (June 2025)
 * [Center for Healthcare Quality and Payment Reform: Rural Hospital Analysis](https://chqpr.org/rural-hospitals.html) (2025)
@@ -126,4 +127,6 @@ Langworthy's claim that no one will lose coverage and that closure warnings are 
 
 **Note:** This summary draws from multiple sourced fact-checks on Medicaid coverage and rural hospital impacts. All findings are based on CBO data, state agency analysis, and independent healthcare research.
 
-*Last updated: June 16, 2026 (corrected: KFF rural Medicaid figure $155B → $137B)*
+**Correction (November 27, 2026):** This summary said 7.5 million people "will lose Medicaid specifically and become uninsured" and that this "includes 1.3 million dually eligible" people. CBO's 7.5 million is the number uninsured in 2034 because of the enacted law's Medicaid provisions. The 1.3 million is CBO's estimate for the House-passed bill, and CBO says those people would keep Medicare, so they are not among the uninsured. The CBO link also pointed to publication 61387, a distributional analysis of the House-passed bill, labeled "OBBBA Coverage Estimates (July 2025)"; it now points to CBO's coverage table for the enacted law. The verdict is unchanged.
+
+*Last updated: November 27, 2026 (correction: coverage figures). Previously updated June 16, 2026 (corrected: KFF rural Medicaid figure $155B → $137B)*

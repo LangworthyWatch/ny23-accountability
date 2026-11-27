@@ -14,7 +14,7 @@ How do Rep. Langworthy's votes and positions affect his constituents in Western 
 ## Healthcare
 
 **Medicaid & Hospital Access**
-CBO projects 1.3M+ dually eligible (Medicare + Medicaid) people would lose Medicaid coverage. Eight Southern Tier hospitals identified at risk. ECMC laid off 150 workers in January 2026, citing inadequate Medicaid reimbursements.
+For the House-passed bill, CBO projected 1.3M dually eligible (Medicare + Medicaid) people would lose Medicaid coverage while keeping Medicare. Eight Southern Tier hospitals identified at risk. ECMC laid off 150 workers in January 2026, citing inadequate Medicaid reimbursements.
 → [Rural hospitals & Medicaid cuts](/fact-checks/2025-11-rural-hospitals-medicaid/) | [Medicaid coverage cuts](/fact-checks/2025-05-medicaid-coverage-cuts/) | [Steuben rural impact](/fact-checks/2026-02-08-steuben-rural-impact-summary/) | [Medicaid rural summary](/fact-checks/2026-02-09-medicaid-rural-impact-summary/)
 
 **ACA Premiums**

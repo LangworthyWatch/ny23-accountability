@@ -105,12 +105,12 @@ Closing inpatient services while adding diagnostic imaging represents an **alter
 
 ### OBBBA Impact
 
-**Estimates of H.R. 1 as enacted (One Big Beautiful Bill Act):**
+**Estimates of H.R. 1 (One Big Beautiful Bill Act):**
 
 | Category | 10-Year Impact | Source |
 |----------|---------------|--------|
 | Federal Medicaid spending reduction | **$911 billion** | KFF, from CBO's score of the enacted law |
-| Dually eligible losing Medicaid | **1.3 million** people | CBO |
+| Dually eligible losing Medicaid (they keep Medicare) | **1.3 million** people | CBO, House-passed bill |
 | Rural Medicaid spending decline | **$137 billion** | KFF |
 
 **Healthcare Association of New York State projects:**
@@ -194,6 +194,6 @@ Whether individual hospitals close depends on multiple variables, but the fiscal
 
 **Note:** This entry documents publicly available information from official reports and news sources. Readers may draw their own conclusions.
 
-**Correction (November 27, 2026):** This entry's table was labeled "CBO Scoring of H.R. 1" and listed "Medicaid/CHIP cuts: $1.02 trillion." That figure matches neither CBO's score of the House-passed bill (publication 61461) nor its score of the enacted law (publication 61570), and the $137 billion rural figure is KFF's, not CBO's. The table now gives KFF's $911 billion federal Medicaid reduction, derived from CBO's enacted-law score, and names the source of each row.
+**Correction (November 27, 2026):** This entry's table was labeled "CBO Scoring of H.R. 1" and listed "Medicaid/CHIP cuts: $1.02 trillion." That figure matches neither CBO's score of the House-passed bill (publication 61461) nor its score of the enacted law (publication 61570), and the $137 billion rural figure is KFF's, not CBO's. The table now gives KFF's $911 billion federal Medicaid reduction, derived from CBO's enacted-law score, and names the source of each row. A same-day revision of that table labeled the 1.3 million dually eligible figure as an enacted-law estimate; it is CBO's estimate for the House-passed bill (publication 61510), and the row now says so.
 
 *Last updated: November 27, 2026*

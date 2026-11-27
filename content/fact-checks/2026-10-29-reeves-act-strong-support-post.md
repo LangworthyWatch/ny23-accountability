@@ -142,11 +142,14 @@ Congress were signed in the final five weeks before the election.
 **1. His votes for the law that cuts the program the bill protects.**
 Rep. Langworthy voted Aye on H.R. 1, the One Big Beautiful Bill Act, at
 both stages: May 22, 2025 (Roll Call 145) and July 3, 2025 (Roll Call
-190, 218-214). The Congressional Budget Office estimated the law's
-Medicaid provisions reduce federal Medicaid spending by $840 billion over
-ten years and that 10 million people lose health coverage by 2034,
-including 1.3 million people enrolled in both Medicare and Medicaid, the
-group that includes most disabled adults and seniors in long-term care.
+190, 218-214). For the law as enacted, KFF's allocation of the
+Congressional Budget Office's score puts the cut in federal Medicaid
+spending at $911 billion over ten years, and CBO projects 10 million more
+people without health insurance in 2034, 7.5 million of them because of
+the Medicaid provisions. For the House-passed version, CBO estimated that
+1.3 million people enrolled in both Medicare and Medicaid, the group that
+includes most disabled adults and seniors in long-term care, would lose
+Medicaid while keeping Medicare.
 Medicaid is the dominant payer for home- and community-based services.
 
 The National Health Law Program's October 2025 analysis of the law's
@@ -301,9 +304,9 @@ strong support. The record shows recent support.
    federal law does not require states to serve disabled people in the
    most integrated setting? If not, why has he not said so?
 3. How does he reconcile a cosponsorship guaranteeing community-based
-   long-term services with two votes for a law that the Congressional
-   Budget Office says removes $840 billion from the program that funds
-   them?
+   long-term services with two votes for a law that cuts federal spending
+   on the program that funds them by $911 billion (KFF, from the
+   Congressional Budget Office's score)?
 4. Three fellow New York Republicans cosponsored the IDEA Full Funding
    Act eighteen months ago. Why not him?
 
@@ -323,7 +326,10 @@ strong support. The record shows recent support.
 * Official Facebook page, reel, October 30, 2026: https://www.facebook.com/reel/1046362428419869 (Facebook reels cannot be archived; audio, info.json and a Whisper transcript are retained under research/sources/triage-2026-11-11/videos/)
 * House Roll Call 145, May 22, 2025, H.R. 1 (Langworthy: Aye): https://clerk.house.gov/evs/2025/roll145.xml (archived: https://web.archive.org/web/20261029160427/https://clerk.house.gov/evs/2025/roll145.xml)
 * House Roll Call 190, July 3, 2025, H.R. 1, 218-214 (Langworthy: Aye): https://clerk.house.gov/evs/2025/roll190.xml (archived: https://web.archive.org/web/20261029160423/https://clerk.house.gov/evs/2025/roll190.xml)
-* Congressional Budget Office, Medicaid provisions of H.R. 1 ($840 billion): https://www.cbo.gov/publication/61510
+* Congressional Budget Office, Estimated Budgetary Effects of Public Law 119-21 (enacted law), July 21, 2025: https://www.cbo.gov/publication/61570 (archived: https://web.archive.org/web/20261116120316/https://www.cbo.gov/publication/61570)
+* KFF, "Allocating CBO's Estimates of Federal Medicaid Spending Reductions Across the States: Enacted Reconciliation Package" ($911 billion), July 23, 2025: https://www.kff.org/medicaid/allocating-cbos-estimates-of-federal-medicaid-spending-reductions-across-the-states-enacted-reconciliation-package/ (archived: https://web.archive.org/web/20261127195915/https://www.kff.org/medicaid/allocating-cbos-estimates-of-federal-medicaid-spending-reductions-across-the-states-enacted-reconciliation-package/)
+* Congressional Budget Office, Distributional Effects of Public Law 119-21, August 11, 2025, supplemental table of changes in the number of people without health insurance (10 million in 2034; 7.5 million from the Medicaid provisions): https://www.cbo.gov/publication/61367 (archived: https://web.archive.org/web/20261111082155/https://www.cbo.gov/publication/61367; table archived: https://web.archive.org/web/20260925013747/https://www.cbo.gov/system/files/2025-08/61367-Uninsured-Data.xlsx)
+* Congressional Budget Office, letter on the Medicaid provisions of H.R. 1 as passed by the House (1.3 million dually eligible people lose Medicaid and keep Medicare), June 24, 2025: https://www.cbo.gov/publication/61510 (archived: https://web.archive.org/web/20260916180452/https://www.cbo.gov/publication/61510)
 * National Health Law Program, "Impact of OBBBA on People With Disabilities," webinar slides, October 23, 2025: https://healthlaw.org/wp-content/uploads/2025/11/OBBBA-Impact-on-PWD-Webinar-10-28-25-CLEAN-1.pdf (PDF retained)
 * Spectrum News, "Inflation stretching N.Y. disability service agencies thin," Brianne Roesser, August 21, 2025: https://spectrumlocalnews.com/nys/central-ny/news/2025/08/21/inflation-stretches-disability-service-agencies-thin (archived: https://web.archive.org/web/20261029162843/https://spectrumlocalnews.com/nys/central-ny/news/2025/08/21/inflation-stretches-disability-service-agencies-thin)
 * Suburban Adult Services, Inc., headquarters 960 W. Maple Ct., Elma, NY 14059: https://www.sasinc.org/ (text retained; ZIP 14059 is in NY-23)
@@ -360,4 +366,6 @@ The cosponsorship, the SSI bill, the 2023 letter and the other items in
 statement that no public comment by Rep. Langworthy was found describes
 the places this site searched, listed above, and nothing more.
 
-*Last updated: November 11, 2026 (update: the October 30 "passionate advocate" reel)*
+**Correction (November 27, 2026):** This entry said the Congressional Budget Office estimated the law's Medicaid provisions at "$840 billion over ten years" and that 10 million people lose coverage "including 1.3 million people enrolled in both Medicare and Medicaid." The $840 billion does not appear in the CBO publication cited (61510) or in either CBO score of the bill; the enacted-law figure is $911 billion, KFF's allocation of CBO's score. The 1.3 million is CBO's estimate for the House-passed bill, and CBO says those people would keep Medicare, so they are not part of the 10 million uninsured. The verdict is unchanged.
+
+*Last updated: November 27, 2026 (correction: Medicaid figures). Previously updated November 11, 2026 (update: the October 30 "passionate advocate" reel)*

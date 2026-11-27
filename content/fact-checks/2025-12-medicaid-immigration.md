@@ -79,7 +79,7 @@ The reconciliation bill Langworthy supported (which became part of H.R. 1, the O
 
 While claiming to "remove illegal aliens," the bill Langworthy supported actually:
 - Cuts **$911 billion from Medicaid** over 10 years (KFF estimate)
-- Reduces coverage for **1.3 million dually eligible** seniors and people with disabilities (per CBO)
+- Ends Medicaid coverage for **1.3 million dually eligible** seniors and people with disabilities, who keep Medicare (CBO's estimate for the House-passed bill)
 - Threatens rural hospitals already at risk of closure
 
 **NY-23 context:**
@@ -96,7 +96,7 @@ This is not an isolated claim. Langworthy has repeatedly used immigration rhetor
 | Date | Claim | Actual Impact |
 |------|-------|--------------|
 | May 2025 | "Removing illegal aliens from Medicaid" | $911B in cuts to program serving citizens |
-| May 2025 | "Not a single person" loses coverage | CBO: 1.3M+ dually eligible lose Medicaid |
+| May 2025 | "Not a single person" loses coverage | CBO: 1.3M dually eligible lose Medicaid (House-passed bill) |
 
 ---
 
@@ -166,4 +166,6 @@ So what does the bill actually do? It adds paperwork requirements for citizens t
 
 **Note:** This entry documents publicly available information from congressional records, federal statutes, and fact-checking organizations. Readers may draw their own conclusions.
 
-**Last updated:** December 30, 2025
+**Correction (November 27, 2026):** This entry said the bill "reduces coverage for 1.3 million dually eligible" people and, in the timeline, "1.3M+." CBO's estimate is 1.3 million, for the House-passed bill; those people would lose Medicaid but keep Medicare.
+
+**Last updated:** November 27, 2026 (correction). Previously updated December 30, 2025

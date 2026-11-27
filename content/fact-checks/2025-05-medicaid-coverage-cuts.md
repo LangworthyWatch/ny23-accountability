@@ -37,19 +37,19 @@ He stated the bill would "remove dead people, illegal immigrants, and able-bodie
 
 ### Coverage Losses
 
-**July 2025 — Congressional Budget Office Score:**
+**Congressional Budget Office estimates:**
 
 | Category | Projected Impact by 2034 |
 |----------|--------------------------|
-| Total losing health insurance | **10 million people** |
-| Losing Medicaid specifically | **7.5 million** → become uninsured |
-| Dually eligible (seniors & disabled on both Medicare and Medicaid) | **1.3 million** lose Medicaid |
+| More people without health insurance in 2034 (enacted law) | **10 million people** |
+| Of those, uninsured because of the Medicaid provisions (enacted law) | **7.5 million** |
+| Dually eligible (seniors & disabled on both Medicare and Medicaid) | **1.3 million** lose Medicaid but keep Medicare (House-passed bill) |
 | Low-income Medicare beneficiaries losing MSP | **1.4 million** |
 | Federal Medicaid spending reduction | **$911 billion** (KFF estimate) |
 
 **Langworthy's claim exempts seniors, disabled, and pregnant women from new work requirements.** That is technically true. But work requirements are not the only mechanism in the bill:
 
-1. **Dually eligible population:** 1.3 million people who qualify for both Medicare and Medicaid — primarily seniors and people with disabilities — are projected to lose their Medicaid coverage through eligibility verification changes, not work requirements
+1. **Dually eligible population:** 1.3 million people who qualify for both Medicare and Medicaid, primarily seniors and people with disabilities, would lose their Medicaid coverage under the bill as passed by the House, CBO estimated. They would keep Medicare. The work requirements do not apply to them, so the loss comes from other provisions
 2. **Medicare Savings Programs:** 1.4 million low-income Medicare beneficiaries (over 10% of enrolled population) will lose MSP coverage, increasing out-of-pocket costs by at least **$185/month**
 3. **Provider funding:** Cuts to hospital and provider reimbursements will reduce access even for those who remain technically eligible
 
@@ -92,7 +92,7 @@ When a hospital gets 42% of its revenue from Medicaid and the federal government
 
 | Source | Finding |
 |--------|---------|
-| **CBO** | 10 million lose health insurance; 7.5 million lose Medicaid |
+| **CBO** | 10 million more uninsured in 2034 under the enacted law, 7.5 million of them because of the Medicaid provisions |
 | **KFF** | $911 billion reduction in federal Medicaid spending over 10 years |
 | **Center on Budget and Policy Priorities** | Up to 15 million more uninsured by 2034 |
 | **PolitiFact** | Rated claims that bill doesn't change Medicaid as **FALSE** |
@@ -104,9 +104,9 @@ When a hospital gets 42% of its revenue from Medicaid and the federal government
 
 ## Assessment
 
-Langworthy's claim that "not a single person" among protected categories will lose coverage relies on the work requirement exemption. But work requirements are one mechanism among several. The CBO projects 1.3 million dually eligible people — primarily seniors and disabled individuals — will lose Medicaid through other provisions in the same bill.
+Langworthy's claim that "not a single person" among protected categories will lose coverage relies on the work requirement exemption. But work requirements are one mechanism among several. For the bill as passed by the House, CBO projected that 1.3 million dually eligible people, primarily seniors and disabled individuals, would lose Medicaid through other provisions in the same bill, while keeping Medicare.
 
-**Verdict: FALSE** — CBO projects 10 million will lose health insurance, including 1.3 million in the specific populations Langworthy claims are protected.
+**Verdict: FALSE** — CBO projects 10 million more people uninsured under the enacted law, and it projected that 1.3 million people in the specific populations Langworthy claims are protected would lose Medicaid coverage under the House-passed bill.
 
 *For a shorter summary of what Medicaid changes mean across NY-23, see: [What Medicaid Cuts Mean for NY-23 Healthcare](/fact-checks/2026-02-09-medicaid-rural-impact-summary/)*
 
@@ -117,6 +117,8 @@ Langworthy's claim that "not a single person" among protected categories will lo
 * BTPM (Buffalo Toronto Public Media): ["Growing number of politicians, organizations speak out on proposed cuts"](https://www.btpm.org/local/2025-05-15/growing-number-of-politicians-organizations-speak-out-on-health-care-cuts) (May 15, 2025)
 * FingerLakes1.com: ["Langworthy defends GOP Medicaid bill"](https://www.fingerlakes1.com/2025/05/15/langworthy-defends-gop-medicaid-bill/) (May 15, 2025)
 * Congressional Budget Office: [Estimated Budgetary Effects of Public Law 119-21 (enacted law)](https://www.cbo.gov/publication/61570) (July 21, 2025; archived: https://web.archive.org/web/20261116120316/https://www.cbo.gov/publication/61570). CBO's estimate of 10 million more uninsured under the enacted law is reported in [KFF's allocation brief](https://www.kff.org/medicaid/allocating-cbos-estimates-of-federal-medicaid-spending-reductions-across-the-states-enacted-reconciliation-package/) (archived: https://web.archive.org/web/20261127195915/https://www.kff.org/medicaid/allocating-cbos-estimates-of-federal-medicaid-spending-reductions-across-the-states-enacted-reconciliation-package/).
+* Congressional Budget Office: [Distributional Effects of Public Law 119-21](https://www.cbo.gov/publication/61367) (August 11, 2025; archived: https://web.archive.org/web/20261111082155/https://www.cbo.gov/publication/61367), supplemental table of changes in the number of people without health insurance: 10 million in 2034, 7.5 million from the Medicaid provisions ([table archived](https://web.archive.org/web/20260925013747/https://www.cbo.gov/system/files/2025-08/61367-Uninsured-Data.xlsx))
+* Congressional Budget Office: [Information Concerning Medicaid-Related Provisions in Title IV of H.R. 1](https://www.cbo.gov/publication/61510) (June 24, 2025, House-passed bill; archived: https://web.archive.org/web/20260916180452/https://www.cbo.gov/publication/61510), footnote 3: 1.3 million dually eligible people "would lose Medicaid coverage. They would retain Medicare coverage and not become uninsured."
 * KFF: ["Allocating CBO's Estimates of Federal Medicaid Spending Reductions"](https://www.kff.org/medicaid/allocating-cbos-estimates-of-federal-medicaid-spending-reductions-across-the-states-enacted-reconciliation-package/) (2025)
 * Center on Budget and Policy Priorities: ["By the Numbers: Harmful Republican Megabill Will Take Health Coverage Away From Millions of People and Raise Families' Costs"](https://www.cbpp.org/research/health/by-the-numbers-harmful-republican-megabill-will-take-health-coverage-away-from) (2025) — projects roughly 15 million will lose coverage by 2034
 * Center on Budget and Policy Priorities: ["Rural Health Fund Will Do Little to Offset Harm"](https://www.cbpp.org/blog/rural-health-fund-will-do-little-to-offset-harm-to-rural-providers-in-republican-megabill) (2025) — rural provider impact
@@ -130,5 +132,7 @@ Langworthy's claim that "not a single person" among protected categories will lo
 **Note:** This entry documents publicly available information from official congressional records, CBO reports, and news reports. Readers may draw their own conclusions.
 
 **Citation correction (November 27, 2026):** This entry linked CBO publication 61461, dated "July 2025," for its coverage estimates. Publication 61461 is CBO's June 4, 2025 score of the House-passed bill. The citation now points to the enacted-law score and to KFF's report of CBO's 10 million uninsured estimate.
+
+**Correction (November 27, 2026):** This entry said 7.5 million people "lose Medicaid" and listed the 1.3 million dually eligible people as part of CBO's 10 million uninsured. CBO's 7.5 million is the number of people uninsured in 2034 because of the Medicaid provisions of the enacted law, not the number who lose Medicaid enrollment. The 1.3 million is CBO's estimate for the House-passed bill, and CBO says those people would keep Medicare and not become uninsured. Both figures are now labeled and sourced to the CBO documents. The verdict is unchanged.
 
 *Last updated: November 27, 2026*

@@ -184,7 +184,7 @@ This fits a pattern documented across multiple Langworthy claims: **Semantic Dec
 
 "Election integrity" sounds like protecting voting. The bill's actual mechanism primarily affects eligible citizens, not noncitizens. The framing uses a universally popular idea (secure elections) to build support for a specific implementation that creates costs and barriers for the voters least able to absorb them — disproportionately elderly and rural residents in districts like NY-23.
 
-See also: ["No SNAP cuts"](/fact-checks/2025-12-snap-cuts/) when $186B less will be spent. ["Not a single person" loses Medicaid](/fact-checks/2025-05-medicaid-coverage-cuts/) when 1.3M+ are projected to. ["$31,500 is tax free"](/fact-checks/2026-01-22-one-year-real-results/#update-your-first-31500-is-tax-free-february-2026) when $30,000 was already law.
+See also: ["No SNAP cuts"](/fact-checks/2025-12-snap-cuts/) when $186B less will be spent. ["Not a single person" loses Medicaid](/fact-checks/2025-05-medicaid-coverage-cuts/) when CBO projected 1.3M dually eligible people would, under the House-passed bill. ["$31,500 is tax free"](/fact-checks/2026-01-22-one-year-real-results/#update-your-first-31500-is-tax-free-february-2026) when $30,000 was already law.
 
 ---
 
@@ -229,4 +229,6 @@ See also: ["No SNAP cuts"](/fact-checks/2025-12-snap-cuts/) when $186B less will
 
 **Note:** This entry documents publicly available information from congressional records, independent research organizations, and polling data. Sources include both conservative (Heritage Foundation, Cato Institute) and nonpartisan (Brennan Center, Pew Research) organizations. Readers may draw their own conclusions.
 
-*Last updated: July 31, 2026 (added new polling and a bill-text section; the February claim-by-claim analysis and verdicts are unchanged)*
+**Correction (November 27, 2026):** The cross-link to the Medicaid entry said "1.3M+" people were projected to lose Medicaid. CBO's figure is 1.3 million, for the House-passed bill.
+
+*Last updated: November 27, 2026 (correction: Medicaid cross-link). Previously updated July 31, 2026 (added new polling and a bill-text section; the February claim-by-claim analysis and verdicts are unchanged)*

@@ -61,7 +61,7 @@ The federal government will contribute a one-time $1,000 deposit to Trump Accoun
 
 The OBBBA is the same legislation that:
 
-- **Medicaid:** Introduced new work reporting requirements, more frequent eligibility redeterminations, and restrictions on provider tax arrangements. The Congressional Budget Office estimated the law will increase the number of uninsured by approximately 10 million by 2034 — about 7.5 million from Medicaid/CHIP and 2.4 million from the ACA marketplaces. The American Medical Association called it legislation that "will worsen patient access to care."
+- **Medicaid:** Introduced new work reporting requirements, more frequent eligibility redeterminations, and restrictions on provider tax arrangements. The Congressional Budget Office estimated the law will increase the number of uninsured by 10 million in 2034: 7.5 million from the Medicaid provisions, 2.1 million from the ACA marketplace provisions, and the rest from Medicare provisions and interactions among the policies. The American Medical Association called it legislation that "will worsen patient access to care."
 - **SNAP:** Expanded work requirements to cover adults through age 64, required parents of children 14 and older to meet work requirements to maintain benefits, and shifted a portion of benefit costs to states. The Urban Institute projected 22.3 million families would lose some or all SNAP benefits. The bill reduced nutrition program funding by approximately $186 billion over 10 years.
 - **ACA Marketplace:** Enhanced premium tax credits that helped lower-income working families afford health insurance were allowed to expire.
 
@@ -103,7 +103,7 @@ The same working families Langworthy frames as "at the front of the line" for ta
 - Commonwealth Fund, *How Medicaid and SNAP Cutbacks in the OBBBA Would Trigger Job Losses* (June 2025) <!-- TODO: source URL + archive URL -->
 - Urban Institute / CNBC, *Trump's Big Beautiful Bill Cuts SNAP for Millions of Families* (July 2025) <!-- TODO: source URL + archive URL -->
 - American Medical Association, *Changes to Medicaid, the ACA and Other Key Provisions of the OBBBA* (updated April 2026) <!-- TODO: source URL + archive URL -->
-- Congressional Budget Office, *Estimated Budgetary Effects of H.R. 1* (July 2025): https://www.cbo.gov/publication/61387 <!-- TODO: archive URL -->
+- Congressional Budget Office, *Distributional Effects of Public Law 119-21* (August 11, 2025), supplemental table of changes in the number of people without health insurance: https://www.cbo.gov/publication/61367 (archived: https://web.archive.org/web/20261111082155/https://www.cbo.gov/publication/61367; table archived: https://web.archive.org/web/20260925013747/https://www.cbo.gov/system/files/2025-08/61367-Uninsured-Data.xlsx)
 - Western CPE TaxByte, *The OBBBA Delivers First Dependent Care Updates in Decades* (August 2025) <!-- TODO: source URL + archive URL -->
 
 ---
@@ -123,4 +123,6 @@ The same working families Langworthy frames as "at the front of the line" for ta
 
 ---
 
-*Last updated: April 17, 2026*
+**Citation correction (November 27, 2026):** This entry linked CBO publication 61387 as "Estimated Budgetary Effects of H.R. 1 (July 2025)." Publication 61387 is CBO's June 12, 2025 distributional analysis of the House-passed bill. The coverage figures come from CBO's table for the enacted law (publication 61367), which puts the marketplace share at 2.1 million; the 2.4 million this entry gave included interactions among the policies.
+
+*Last updated: November 27, 2026 (citation correction). Previously updated April 17, 2026*
