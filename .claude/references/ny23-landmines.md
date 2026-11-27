@@ -88,7 +88,7 @@ NY-23 (119th Congress) comprises these **8 counties** for tagging purposes:
 **Allegany · Cattaraugus · Chautauqua · Chemung · Erie · Schuyler · Steuben · Tioga**
 
 - **Whole counties:** Chemung, Allegany, Cattaraugus, Chautauqua, Tioga.
-- **Partial:** Erie (Southtowns only — Eden, Boston, Collins, Orchard Park, Gowanda; NOT Buffalo/Cheektowaga/West Seneca/Lackawanna, which are NY-26), Schuyler, Steuben. Niagara has a small NY-23 sliver — treat as **edge, verify**.
+- **Partial:** Erie (about 81% of land): every Erie town is wholly in NY-23 EXCEPT Buffalo, Amherst, Cheektowaga, Tonawanda (city and town), Grand Island, West Seneca and Lackawanna, which are NY-26. So Clarence, Newstead, Alden, Lancaster, Elma, Marilla, Aurora, Wales, Hamburg (town), Orchard Park, Boston, Colden, Holland, Sardinia, Concord, North Collins, Collins, Eden, Evans, Brant and the Cattaraugus and Tonawanda reservations are NY-23. (Corrected November 27, 2026; this line previously said "Southtowns only," which was wrong under the 2024 map. Source: Census `tab20_cd11920_cousub20_st36.txt` in `research/sources/redistricting-2026-11-13/`.) Schuyler and Steuben are partial (see CLAUDE.md for towns). Niagara: Pendleton plus parts of the towns of Lockport and Wheatfield; treat as **edge, verify**.
 
 **NOT in NY-23 (common traps):** **Yates**, **Wyoming**, **Seneca**, **Ontario**, **Tompkins**, **Cortland**, **Broome**, **Monroe**, **Livingston**, **Genesee**, **Niagara** (mostly NY-26).
 

@@ -57,6 +57,15 @@ This command exists so social posts start from the canonical format instead of b
    - **Verdict badge and every rendered figure match the published entry** (re-check against the frontmatter, not memory).
    If any check fails, revise and re-render before moving to step 6 — don't present or commit a card that hasn't passed this pass.
 
+5b. **Claim verification pass (required, before showing the user).** Treat every summarized line on the card and in the caption as a new claim, even when its entry passed review. Shortening a sentence is where facts drift. (November 27, 2026: a roundup said NYISO projects "the first one in 2033." The entry says the first *statewide* shortfall is 2033; local needs start in 2032.)
+   - **Claim table.** List each factual line on the card and in the caption next to the exact entry sentence or primary record that supports it. Write the table out. A line with no match is cut or fixed.
+   - **Qualifiers survive compression.** Check statewide vs. local, federal share vs. total cost, projected vs. actual, passed the House vs. became law, "as of" dates, and partial-county wording.
+   - **Quotes verbatim and attached correctly.** Words in quotation marks must appear verbatim in the entry's quoted statement and describe what he said they describe.
+   - **Re-run scriptable facts.** Votes, vote totals and cosponsors go through `python3 .claude/scripts/verify_fact.py` (rollcall / cosponsor / county). A fact that is in no entry (a roundup's grant amount or bill status) needs its primary record retained under `research/sources/<post-slug>/` and named in the card's sources line.
+   - **Time and scope words.** Check "this week," "since," "first," "never," "all," "every" against the actual dates and counts.
+   - **Staleness.** If an entry is more than two weeks old, check whether its finding has changed (bill status, newer data, a correction) before restating it.
+   Fix, re-render, and re-run 5b on any line you changed.
+
 6. **Commit** the card script + PNG and the post `.md` (house practice), EXCEPT do **not** commit third-party/AP-copyrighted photos or composites built from them (milestone/photo cards stay on the Desktop only). Then present the caption (with its character count) and the card image to the user.
 
 ## Guardrails
@@ -65,4 +74,5 @@ This command exists so social posts start from the canonical format instead of b
 - Caption <= 2200 characters.
 - Quotes attributed to a named person need confirmed authorship (failure mode #6).
 - Every card passes the Step 5 audit (stat-first, no dead space, correct color logic) before it's committed or shown to the user.
+- Every card and caption passes the Step 5b claim verification pass, with the claim table written out, before it's committed or shown to the user.
 - Present, don't auto-post — the user posts to Facebook themselves.
