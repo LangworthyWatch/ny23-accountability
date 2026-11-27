@@ -1,4 +1,4 @@
-# DRAFT Nov 27, 2026 (weekly roundup, Nov 14 to 27; votes through roll 327, Nov 19; no Nov 20 roundup)
+# SUPERSEDED by weekly_2026_11_27_post_v2.md; draft Nov 27, 2026 (weekly roundup, Nov 14 to 27; votes through roll 327, Nov 19; no Nov 20 roundup)
 # Card: weekly_2026_11_27_card.png (create_weekly_2026_11_27_card.py, v2 template C)
 
 This week in NY-23, November 14 to 27.
