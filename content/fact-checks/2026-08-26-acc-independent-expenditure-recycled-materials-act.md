@@ -84,8 +84,7 @@ the size of it.
 
 Langworthy introduced **H.R. 7502, the Recycled Materials Attribution Act of
 2026**, on February 11, 2026. It has 12 cosponsors, seven Republicans and five
-Democrats, and was referred to Energy and Commerce. It has had no markup and no
-floor action.
+Democrats, and was referred to Energy and Commerce. It has had no floor action. (This entry said in August that it had had no markup; see the November 27 correction below.)
 
 **Gabe Evans, who received $88,088 on the same Form 5, is an original cosponsor
 of Langworthy's bill.**
@@ -172,6 +171,8 @@ Every item below is a dated federal disclosure or public statement.
 | Q1 and Q2 2026 | ACC's lobbying disclosures list "H.R.7502" by number; outside firms Mehlman Consulting and Holland & Knight disclose the same | Senate LDA |
 | July 22, 2026 | The Energy and Commerce Subcommittee on Commerce, Manufacturing and Trade holds a legislative hearing including H.R. 7502 | House E&C |
 | **Aug 21, 2026** | ACC files a Form 5 reporting $95,900 supporting Langworthy and $88,088 supporting an original cosponsor of his bill | FEC |
+| Sept 1, 2026 | The Commerce, Manufacturing and Trade Subcommittee forwards H.R. 7502, amended, to the full committee by voice vote | congress.gov |
+| Sept 16, 2026 | The full Energy and Commerce Committee orders H.R. 7502 reported, 28 to 0 | congress.gov |
 
 **In plain language:** the trade association told the federal government it was
 lobbying on legislation by this name during the quarter that ended September 30,
@@ -270,4 +271,6 @@ Rep. Langworthy's office nor the American Chemistry Council was asked for
 comment before publication. The questions above stand open to both, and any
 response either provides will be published here in full.
 
-*Last updated: August 26, 2026*
+**Correction (November 27, 2026):** This entry said H.R. 7502 "has had no markup and no floor action." That was true when published on August 26 and is no longer complete. The Commerce, Manufacturing and Trade Subcommittee marked the bill up and forwarded it, amended, by voice vote on September 1, 2026, and the full Energy and Commerce Committee ordered it reported 28 to 0 on September 16. It has had no floor action. Both steps are now in the timeline. Source: [H.R. 7502 BILLSTATUS](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7502.xml) (archived: https://web.archive.org/web/20261127192419/https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7502.xml).
+
+*Last updated: November 27, 2026*

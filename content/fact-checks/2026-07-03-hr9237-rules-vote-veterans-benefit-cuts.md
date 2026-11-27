@@ -28,7 +28,7 @@ Per VA's **FY2025 Annual Benefits Report**, **763,763** veterans held service-co
 
 The **veterans service organizations split over that offset.** Opposing it: the **VFW** ("A grateful nation pays its debts to veterans; it does not send them the invoice"), the **DAV** ("condemns congressional proposal to cut disability benefits for 1.5 million veterans" — DAV's count of veterans it says would be affected, which is not the same measure as the rating totals above), **IAVA**, the **Jewish War Veterans** and the **Marine Corps League**, along with the **AFGE** and **AFL-CIO**. Backing passage anyway, in a **June 29, 2026 letter signed by more than 20 organizations**: the **American Legion**, **MOAA**, **Wounded Warrior Project**, **Vietnam Veterans of America**, **AMVETS**, **TAPS** and the **Elizabeth Dole Foundation** — while conceding in that same letter that legislating rating-schedule changes "is not an approach we would support" under ordinary circumstances.
 
-As opposition mounted, **House leadership pulled the bill from the floor** around June 25, 2026. It returned under a **new closed rule (H.Res. 1423)**, adopted July 14, 2026. On **July 16** a motion to recommit failed **210–211**, after which further consideration was **postponed by the Chair** under clause 1(c) of rule XIX. **H.R. 9237 has not passed the House.**
+As opposition mounted, **House leadership pulled the bill from the floor** around June 25, 2026. It returned under a **new closed rule (H.Res. 1423)**, adopted July 14, 2026. On **July 16** a motion to recommit failed **210–211**, after which further consideration was **postponed by the Chair** under clause 1(c) of rule XIX. **H.R. 9237 did not pass the House until November 11, 2026, when it passed by voice vote, with no recorded vote** (see the November 27 update).
 
 ---
 
@@ -96,6 +96,8 @@ The narrower point stands. The clean, on-the-record choice in front of the Rules
 
 The entry's account of Langworthy's own Rules Committee votes was verified and is unchanged.
 
+**Update, November 27, 2026.** This entry said, as of July 25, that H.R. 9237 had not passed the House. That is no longer true. On November 11, 2026, the House resumed consideration of the bill as unfinished business and passed it by voice vote at 2:46 p.m. A voice vote records no individual positions, so there is no record of how Rep. Langworthy or any other member voted on passage. The Senate received the bill on November 18. Source: [H.R. 9237 BILLSTATUS](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9237.xml) (archived: https://web.archive.org/web/20261127192216/https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9237.xml).
+
 ---
 
 ## Sources
@@ -117,4 +119,4 @@ The entry's account of Langworthy's own Rules Committee votes was verified and i
 
 **Note:** The "misleading veterans / dangerous graphics" statement quoted above was posted by the **House Committee on Veterans' Affairs GOP** account (the committee majority), not by Rep. Langworthy, who does not serve on that committee; this entry does not attribute it to him and includes it only as context. Accountability here attaches to his own recorded Rules Committee votes (H. Rept. 119-707). The entry credits the bill's genuine expansions and the fact that existing ratings are protected (Sec. 108(c)(2)); the "$57 billion" figure is attributed to a VA analysis cited by the veterans groups, not a CBO estimate. The committee votes are procedural — on whether the House may consider an amendment under a closed rule.
 
-*Last updated: July 25, 2026 (see Correction above).*
+*Last updated: November 27, 2026 (see Correction and Update above).*

@@ -41,8 +41,7 @@ either way.
 2026 and referred to Energy & Commerce. The primary govinfo BILLSTATUS roster
 lists **Rep. Nicholas A. Langworthy [R-NY-23] as the sponsor**, co-led with
 Rep. Kim Schrier (D-WA) — so "I'm proud to introduce" is accurate (verified
-against the primary roster, not news coverage). A companion Senate bill, S.
-1414, exists in the 119th Congress.
+against the primary roster, not news coverage). Congress.gov lists one related Senate bill, S. 5059, introduced by Sen. Ashley Moody (R-FL) on July 21, 2026 and referred to the HELP Committee. A separate, earlier Senate bill with the same name, S. 1414 (Sen. Rand Paul, R-KY, introduced April 10, 2025), was reported by the HELP Committee with a substitute amendment on July 27, 2026; Congress.gov does not list it as related to the House bill.
 
 **2. What it actually changes:** current law generally requires biosimilar
 manufacturers to run clinical studies assessing immunogenicity,
@@ -85,7 +84,8 @@ necessary for approval.
 
 * House bill + sponsor (primary roster): [H.R. 9661, 119th Congress (congress.gov)](https://www.congress.gov/bill/119th-congress/house-bill/9661) — sponsor confirmed via the [govinfo BILLSTATUS roster](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9661.xml) (Rep. Langworthy, sponsor; co-led with Rep. Schrier)
 * Bill introduction coverage: [Fingerlakes1.com](https://www.fingerlakes1.com/2026/07/15/langworthy-schrier-introduce-bill-to-speed-biosimilar-approvals/), [WBNG](https://www.wbng.com/2026/07/15/proposed-legislation-aims-lower-prescription-drug-costs-reduce-barriers-drug-manufacturers/)
-* Senate companion bill text: [S.1414, 119th Congress](https://www.congress.gov/bill/119th-congress/senate-bill/1414/text)
+* Related Senate bill: [S. 5059 BILLSTATUS](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5059.xml) (archived: https://web.archive.org/web/20261127192432/https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5059.xml)
+* Earlier same-name Senate bill: [S. 1414 BILLSTATUS](https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1414.xml) (archived: https://web.archive.org/web/20261127192425/https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1414.xml); text: [S.1414, 119th Congress](https://www.congress.gov/bill/119th-congress/senate-bill/1414/text)
 * FDA research on biosimilar switching safety: [FDA — Safety Outcomes When "Switching" Between Biosimilars and Reference Products](https://www.fda.gov/drugs/spotlight-cder-science/safety-outcomes-when-switching-between-biosimilars-and-reference-products)
 
 ---
@@ -95,4 +95,6 @@ BILLSTATUS roster (H.R. 9661), not an aggregator, per this site's
 sponsor-verification standard. The Facebook post itself cannot be archived to
 Wayback (login wall); see `archive_note` in the frontmatter.
 
-*Last updated: July 17, 2026.*
+**Correction (November 27, 2026):** An earlier version of this entry called S. 1414 "a companion Senate bill." S. 1414 is an earlier Senate bill with the same name, sponsored by Sen. Rand Paul. Congress.gov lists S. 5059 (Sen. Ashley Moody) as the related Senate bill for H.R. 9661. The entry now names both and notes that S. 1414 was reported by the HELP Committee on July 27, 2026. The verdict is unchanged.
+
+*Last updated: November 27, 2026.*

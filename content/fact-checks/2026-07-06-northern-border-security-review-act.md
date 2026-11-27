@@ -285,7 +285,7 @@ and every figure above was recomputed from those files.
 ## Questions This Raises
 
 1. If the GAO's top finding is a 6% drop in northern-border Border Patrol staffing, why does H.R. 5517 require new studies and metrics but not a staffing plan?
-2. Does "will ensure we are protected on all fronts" accurately describe a bill that has not passed the House and that authorizes no new agents, funding, or enforcement authority?
+2. Does "will ensure we are protected on all fronts" accurately describe a bill that has passed only the House and that authorizes no new agents, funding, or enforcement authority?
 3. Would constituents describe a bill that mandates reports and classified briefings as the same thing as securing the border?
 
 ---
@@ -302,4 +302,4 @@ and every figure above was recomputed from those files.
 
 **Note:** This entry documents publicly available information from congressional records, GAO reports, and the Congressman's own statements. It does not dispute that northern-border security is a legitimate concern or that H.R. 5517 responds to real GAO findings; it documents the gap between the bill's reporting-and-review provisions and the "protected on all fronts" framing used to promote it.
 
-*Last updated: September 18, 2026 (House passage; Senate version S. 850; four posts checked).*
+*Last updated: November 27, 2026 (question 2 reworded to reflect the September 16 House passage). Previously updated September 18, 2026 (House passage; Senate version S. 850; four posts checked).*

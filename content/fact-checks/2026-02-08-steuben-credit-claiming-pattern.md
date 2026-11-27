@@ -194,7 +194,7 @@ Langworthy has issued press releases "announcing" federal funding flowing into S
 **The record:**
 - Langworthy voted **Yes** on H.R. 1, which passed **218-214** on July 3, 2025
 - CBO estimates (enacted-bill score, pub 61461): **~$1.02 trillion** in Medicaid/CHIP spending reductions, **~$295 billion** in SNAP reductions over the 2026–2034 window
-- SNAP work requirements expanded from ages 18-49 to **ages 18-64**
+- SNAP work requirements expanded from ages 18-54 to **ages 18-64**
 - Federal SNAP administrative cost share cut from **50% to 25%** starting FY2027
 - Governor Hochul's office projects **1.5 million New Yorkers** losing Medicaid, **300,000+ households** losing SNAP
 - Steuben County poverty rate: ~16%; seasonal employment patterns make work requirement compliance particularly difficult
@@ -277,4 +277,6 @@ The most consequential verified facts are not about credit-claiming but about po
 
 **Verdict label change (October 20, 2026):** This entry was published with the verdict "MISSING ATTRIBUTION," which is not one of the site's standard verdict labels. It now carries MISSING CONTEXT, the closest standard label: the entry finds the dollar figures largely accurate and the announcements' framing incomplete, because they leave out that the money moved through established agency processes in which he had no documented role. The findings are unchanged. The fact-checks index previously listed this entry as DOCUMENTED PATTERN; it now matches the entry.
 
-*Last updated: October 20, 2026*
+**Correction (November 27, 2026):** An earlier version of this entry said the law extended SNAP work requirements "from ages 18-49." That was the range before 2023. When H.R. 1 became law in July 2025, the Fiscal Responsibility Act of 2023 (Pub. L. 118-5, sec. 311) already applied the time limit through age 54; H.R. 1 (Pub. L. 119-21, sec. 10102) raised the upper exemption to "over 65," so the range is now 18-64. The entry now says 18-54 to 18-64.
+
+*Last updated: November 27, 2026*

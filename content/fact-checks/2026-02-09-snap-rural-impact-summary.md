@@ -36,7 +36,7 @@ The One Big Beautiful Bill Act restricts USDA's ability to update SNAP benefit c
 
 ### 2. Work requirements expand — but jobs don't
 
-The bill extends work requirements from ages 18-49 to **ages 18-64** and narrows exemptions for caregivers. The Urban Institute estimates **5.4 million people** could lose benefits monthly.
+The bill extends work requirements from ages 18-54 to **ages 18-64** and narrows exemptions for caregivers. The Urban Institute estimates **5.4 million people** could lose benefits monthly.
 
 *What this means locally:* Steuben County has a 16% poverty rate, seasonal agricultural employment, and no public transit system. A 55-year-old in Woodhull can't bus to an 80-hour-a-month job that doesn't exist within driving distance. The bill assumes urban job markets. NY-23 doesn't have one.
 
@@ -124,4 +124,6 @@ If the government spends $186 billion less on food assistance over 2026–2034, 
 
 **Note:** This summary draws entirely from the sourced analysis in the [full SNAP fact-check](/fact-checks/2025-12-snap-cuts/). All findings are based on CBO data, county government proceedings, and public records.
 
-*Last updated: February 9, 2026*
+**Correction (November 27, 2026):** An earlier version of this entry said the law extended SNAP work requirements "from ages 18-49." That was the range before 2023. When H.R. 1 became law in July 2025, the Fiscal Responsibility Act of 2023 (Pub. L. 118-5, sec. 311) already applied the time limit through age 54; H.R. 1 (Pub. L. 119-21, sec. 10102) raised the upper exemption to "over 65," so the range is now 18-64. The entry now says 18-54 to 18-64.
+
+*Last updated: November 27, 2026*
