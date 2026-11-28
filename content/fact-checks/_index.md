@@ -303,7 +303,7 @@ Each fact-check includes:
 
 | Topic | Claim | Verdict |
 |-------|-------|---------|
-| [Medicaid/OBBB](/fact-checks/2025-05-medicaid-coverage-cuts/) | "Not a single person" among seniors/disabled loses coverage | **MISLEADING** - 1.3M dually eligible projected to lose Medicaid per CBO (House-passed bill) |
+| [Medicaid/OBBB](/fact-checks/2025-05-medicaid-coverage-cuts/) | "Not a single person in those categories [the disabled or the elderly] will lose coverage" | **FALSE** - CBO projected 1.3M people on both Medicare and Medicaid would lose Medicaid under the House-passed bill (they keep Medicare) |
 | [ACA Subsidies](/fact-checks/2025-11-aca-subsidies-false-claim/) | People making $300K-$400K get "free health care" | **FALSE** - They pay 8.5% of income minimum; most receive no subsidy |
 | [Rural Hospitals](/fact-checks/2025-10-rural-hospitals-pure-fiction/) | Closure concerns are "pure fiction" | **MOSTLY FALSE** - NY ranks #1 in at-risk rural hospitals |
 | [Westfield Memorial](/fact-checks/2025-10-rural-hospitals-pure-fiction/) | "Expanding its mission" | **MISLEADING** - Closed inpatient services, altered mission |

@@ -25,7 +25,7 @@ When lawmakers claim to be "removing illegal aliens from Medicaid," they're desc
 
 **May 12, 2025:** "We are also removing illegal aliens from the Medicaid rolls. American taxpayers should never be forced to subsidize healthcare for those who have broken our immigration laws."
 
-**May 14-15, 2025 (Wellsville Sun op-ed):** Langworthy repeated this claim, stating the reconciliation bill would "remove dead people, illegal immigrants, and able-bodied adults who refuse to work from the Medicaid rolls."
+**May 14-15, 2025 (Wellsville Sun op-ed):** Langworthy repeated this claim. As the column ran under his byline in [The Post-Journal](https://www.post-journal.com/opinion/local-commentaries/2025/05/fixing-medicaid-to-protect-it-for-the-vulnerable/) on May 17, 2025 ([archived](https://web.archive.org/web/20260218054902/https://www.post-journal.com/opinion/local-commentaries/2025/05/fixing-medicaid-to-protect-it-for-the-vulnerable/)): "That includes removing dead people, illegal immigrants, and able-bodied adults who refuse to work from the Medicaid rolls."
 
 ---
 
@@ -153,6 +153,7 @@ So what does the bill actually do? It adds paperwork requirements for citizens t
 **Langworthy Statements:**
 - [Langworthy.house.gov: Statement on Budget Reconciliation](https://langworthy.house.gov/) (May 12, 2025)
 - Wellsville Sun: Op-ed (May 14-15, 2025)
+- The Post-Journal: Rep. Nick Langworthy, "Fixing Medicaid To Protect It For The Vulnerable" (May 17, 2025): https://www.post-journal.com/opinion/local-commentaries/2025/05/fixing-medicaid-to-protect-it-for-the-vulnerable/ (archived: https://web.archive.org/web/20260218054902/https://www.post-journal.com/opinion/local-commentaries/2025/05/fixing-medicaid-to-protect-it-for-the-vulnerable/)
 
 **Congressional Budget Office:**
 - [CBO: "Budgetary Effects of H.R. 1, One Big Beautiful Bill Act"](https://www.cbo.gov/publication/61387) (May 2025)
@@ -168,4 +169,6 @@ So what does the bill actually do? It adds paperwork requirements for citizens t
 
 **Correction (November 27, 2026):** This entry said the bill "reduces coverage for 1.3 million dually eligible" people and, in the timeline, "1.3M+." CBO's estimate is 1.3 million, for the House-passed bill; those people would lose Medicaid but keep Medicare.
 
-**Last updated:** November 27, 2026 (correction). Previously updated December 30, 2025
+**Correction (November 28, 2026):** The op-ed quote read "remove dead people, illegal immigrants...". The column as published says "removing dead people, illegal immigrants, and able-bodied adults who refuse to work from the Medicaid rolls"; the quote now matches it.
+
+**Last updated:** November 28, 2026 (corrections). Previously updated December 30, 2025

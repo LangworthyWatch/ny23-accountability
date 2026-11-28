@@ -4,9 +4,9 @@ date: 2025-12-22
 draft: false
 topic: "Healthcare"
 claim_date: "May 15, 2025"
-source: "Press Statement"
-source_url: "https://www.btpm.org/local/2025-05-15/growing-number-of-politicians-organizations-speak-out-on-health-care-cuts"
-archived_url: "https://web.archive.org/web/20250720154117/https://www.btpm.org/local/2025-05-15/growing-number-of-politicians-organizations-speak-out-on-health-care-cuts"
+source: "Op-ed Column"
+source_url: "https://www.post-journal.com/opinion/local-commentaries/2025/05/fixing-medicaid-to-protect-it-for-the-vulnerable/"
+archived_url: "https://web.archive.org/web/20260218054902/https://www.post-journal.com/opinion/local-commentaries/2025/05/fixing-medicaid-to-protect-it-for-the-vulnerable/"
 verdict: "FALSE"
 tags: ["healthcare", "Medicaid", "hospitals", "local-impact", "false-claim", "rural", "rural-impact"]
 counties: ["chautauqua", "cattaraugus", "allegany", "chemung", "schuyler", "steuben", "erie"]
@@ -20,12 +20,13 @@ In NY-23, Medicaid isn't a distant government program — it is the reason Cuba 
 
 ## Statement
 
-**Source:** Press Statement, May 15, 2025; FingerLakes1.com Column
-**Reported by:** BTPM, FingerLakes1.com, WSKG
+**Source:** Op-ed column by Rep. Langworthy, ["Fixing Medicaid To Protect It For The Vulnerable,"](https://www.post-journal.com/opinion/local-commentaries/2025/05/fixing-medicaid-to-protect-it-for-the-vulnerable/) The Post-Journal, May 17, 2025 ([archived](https://web.archive.org/web/20260218054902/https://www.post-journal.com/opinion/local-commentaries/2025/05/fixing-medicaid-to-protect-it-for-the-vulnerable/)). FingerLakes1.com reported the column on May 15, 2025.
 
-"Not a single person" among seniors, the disabled, or pregnant women would lose coverage under the One Big Beautiful Bill Act. Langworthy wrote: "For months, Democrat leaders in Washington and across the country have been pushing a false narrative: that Republicans are slashing Medicaid and targeting vulnerable Americans. It's a lie."
+> "For months, Democrat leaders in Washington and across the country have been pushing a false narrative: that Republicans are slashing Medicaid and targeting vulnerable Americans. It's a lie."
 
-He stated the bill would "remove dead people, illegal immigrants, and able-bodied adults who refuse to work from the Medicaid rolls" while insisting "Medicaid was never meant to be a blank check."
+> "They've misled the public by claiming this bill targets the disabled or the elderly. That's false. Not a single person in those categories will lose coverage."
+
+He wrote that the bill's crackdown on ineligible enrollees "includes removing dead people, illegal immigrants, and able-bodied adults who refuse to work from the Medicaid rolls," and that "Medicaid was never meant to be a blank check."
 
 ---
 
@@ -114,6 +115,7 @@ Langworthy's claim that "not a single person" among protected categories will lo
 
 ## Sources
 
+* Rep. Nick Langworthy, ["Fixing Medicaid To Protect It For The Vulnerable"](https://www.post-journal.com/opinion/local-commentaries/2025/05/fixing-medicaid-to-protect-it-for-the-vulnerable/), The Post-Journal, May 17, 2025 (archived: https://web.archive.org/web/20260218054902/https://www.post-journal.com/opinion/local-commentaries/2025/05/fixing-medicaid-to-protect-it-for-the-vulnerable/)
 * BTPM (Buffalo Toronto Public Media): ["Growing number of politicians, organizations speak out on proposed cuts"](https://www.btpm.org/local/2025-05-15/growing-number-of-politicians-organizations-speak-out-on-health-care-cuts) (May 15, 2025)
 * FingerLakes1.com: ["Langworthy defends GOP Medicaid bill"](https://www.fingerlakes1.com/2025/05/15/langworthy-defends-gop-medicaid-bill/) (May 15, 2025)
 * Congressional Budget Office: [Estimated Budgetary Effects of Public Law 119-21 (enacted law)](https://www.cbo.gov/publication/61570) (July 21, 2025; archived: https://web.archive.org/web/20261116120316/https://www.cbo.gov/publication/61570). CBO's estimate of 10 million more uninsured under the enacted law is reported in [KFF's allocation brief](https://www.kff.org/medicaid/allocating-cbos-estimates-of-federal-medicaid-spending-reductions-across-the-states-enacted-reconciliation-package/) (archived: https://web.archive.org/web/20261127195915/https://www.kff.org/medicaid/allocating-cbos-estimates-of-federal-medicaid-spending-reductions-across-the-states-enacted-reconciliation-package/).
@@ -135,4 +137,6 @@ Langworthy's claim that "not a single person" among protected categories will lo
 
 **Correction (November 27, 2026):** This entry said 7.5 million people "lose Medicaid" and listed the 1.3 million dually eligible people as part of CBO's 10 million uninsured. CBO's 7.5 million is the number of people uninsured in 2034 because of the Medicaid provisions of the enacted law, not the number who lose Medicaid enrollment. The 1.3 million is CBO's estimate for the House-passed bill, and CBO says those people would keep Medicare and not become uninsured. Both figures are now labeled and sourced to the CBO documents. The verdict is unchanged.
 
-*Last updated: November 27, 2026*
+**Correction (November 28, 2026):** The Statement section quoted only the words "not a single person" and paraphrased the rest from a news report, and the source link pointed to a BTPM article that does not contain the quote. The section now quotes the column itself (including "removing dead people," which the news report had rendered as "remove dead people"), as published under Rep. Langworthy's byline in The Post-Journal: "Not a single person in those categories will lose coverage," where the categories are "the disabled or the elderly." The site's fact-check index had listed this entry as MISLEADING since before the entry carried a verdict; the index now matches the entry's verdict, FALSE.
+
+*Last updated: November 28, 2026*
