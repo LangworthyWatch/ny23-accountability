@@ -176,14 +176,14 @@ Each fact-check includes:
 | [Minnesota Fraud Hearing](/fact-checks/2026-03-08-minnesota-fraud-walz-hearing/) | Fraud tolerated for "a bloc vote in the Somali community" | **NOT SUPPORTED** — Political accusation; no law enforcement body has charged or concluded this motive |
 | [NY Utility Rates Data Investigation](/fact-checks/2026-03-14-nys-utility-rates-data-investigation/) | Clean energy drives NY electricity rate increases | **DOCUMENTED PATTERN** — Clean energy = 4.7% of rate increases; infrastructure, profits, and storms = 63% |
 | [DHS Security Incidents](/fact-checks/2026-03-09-dhs-security-incidents/) | Austin shooting "investigated as terrorism" | **MOSTLY TRUE** — Drops FBI's "potential" qualifier |
-| [DHS Security Incidents](/fact-checks/2026-03-09-dhs-security-incidents/) | "Bomb scares on a plane and at an airport" | **MISLEADING** — None connected to terrorism; implies false escalation pattern |
-| [DHS Security Incidents](/fact-checks/2026-03-09-dhs-security-incidents/) | "3 IEDs found near Gracie Mansion linked to ISIS" | **MOSTLY FALSE** — Only 2 confirmed IEDs; no connection to Iran |
+| [DHS Security Incidents](/fact-checks/2026-03-09-dhs-security-incidents/) | "Bomb scares on a plane and at an airport" | **TRUE** but **MISLEADING** — None connected to terrorism; implies false escalation pattern |
+| [DHS Security Incidents](/fact-checks/2026-03-09-dhs-security-incidents/) | "3 IEDs found near Gracie Mansion linked to ISIS" | **PARTIALLY ACCURATE** — Only 2 confirmed IEDs; no connection to Iran |
 | [DHS Security Incidents](/fact-checks/2026-03-09-dhs-security-incidents/) | Democrats keeping DHS "shuttered" at risk to Americans | **ONE-SIDED** — Omits reason for impasse; overstates enforcement disruption |
 | [SW Flight 2094](/fact-checks/2026-03-08-southwest-flight-2094/) | Flight diversion used as evidence of terrorism threats | **MISLEADING** — FBI confirmed no credible threat; no charges filed |
 | [Biden Immigration](/fact-checks/2026-03-08-biden-immigration-10-million/) | "Up to 10 million illegal immigrants who flooded into our country" | **MISLEADING** — 10.8M is real CBP encounter data, not unique admissions; ~2.5M released vs. ~2.8M removed; PolitiFact rated parallel claim FALSE |
 | [Biden Immigration](/fact-checks/2026-03-08-biden-immigration-10-million/) | "360 on terrorist watchlist — those are the ones we know about" | **MISLEADING** — "360" is narrow SW-border-only count; broader data shows ~1,700+; nearly all were stopped, not admitted; speculative framing |
-| [Defense Suppliers](/fact-checks/2026-03-08-defense-suppliers-visit/) | "Astonics in Elma" — defense supplier in NY-23 | **MOSTLY TRUE** — Wrong name (Astronics) and wrong city (East Aurora) |
-| [Defense Suppliers](/fact-checks/2026-03-08-defense-suppliers-visit/) | "Over 1,000 Western New Yorkers" employed | **MOSTLY TRUE** — Substantially understated; likely 3,000–4,000+ combined |
+| [Defense Suppliers](/fact-checks/2026-03-08-defense-suppliers-visit/) | "Astonics in Elma" — defense supplier in NY-23 | **INCORRECT** — Wrong name (Astronics) and wrong city (East Aurora) |
+| [Defense Suppliers](/fact-checks/2026-03-08-defense-suppliers-visit/) | "Over 1,000 Western New Yorkers" employed | **UNDERSTATED** — Substantially understated; likely 3,000–4,000+ combined |
 | [Mullin DHS Appointment](/fact-checks/2026-03-07-mullin-dhs-appointment/) | Mullin appointment means Democrats should stop blocking DHS | **MISSING CONTEXT** — Omits reason for impasse; some Dems signaled Mullin could enable negotiations |
 | [Great Lakes Award](/fact-checks/2026-03-10-great-lakes-award/) | Received "Champion of the Great Lakes Award" | **MISSING CONTEXT** — Industry shipping award framed as environmental stewardship; 6% LCV score; no position on ballast water or GLRI |
 | [Sexual Misconduct Vote](/fact-checks/2026-03-05-sexual-misconduct-vote/) | "Proud to be one of 65 members who stands for transparency" | **MISSING CONTEXT** — Vote confirmed; but resolution had legitimate survivor-protection concerns; selective given Epstein record |
@@ -194,7 +194,7 @@ Each fact-check includes:
 | [OBBBA / IDA Vote](/fact-checks/2026-03-21-obbba-ida-vote/) | Voted YES on OBBBA making IDA-friendly provisions permanent | **DOCUMENTED PATTERN** — OZ permanent, PAB framework maintained; zero IDA reform legislation introduced |
 | [Shutdown / Immigration](/fact-checks/2026-03-28-shutdown-immigration-scapegoating/) | "41 Days of chaos" — pairs shutdown blame with two murders by undocumented immigrants | **MISLEADING** — Both crimes predate shutdown; ICE fully funded and operational; implies false causal link |
 | [Shutdown / Immigration](/fact-checks/2026-03-28-shutdown-immigration-scapegoating/) | "2 New Yorkers murdered by illegals" (Gorman and Williams) | **TRUE** on facts — Both cases documented and real |
-| [Shutdown / Immigration](/fact-checks/2026-03-28-shutdown-immigration-scapegoating/) | ICE deportation leading survey (taxpayer-funded ad) | **DOCUMENTED PATTERN** — Loaded premise, binary framing, prison imagery; shapes opinion, not measures it |
+| [Shutdown / Immigration](/fact-checks/2026-03-28-shutdown-immigration-scapegoating/) | ICE deportation leading survey (taxpayer-funded ad) | Not rated separately — the entry describes it under "Leading Surveys as Constituent Engagement": loaded premise, binary framing, prison imagery |
 
 ### February 2026
 
@@ -211,7 +211,7 @@ Each fact-check includes:
 | [DHS Shutdown](/fact-checks/2026-02-28-dhs-shutdown-epic-fury/) | DHS is "shuttered" | **MISLEADING** — ~90% of employees working; enforcement agencies fully funded via OBBBA |
 | [DHS Shutdown](/fact-checks/2026-02-28-dhs-shutdown-epic-fury/) | "Democrats are blocking DHS from reopening" | **MOSTLY TRUE** procedurally; **MISLEADING** in context — omits why |
 | [DHS Shutdown](/fact-checks/2026-02-28-dhs-shutdown-epic-fury/) | DHS is "the agency" for counterterrorism and cyber | **MISLEADING** — One of several; FBI leads terror cases; CISA gutted by DOGE |
-| [DHS Shutdown](/fact-checks/2026-02-28-dhs-shutdown-epic-fury/) | "Putting our country at grave risk" during Iran war | **MOSTLY TRUE** — Real risks for CISA/TSA, but critical ops continued |
+| [DHS Shutdown](/fact-checks/2026-02-28-dhs-shutdown-epic-fury/) | "Putting our country at grave risk" during Iran war | **PARTIALLY TRUE** — Real risks for CISA/TSA, but critical ops continued |
 | [SOTU 2026](/fact-checks/2026-02-25-sotu-2026-claims/) | "$18 trillion in global investments" | **FALSE** — White House's own list: $9.6T; no source for $18T |
 | [SOTU 2026](/fact-checks/2026-02-25-sotu-2026-claims/) | "Prices are down" | **FALSE** — CPI up 2.4% YoY; food up 2.9% |
 | [SOTU 2026](/fact-checks/2026-02-25-sotu-2026-claims/) | "Zero illegal crossings last month" | **FALSE** — DHS said "zero releases"; CBP: 34,626 apprehensions |
@@ -243,20 +243,20 @@ Each fact-check includes:
 | [Town Hall](/fact-checks/2026-02-telephone-town-hall/) | Stephen Miller is merely "an advisor" | **MISLEADING** — Deputy Chief of Staff for Policy |
 | [Town Hall](/fact-checks/2026-02-telephone-town-hall/) | Monthly telephone town halls; refuses in-person | **MISSING CONTEXT** — No in-person since Jan 2023; constituents report cancellations |
 | [Preemption Pattern](/fact-checks/2026-02-state-preemption-pattern/) | Three bills using identical "patchwork" framing to override state laws | **DOCUMENTED PATTERN** — Energy, supplements, AI; all benefit regulated industries |
-| [Preemption Pattern](/fact-checks/2026-02-state-preemption-pattern/) | Dietary supplements bill protects consumers | **MISLEADING** — Preempts NY law banning supplement sales to minors; 4 trade groups endorsed |
-| [Constituent Access](/fact-checks/2025-04-constituent-access-town-halls/) | Local media access to press events | **DOCUMENTED PATTERN** — WRFA (Chautauqua County) reports repeated exclusion from press events |
+| [Preemption Pattern](/fact-checks/2026-02-state-preemption-pattern/) | "Ensure vitamins and supplements are safe, effective" (H.R. 7366) | **NOT SUPPORTED** — The bill contains no safety or effectiveness provision; it would preempt NY's 2024 ban on selling weight-loss and muscle-building supplements to minors |
+| [Constituent Access](/fact-checks/2025-04-constituent-access-town-halls/) | Local media access to press events | Not rated separately — WRFA (Chautauqua County) reports repeated exclusion from press events; part of the entry's FALSE verdict on constituent access |
 | [Campaign Finance / IDA](/fact-checks/2026-02-07-campaign-finance-patterns/) | IDA tax exemption donors connected to Langworthy apparatus | **DOCUMENTED PATTERN** — 74 beneficiaries, $66.2M exemptions, $325 in breaks per $1 donated |
 | [Steuben Flooding](/fact-checks/2026-02-07-steuben-flooding-mitigation/) | "Secured" flood mitigation grants for Steuben County | **MISSING CONTEXT** — Formula/USACE grants; no documented Langworthy sole credit |
 | [Allegany County Grants](/fact-checks/2026-02-08-allegany-county-grants-accord/) | "Delivered" grants to Allegany County via ACCORD | **MISSING CONTEXT** — ACCORD secured 5 of 6 grants independently; bipartisan/formula funding |
-| [Big Flats SSA / DOGE](/fact-checks/2026-02-08-big-flats-ssa-doge/) | Silent on Big Flats SSA office closure | **DOCUMENTED PATTERN** — DOGE closes district office; no constituent outreach; one boilerplate letter |
+| [Big Flats SSA / DOGE](/fact-checks/2026-02-08-big-flats-ssa-doge/) | Silent on Big Flats SSA office closure | **CONTRADICTION** — DOGE closes district office; no constituent outreach; one boilerplate letter |
 | [Steuben Credit Claiming](/fact-checks/2026-02-08-steuben-credit-claiming-pattern/) | Pattern of claiming credit for federal funding | **MISSING CONTEXT** — Ten claims examined; the funding announcements are accurate in dollars, but the money moved through agency processes (FEMA, HHS, USDA, FRA, ARC) with no documented role for him |
 | [Steuben ICE Cooperation](/fact-checks/2026-02-08-steuben-ice-cooperation/) | Steuben County 287(g) agreement framed as model | **MISSING CONTEXT** — 11 ICE transfers in 5 years; taxpayer cost not disclosed |
 | [Steuben Rural Impact](/fact-checks/2026-02-08-steuben-rural-impact-summary/) | Federal policy impact on Steuben County | **MISSING CONTEXT** — $2,847/household tax cut; Medicaid, SNAP, and SSA losses substantially larger |
-| [Rural Medicaid Impact](/fact-checks/2026-02-09-medicaid-rural-impact-summary/) | Medicaid changes won't hurt rural communities | **MISSING CONTEXT** — 17,000+ NY-23 enrollees affected; 3 rural hospitals at risk |
-| [Rural SNAP Impact](/fact-checks/2026-02-09-snap-rural-impact-summary/) | "Not a single dollar cut" from SNAP | **MISSING CONTEXT** — 22,000+ NY-23 recipients; $186B national reduction; rural counties disproportionately affected |
-| [Rural VA Impact](/fact-checks/2026-02-09-va-rural-impact-summary/) | Advocates for veterans while voting for VA budget cuts | **MISSING CONTEXT** — $15B VA shortfall; 28 rural NY facilities at risk |
-| [Dunkirk Energy Costs](/fact-checks/2026-02-20-energy-costs-dunkirk/) | Clean energy driving electricity costs in Dunkirk area | **MISSING CONTEXT** — National Grid profits +43%; gas costs +29%; clean energy = 4.7% of increases |
-| [SCOTUS Tariff Ruling](/fact-checks/2026-02-20-scotus-tariff-ruling/) | Tariffs "proven effective" after SCOTUS strikes them 6–3 | **MISSING CONTEXT** — NY-23 farm exports down; ruling declared unconstitutional; economic harm documented |
+| [Rural Medicaid Impact](/fact-checks/2026-02-09-medicaid-rural-impact-summary/) | Medicaid changes won't hurt rural communities | **FALSE** — 17,000+ NY-23 enrollees affected; 3 rural hospitals at risk |
+| [Rural SNAP Impact](/fact-checks/2026-02-09-snap-rural-impact-summary/) | "Not a single dollar cut" from SNAP | **FALSE** — 22,000+ NY-23 recipients; $186B national reduction; rural counties disproportionately affected |
+| [Rural VA Impact](/fact-checks/2026-02-09-va-rural-impact-summary/) | Advocates for veterans while voting for VA budget cuts | **CONTRADICTION** — $15B VA shortfall; 28 rural NY facilities at risk |
+| [Dunkirk Energy Costs](/fact-checks/2026-02-20-energy-costs-dunkirk/) | Clean energy driving electricity costs in Dunkirk area | **MISLEADING** — National Grid profits +43%; gas costs +29%; clean energy = 4.7% of increases |
+| [SCOTUS Tariff Ruling](/fact-checks/2026-02-20-scotus-tariff-ruling/) | Tariffs "proven effective" after SCOTUS strikes them 6–3 | **FALSE** — NY-23 farm exports down; ruling declared unconstitutional; economic harm documented |
 
 ### January 2026
 
@@ -266,23 +266,23 @@ Each fact-check includes:
 | [Childcare Freeze](/fact-checks/2026-01-31-childcare-freeze/) | Minnesota fraud justifies NY freeze | **MISLEADING** - Different programs; no NY-specific fraud evidence cited |
 | [Maduro/Hernandez](/fact-checks/2026-01-20-maduro-hernandez-contrast/) | Celebrating arrest of drug trafficker | **INCONSISTENT** - While party pardoned convicted drug trafficker Hernandez |
 | [Epstein Files](/fact-checks/2026-01-14-epstein-files-discharge-petition/) | "I have never opposed the release" / "Working with Oversight colleagues" | **MISSING CONTEXT** - Did not sign petition; did not attend Wexner deposition. Updated Nov. 15: present at 1 of 17 committee Epstein interviews with public transcripts (Bill Clinton); no statement on the Nov. 10 final report |
-| [Premium Tax Credits](/fact-checks/2026-01-14-ptc-pivot/) | Response to constituent asking about PTCs | **NON-RESPONSIVE** - Pivoted to unrelated H.R.1 tax provisions |
+| [Premium Tax Credits](/fact-checks/2026-01-14-ptc-pivot/) | Response to constituent asking about PTCs | **DEFLECTION** - Pivoted to unrelated H.R.1 tax provisions |
 | [RFK Jr./MAHA](/fact-checks/2026-01-14-rfk-maha/) | Response to constituent opposing RFK Jr. | **NON-RESPONSIVE** - Praised agenda constituent opposed |
 | [Free Speech/AP](/fact-checks/2026-01-14-free-speech-ap-access/) | Defending AP restrictions | **DEFLECTION** - Cited unrelated H.R. 140 about social media |
 | [Hernandez Pardon](/fact-checks/2026-01-21-hernandez-pardon/) | "President acted within constitutional authority" | **DEFLECTION** - Pivoted to Biden autopen instead of addressing the concern |
-| [One Year / Real Results](/fact-checks/2026-01-22-one-year-real-results/) | "Historic" first-year legislative accomplishments | **DOCUMENTED PATTERN** — 4 bills passed; credit claimed for bipartisan/formula programs |
+| [One Year / Real Results](/fact-checks/2026-01-22-one-year-real-results/) | "Historic" first-year legislative accomplishments | **FALSE ATTRIBUTION** — 4 bills passed; credit claimed for bipartisan/formula programs |
 
 ### December 2025
 
 | Topic | Claim | Verdict |
 |-------|-------|---------|
-| [Farm Bill](/fact-checks/2025-12-farm-bill-victory/) | Claimed Farm Bill passage as personal victory | **MISSING CONTEXT** — Bipartisan bill; farm workforce provision excluded |
+| [Farm Bill](/fact-checks/2025-12-farm-bill-victory/) | Claimed Farm Bill passage as personal victory | **MISLEADING** — Bipartisan bill; farm workforce provision excluded |
 | [Farm Workforce](/fact-checks/2025-12-farm-workforce/) | "Fighting for farmers" while opposing Farm Workforce Modernization Act | **CONTRADICTION** — Agriculture Committee member; never co-sponsored H-2A expansion |
 | [Infrastructure Credit](/fact-checks/2025-12-infrastructure-credit/) | Announced infrastructure grants as personal deliveries | **FALSE ATTRIBUTION** — Formula grants available to all districts; Biden-era IIJA funding |
 | [Medicaid / Immigration](/fact-checks/2025-12-medicaid-immigration/) | "We are also removing illegal aliens from the Medicaid rolls" | **MISLEADING** — Undocumented immigrants have been ineligible for full Medicaid since 1996 |
 | [2025 Patterns Overview](/fact-checks/2025-12-rhetoric-vs-actions-overview/) | Year-end overview of documented rhetorical patterns | **DOCUMENTED PATTERN** — 5 recurring patterns across 40+ fact-checks |
 | [SNAP Cuts](/fact-checks/2025-12-snap-cuts/) | "Not a single dollar cut" from SNAP benefits | **FALSE** — CBO: $186B reduction; ~20% cut; largest in 30 years |
-| [Social Security Tax](/fact-checks/2025-12-social-security-tax/) | "$31,500 tax free" Social Security claim | **MISSING CONTEXT** — 64% already paid no tax; top deductions benefit highest earners |
+| [Social Security Tax](/fact-checks/2025-12-social-security-tax/) | "$31,500 tax free" Social Security claim | **MISLEADING** — 64% already paid no tax; top deductions benefit highest earners |
 | [Scaffold Law](/fact-checks/2025-12-worker-safety-scaffold-law/) | Scaffold Law reform framed as pro-worker | **MISSING CONTEXT** — Chamber-backed; reduces worker protections; preempts state law |
 
 ### October–November 2025
@@ -290,14 +290,14 @@ Each fact-check includes:
 | Topic | Claim | Verdict |
 |-------|-------|---------|
 | [Government Shutdown / ACA](/fact-checks/2025-10-government-shutdown-aca/) | "Shutting down government is not the solution" — said during the 44-day FY2026 standoff over ACA subsidies | **CONTRADICTION** — participated in the longest shutdown in U.S. history while blaming Democrats |
-| [Rural Hospitals / Medicaid](/fact-checks/2025-11-rural-hospitals-medicaid/) | Medicaid cuts won't close rural hospitals | **FALSE** — 30+ rural hospitals in NY at elevated risk; NY ranks #1 in vulnerability |
+| [Rural Hospitals / Medicaid](/fact-checks/2025-11-rural-hospitals-medicaid/) | Medicaid cuts won't close rural hospitals | **CONTRADICTION** — 30+ rural hospitals in NY at elevated risk; NY ranks #1 in vulnerability |
 
 ### July–September 2025
 
 | Topic | Claim | Verdict |
 |-------|-------|---------|
 | [Epstein Files](/fact-checks/2025-07-18-epstein-files-transparency/) | Voted NO on Epstein files amendment; later said he "never opposed" release | **CONTRADICTION** — July NO vote documented; November YES on near-identical bill |
-| [Veterans Support](/fact-checks/2025-08-veterans-support/) | "Fighting for our veterans" | **MISSING CONTEXT** — Voted for OBBBA cutting VA funding; silent on $15B VA shortfall |
+| [Veterans Support](/fact-checks/2025-08-veterans-support/) | "Fighting for our veterans" | **CONTRADICTION** — Voted for OBBBA cutting VA funding; silent on $15B VA shortfall |
 
 ### 2025 and Earlier
 
@@ -305,15 +305,15 @@ Each fact-check includes:
 |-------|-------|---------|
 | [Medicaid/OBBB](/fact-checks/2025-05-medicaid-coverage-cuts/) | "Not a single person in those categories [the disabled or the elderly] will lose coverage" | **FALSE** - CBO projected 1.3M people on both Medicare and Medicaid would lose Medicaid under the House-passed bill (they keep Medicare) |
 | [ACA Subsidies](/fact-checks/2025-11-aca-subsidies-false-claim/) | People making $300K-$400K get "free health care" | **FALSE** - They pay 8.5% of income minimum; most receive no subsidy |
-| [Rural Hospitals](/fact-checks/2025-10-rural-hospitals-pure-fiction/) | Closure concerns are "pure fiction" | **MOSTLY FALSE** - NY ranks #1 in at-risk rural hospitals |
+| [Rural Hospitals](/fact-checks/2025-10-rural-hospitals-pure-fiction/) | Closure concerns are "pure fiction" | **MISLEADING** - NY ranks #1 in at-risk rural hospitals |
 | [Westfield Memorial](/fact-checks/2025-10-rural-hospitals-pure-fiction/) | "Expanding its mission" | **MISLEADING** - Closed inpatient services, altered mission |
-| [RHTP](/fact-checks/2025-10-rural-hospitals-pure-fiction/) | "One of largest federal investments" | **MISSING CONTEXT** - Offsets only 37% of cuts he voted for |
+| [RHTP](/fact-checks/2025-10-rural-hospitals-pure-fiction/) | "One of largest federal investments" | Not rated separately — the fund offsets only 37% of the $137 billion in rural Medicaid cuts (KFF) |
 | [Citizens for Better Southern Tier](/fact-checks/2025-04-constituent-access-town-halls/) | "Soros-funded" through Indivisible | **NOT SUPPORTED** - Group denies affiliation/funding |
-| [Town Halls](/fact-checks/2025-04-constituent-access-town-halls/) | Monthly constituent engagement | **NO IN-PERSON TOWN HALLS** documented since January 2023 |
+| [Town Halls](/fact-checks/2025-04-constituent-access-town-halls/) | Monthly constituent engagement | **FALSE** — No in-person town halls documented since January 2023 |
 | [2022 Trump Endorsement](/fact-checks/2022-07-trump-endorsement-mailer/) | "CHOSEN BY PRESIDENT TRUMP" mailer | **MISLEADING** - Trump hadn't endorsed for Congress during primary |
-| [Buffalo VA](/fact-checks/2024-08-va-healthcare-shortfall/) | "Not a budgetary problem" but "incompetence" | **PARTIALLY SUPPORTED** for Buffalo specifically; omits system-wide $15B shortfall |
-| [Pharmacy Closures](/fact-checks/2025-12-pharmacy-crisis-pbm-reform/) | "Over 2,200" since late 2024 | **SUBSTANTIALLY ACCURATE** per multiple independent sources |
-| [Energy/Environment](/fact-checks/2025-12-energy-policy-oil-gas/) | Protecting "consumer choice" | **CONFLICT OF INTEREST** - $66,466 from oil/gas; 3% environmental score |
+| [Buffalo VA](/fact-checks/2024-08-va-healthcare-shortfall/) | "Not a budgetary problem" but "incompetence" | **CONTRADICTION** — "Incompetence" holds for Buffalo specifically; omits the system-wide $15B shortfall |
+| [Pharmacy Closures](/fact-checks/2025-12-pharmacy-crisis-pbm-reform/) | "Over 2,200" since late 2024 | **MISSING CONTEXT** — The "over 2,200" figure is substantially accurate per multiple independent sources |
+| [Energy/Environment](/fact-checks/2025-12-energy-policy-oil-gas/) | Protecting "consumer choice" | **DOCUMENTED PATTERN** — $66,466 from oil/gas; 3% environmental score |
 
 ---
 
