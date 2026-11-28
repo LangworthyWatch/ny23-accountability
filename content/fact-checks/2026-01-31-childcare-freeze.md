@@ -144,7 +144,7 @@ The response blames Governor Hochul for not being "fully transparent" but doesn'
 
 ## Related Entries
 
-* [Medicaid and Immigration: False "Removing Illegal Aliens" Claim](/fact-checks/2025-12-medicaid-immigration/)
+* [Medicaid and Immigration: Misleading "Removing Illegal Aliens" Claim](/fact-checks/2025-12-medicaid-immigration/)
 * [SNAP Cuts: "Not a Single Dollar Cut"](/fact-checks/2025-12-snap-cuts/)
 
 ## Sources

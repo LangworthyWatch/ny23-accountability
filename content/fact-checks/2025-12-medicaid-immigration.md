@@ -1,12 +1,12 @@
 ---
-title: "Immigration: Claiming to 'Remove Illegal Aliens from Medicaid' When Federal Law Already Prohibits Their Enrollment"
+title: "Immigration: Claiming to Be 'Removing Illegal Aliens from the Medicaid Rolls' When Federal Law Already Prohibits Their Enrollment"
 date: 2025-12-30
 draft: false
 topic: "Healthcare / Immigration"
 claim_date: "May 12, 2025"
 source: "Press Release, House Energy and Commerce Committee Reconciliation Bill"
-source_url: "https://langworthy.house.gov/"
-archived_url: ""
+source_url: "https://langworthy.house.gov/media/press-releases/congressman-nick-langworthy-releases-statement-supporting-house-energy-and"
+archived_url: "https://web.archive.org/web/20261016170245/https://langworthy.house.gov/media/press-releases/congressman-nick-langworthy-releases-statement-supporting-house-energy-and"
 verdict: "MISLEADING"
 tags: ["healthcare", "immigration", "medicaid", "misleading-claim"]
 counties: ["district-wide"]
@@ -14,7 +14,7 @@ counties: ["district-wide"]
 
 ## Why This Matters for NY-23
 
-When lawmakers claim to be "removing illegal aliens from Medicaid," they're describing people who **already can't enroll** — federal law has prohibited it since 1996. Meanwhile, the same bill cuts $911 billion from Medicaid overall, threatening the rural hospitals that serve U.S. citizens throughout Allegany, Cattaraugus, Chautauqua, and Steuben counties. The immigration rhetoric obscures what the bill actually does to healthcare access for NY-23 families.
+When lawmakers claim to be "removing illegal aliens from the Medicaid rolls," they're describing people who **already can't enroll** — federal law has prohibited it since 1996. Meanwhile, the same bill cuts $911 billion from Medicaid overall, threatening the rural hospitals that serve U.S. citizens throughout Allegany, Cattaraugus, Chautauqua, and Steuben counties. The immigration rhetoric obscures what the bill actually does to healthcare access for NY-23 families.
 
 ---
 
@@ -53,7 +53,7 @@ The Personal Responsibility and Work Opportunity Reconciliation Act (PRWORA) of 
 
 **The claim implies removing people who are already ineligible by law.**
 
-If undocumented immigrants cannot enroll in Medicaid except for emergency care that hospitals are required by law to provide, what exactly is being "removed" from the rolls?
+If undocumented immigrants cannot enroll in Medicaid except for emergency care that hospitals are required by law to provide, what exactly is being removed from the rolls?
 
 ---
 
@@ -67,7 +67,7 @@ The reconciliation bill Langworthy supported (which became part of H.R. 1, the O
 - States required to check immigration databases
 
 **What it does NOT do:**
-- It does not "remove illegal aliens from Medicaid" because they were never eligible for enrollment in the first place
+- It does not remove "illegal aliens from the Medicaid rolls," as he put it, because they were never eligible for enrollment in the first place
 - It does not change Emergency Medicaid (hospitals still must provide emergency care)
 - It does not address the fundamental eligibility rules established in 1996
 
@@ -77,7 +77,7 @@ The reconciliation bill Langworthy supported (which became part of H.R. 1, the O
 
 **What this rhetoric obscures:**
 
-While claiming to "remove illegal aliens," the bill Langworthy supported actually:
+While claiming to be "removing illegal aliens from the Medicaid rolls," the bill Langworthy supported actually:
 - Cuts **$911 billion from Medicaid** over 10 years (KFF estimate)
 - Ends Medicaid coverage for **1.3 million dually eligible** seniors and people with disabilities, who keep Medicare (CBO's estimate for the House-passed bill)
 - Threatens rural hospitals already at risk of closure
@@ -95,7 +95,7 @@ This is not an isolated claim. Langworthy has repeatedly used immigration rhetor
 
 | Date | Claim | Actual Impact |
 |------|-------|--------------|
-| May 2025 | "Removing illegal aliens from Medicaid" | $911B in cuts to program serving citizens |
+| May 2025 | "Removing illegal aliens from the Medicaid rolls" | $911B in cuts to program serving citizens |
 | May 2025 | "Not a single person" loses coverage | CBO: 1.3M dually eligible lose Medicaid (House-passed bill) |
 
 ---
@@ -113,7 +113,7 @@ This is not an isolated claim. Langworthy has repeatedly used immigration rhetor
 
 ## In Plain Language
 
-"Removing illegal aliens from Medicaid" sounds like it would save money and reduce fraud. But undocumented immigrants **already cannot enroll in Medicaid** — that's been federal law since 1996.
+"Removing illegal aliens from the Medicaid rolls" sounds like it would save money and reduce fraud. But undocumented immigrants **already cannot enroll in Medicaid** — that's been federal law since 1996.
 
 The only exception is "Emergency Medicaid," which isn't insurance for immigrants — it's hospital reimbursement for emergency care that federal law (EMTALA) requires hospitals to provide regardless of immigration status. Hospitals can't turn away someone having a heart attack.
 
@@ -123,13 +123,13 @@ So what does the bill actually do? It adds paperwork requirements for citizens t
 
 ## Questions This Raises
 
-1. If undocumented immigrants have been ineligible for Medicaid since 1996, what is actually being "removed"?
+1. If undocumented immigrants have been ineligible for Medicaid since 1996, what is actually being removed?
 
 2. Why use immigration rhetoric to justify cuts that primarily affect U.S. citizens in rural communities?
 
 3. How many NY-23 constituents understand that Emergency Medicaid is hospital reimbursement for legally-required care, not insurance coverage?
 
-4. Does claiming to "remove illegal aliens" from Medicaid misrepresent the actual impact of $911 billion in cuts to rural healthcare?
+4. Does claiming to be "removing illegal aliens from the Medicaid rolls" misrepresent the actual impact of $911 billion in cuts to rural healthcare?
 
 ---
 
@@ -170,5 +170,7 @@ So what does the bill actually do? It adds paperwork requirements for citizens t
 **Correction (November 27, 2026):** This entry said the bill "reduces coverage for 1.3 million dually eligible" people and, in the timeline, "1.3M+." CBO's estimate is 1.3 million, for the House-passed bill; those people would lose Medicaid but keep Medicare.
 
 **Correction (November 28, 2026):** The op-ed quote read "remove dead people, illegal immigrants...". The column as published says "removing dead people, illegal immigrants, and able-bodied adults who refuse to work from the Medicaid rolls"; the quote now matches it.
+
+**Correction (November 28, 2026), quotations:** The title and six passages, plus a line on the fact-check index, put versions of "remove illegal aliens from Medicaid" in quotation marks. Those were not his exact words. His May 12, 2025 statement says "We are also removing illegal aliens from the Medicaid rolls," and the title and passages now quote that. The source link, which pointed to the House website's home page, now points to the statement itself ([archived](https://web.archive.org/web/20261016170245/https://langworthy.house.gov/media/press-releases/congressman-nick-langworthy-releases-statement-supporting-house-energy-and)). The site's fact-check index listed this entry as FALSE; the entry's verdict is MISLEADING, and the index now matches it.
 
 **Last updated:** November 28, 2026 (corrections). Previously updated December 30, 2025

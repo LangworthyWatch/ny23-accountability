@@ -279,7 +279,7 @@ Each fact-check includes:
 | [Farm Bill](/fact-checks/2025-12-farm-bill-victory/) | Claimed Farm Bill passage as personal victory | **MISSING CONTEXT** — Bipartisan bill; farm workforce provision excluded |
 | [Farm Workforce](/fact-checks/2025-12-farm-workforce/) | "Fighting for farmers" while opposing Farm Workforce Modernization Act | **CONTRADICTION** — Agriculture Committee member; never co-sponsored H-2A expansion |
 | [Infrastructure Credit](/fact-checks/2025-12-infrastructure-credit/) | Announced infrastructure grants as personal deliveries | **FALSE ATTRIBUTION** — Formula grants available to all districts; Biden-era IIJA funding |
-| [Medicaid / Immigration](/fact-checks/2025-12-medicaid-immigration/) | "Removing illegal aliens from Medicaid" | **FALSE** — Non-citizens have been ineligible for Medicaid since 1996 |
+| [Medicaid / Immigration](/fact-checks/2025-12-medicaid-immigration/) | "We are also removing illegal aliens from the Medicaid rolls" | **MISLEADING** — Undocumented immigrants have been ineligible for full Medicaid since 1996 |
 | [2025 Patterns Overview](/fact-checks/2025-12-rhetoric-vs-actions-overview/) | Year-end overview of documented rhetorical patterns | **DOCUMENTED PATTERN** — 5 recurring patterns across 40+ fact-checks |
 | [SNAP Cuts](/fact-checks/2025-12-snap-cuts/) | "Not a single dollar cut" from SNAP benefits | **FALSE** — CBO: $186B reduction; ~20% cut; largest in 30 years |
 | [Social Security Tax](/fact-checks/2025-12-social-security-tax/) | "$31,500 tax free" Social Security claim | **MISSING CONTEXT** — 64% already paid no tax; top deductions benefit highest earners |
@@ -333,7 +333,7 @@ Based on analysis of 80+ fact-checks, these patterns emerge:
 ### Pattern 3: Semantic Deception ("Technically True" = Functionally False)
 - "No SNAP cuts" when $186B less will be spent and millions lose access
 - "88% won't pay Social Security tax" when 64% already didn't pay
-- "Remove illegal aliens from Medicaid" when they've been ineligible since 1996
+- "Removing illegal aliens from the Medicaid rolls" when they've been ineligible since 1996
 - "Three bills passed committee" when only two actually did
 
 ### Pattern 4: Deflect to Biden/Democrats
