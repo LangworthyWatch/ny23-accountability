@@ -35,7 +35,7 @@ Rep. Nick Langworthy posted a House GOP graphic promoting the "One Big Beautiful
 
 ## What the Record Shows
 
-### Claim 1: Child Tax Credit up to $2,200 per child — ACCURATE
+### Claim 1: Child Tax Credit up to $2,200 per child — MOSTLY TRUE
 
 The OBBBA increased the Child Tax Credit from $2,000 to $2,200 per child starting with the 2025 tax year. This figure is correct. However, the post omits a significant limitation: the refundable portion (the amount families can receive even if their tax liability is zero or low) is capped at $1,700. For the lowest-income working families — who often have little or no tax liability — the full $2,200 is not accessible. The increase is real; it is not universally available.
 
@@ -43,17 +43,17 @@ The law also added a new requirement that both parents (if filing jointly) must 
 
 *In plain language:* The CTC increase is real — but it's $200 per child, not a transformative change. And for the lowest-income families who owe little or no federal income tax, the full amount isn't accessible.
 
-### Claim 2: Child Care Credit up to $3,000 (one) / $6,000 (two+) — ACCURATE BUT MISLEADING
+### Claim 2: Child Care Credit up to $3,000 (one) / $6,000 (two+) — MISLEADING
 
 The $3,000 and $6,000 figures are real, but they represent the *expense caps* on which the credit percentage is calculated — not the credit amounts themselves. The actual credit is a percentage of those expenses, ranging from 20% to 50% depending on income, under the OBBBA's revised rate structure (effective 2026). A family with one child would receive a maximum credit of $1,500 (50% of $3,000) — not $3,000. The graphic presents expense caps as if they were the credit values. This is standard GOP messaging, but it overstates the dollar benefit to the reader.
 
 *In plain language:* The graphic says "up to $3,000." The actual maximum credit for one child is $1,500. The difference matters — especially for families budgeting based on what their representative told them they'd get.
 
-### Claim 3: Dependent Care FSA cap rises to $7,500 — ACCURATE WITH TIMING CAVEAT
+### Claim 3: Dependent Care FSA cap rises to $7,500 — MOSTLY TRUE
 
 The OBBBA did increase the Dependent Care FSA annual contribution limit from $5,000 to $7,500. This is the first increase since 1986. However, the increase takes effect January 1, 2026 — not retroactively for 2025. Additionally, this is an employer-offered benefit; not all workers have access to a Dependent Care FSA. Workers in low-wage jobs, gig employment, or at small employers may not have this option at all.
 
-### Claim 4: "Trump Accounts" — $1,000 per newborn — ACCURATE WITH CAVEATS
+### Claim 4: "Trump Accounts" — $1,000 per newborn — MOSTLY TRUE
 
 The federal government will contribute a one-time $1,000 deposit to Trump Accounts for U.S. citizen children born between 2025 and 2028, provided an account is established. However, the OBBBA does not require Treasury or private financial firms to offer these accounts — meaning uptake is not automatic or guaranteed. Brookings Institution's analysis flagged open questions about "workability in practice." Withdrawals are generally prohibited until the child turns 18, and funds must be invested in limited mutual fund or ETF options tied to U.S. stock indexes.
 
@@ -124,5 +124,7 @@ The same working families Langworthy frames as "at the front of the line" for ta
 ---
 
 **Citation correction (November 27, 2026):** This entry linked CBO publication 61387 as "Estimated Budgetary Effects of H.R. 1 (July 2025)." Publication 61387 is CBO's June 12, 2025 distributional analysis of the House-passed bill. The coverage figures come from CBO's table for the enacted law (publication 61367), which puts the marketplace share at 2.1 million; the 2.4 million this entry gave included interactions among the policies.
+
+**Verdict label change (November 28, 2026):** The four claim headings used labels outside the site's standard list. "ACCURATE" and "ACCURATE WITH (TIMING) CAVEAT(S)" are now MOSTLY TRUE ("accurate but missing context"); "ACCURATE BUT MISLEADING" is now MISLEADING. The findings and the overall verdict, MISSING CONTEXT, are unchanged.
 
 *Last updated: November 27, 2026 (citation correction). Previously updated April 17, 2026*

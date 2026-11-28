@@ -33,7 +33,7 @@ This shutdown affected federal workers throughout the district, delayed tax refu
 
 ### Claim 1: "Always have been" opposed to shutdowns
 
-**Verdict: CORRECTION — prior FALSE rating withdrawn**
+**Verdict: TRUE** (on his voting record; a prior FALSE rating was withdrawn June 15, 2026)
 
 This entry originally rated the claim FALSE on the basis that Langworthy voted **NO** on H.R. 10545 in December 2024. That was a factual error (see the correction note above). The corrected record, from the House Clerk's roll calls:
 
@@ -47,7 +47,26 @@ This entry originally rated the claim FALSE on the basis that Langworthy voted *
 | September 2025 | House CR | YES | Passed House, failed Senate |
 | November 2025 | Shutdown-ending bill | YES | Passed 222–209 |
 
-The December 2024 votes do not show Langworthy voting against a continuing resolution, so they do not support a FALSE rating on this claim. This site is not assigning a new verdict to the underlying "always opposed" statement on the current record.
+The December 2024 votes do not show Langworthy voting against a continuing resolution, so they do not support a FALSE rating on this claim.
+
+**His full record (added November 28, 2026).** We checked every House roll call from January 2023 through November 19, 2026. On every recorded vote to fund the government or end a funding lapse, he voted yes, and he missed none: the stopgap bills of September and November 2023, January and February 2024, September 2024 (including the failed Republican version), December 2024 and September 2025; the full-year funding packages of March 2024, March 2025 and February 2026; the November 12, 2025 vote that ended the fall shutdown; the March 5, 2026 Homeland Security funding bill; and the July 21, 2026 stopgap for fiscal 2027. His only no votes on funding bills were on procedural motions to recommit, plus the April 2024 Ukraine aid bill, which was not a shutdown measure.
+
+| Date | Measure | Result | Langworthy |
+|------|---------|--------|------------|
+| Sep 30, 2023 | H.R. 5860, Continuing Appropriations Act, 2024 (Roll Call 513) | Passed | Yea |
+| Nov 14, 2023 | H.R. 6363, Further Continuing Appropriations Act (Roll Call 658) | Passed | Yea |
+| Jan 18, 2024 | H.R. 2872, Further Additional Continuing Appropriations Act (Roll Call 15) | Passed | Yea |
+| Mar 6 and 22, 2024 | FY2024 funding packages, H.R. 4366 and H.R. 2882 (Roll Calls 64, 102) | Passed | Yea |
+| Sep 25, 2024 | H.R. 9747, Continuing Appropriations Act, 2025 (Roll Call 450) | Passed | Yea |
+| Dec 20, 2024 | H.R. 10545, American Relief Act, 2025 (Roll Call 517) | Passed | Yea |
+| Mar 11, 2025 | H.R. 1968, Full-Year Continuing Appropriations Act (Roll Call 70) | Passed | Yea |
+| Sep 19, 2025 | H.R. 5371, Continuing Appropriations Act, 2026 (Roll Call 281) | Passed House | Yea |
+| Nov 12, 2025 | H.R. 5371, Senate amendment, ending the shutdown (Roll Call 285) | Passed | Yea |
+| Jul 21, 2026 | H.R. 9770, continuing appropriations for FY2027 (Roll Call 272) | Passed | Yea |
+
+The complete list, with every roll call and the Clerk records, is retained in the site's research files.
+
+**Later context.** After this statement, on March 27, 2026, he voted for the rule (H. Res. 1142, Roll Call 108) under which the House did not accept the Senate-passed Homeland Security funding bill (H.R. 7147) and instead sent it back with a House amendment. The Senate tabled the House version on April 2. The House accepted the Senate version by voice vote on April 30, and it became law that day (Public Law 119-86). There is no recorded vote on that final step.
 
 ---
 
@@ -85,7 +104,7 @@ The Democratic appropriations proposal would cut ICE by **$115 million out of ap
 
 ### Claim 4: Tensions in Minnesota followed "defund ICE" push
 
-**Verdict: CAUSALLY REVERSED**
+**Verdict: FALSE ATTRIBUTION** (causally reversed)
 
 The timeline shows the Minneapolis shootings **caused** the funding dispute, not the other way around:
 
@@ -140,11 +159,11 @@ Senator John Kennedy (R-LA): Negotiations would be "about as productive and effi
 
 | Claim | Verdict |
 |-------|---------|
-| "I have always been opposed to shutdowns" | **CORRECTION** — prior FALSE rating withdrawn; the December 2024 record shows YEA votes on both CRs (see correction note) |
+| "I have always been opposed to shutdowns" | **TRUE** — Yea on every recorded vote to fund the government or end a lapse, 2023 to 2026; prior FALSE rating withdrawn June 15 (see correction note) |
 | Democrats "refused to fund" DHS | **MISLEADING** — accepted temporary funding pending reforms |
 | Democrats want to "defund ICE" | **MOSTLY FALSE** — seeking reforms; ICE has $75B already |
-| Tensions rose in Minnesota after "defund" push | **CAUSALLY REVERSED** — shootings caused the dispute |
-| "Bipartisan deal framework exists" | **TRUE but INCOMPLETE** — procedural only, not on reforms |
+| Tensions rose in Minnesota after "defund" push | **FALSE ATTRIBUTION** — causally reversed: the shootings caused the dispute |
+| "Bipartisan deal framework exists" | **MOSTLY TRUE** — procedural only, not on reforms |
 
 ---
 
@@ -178,4 +197,6 @@ Senator John Kennedy (R-LA): Negotiations would be "about as productive and effi
 
 **Note:** This entry documents publicly available information from congressional records and news coverage. Readers may draw their own conclusions.
 
-*Last updated: June 15, 2026 (corrected)*
+**Verdict label change (November 28, 2026):** The "always been opposed to shutdowns" claim, left unrated after the June 15 correction, is now rated TRUE after a check of every House roll call from January 2023 through November 2026. Two other claim labels outside the site's standard list were converted: "CAUSALLY REVERSED" is now FALSE ATTRIBUTION, and "TRUE but INCOMPLETE" is now MOSTLY TRUE. The overall verdict, MISLEADING, is unchanged.
+
+*Last updated: November 28, 2026 (verdict labels; shutdown record). Previously updated June 15, 2026 (corrected)*

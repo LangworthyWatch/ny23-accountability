@@ -7,7 +7,7 @@ claim_date: "March 21–28, 2026"
 source: "Facebook Posts"
 source_url: "https://www.audacy.com/wben/news/local/nearing-recess-langworthy-says-senate-holding-up-tsa-deal"
 archived_url: ""
-verdict: "PARTIALLY TRUE"
+verdict: "MOSTLY TRUE"
 tags: ["tsa", "shutdown", "dhs", "labor", "pay-tsa-act", "aviation", "government-funding", "fact-check"]
 counties: ["district-wide"]
 ---
@@ -55,7 +55,7 @@ The bill creates a **Transportation Security Trust Fund** financed by the Aviati
 
 ## Claim 1: "I Don't Support Government Shutdowns"
 
-**Verdict: CORRECTION — prior CONTRADICTION rating withdrawn**
+**Verdict: TRUE** (on his voting record; a prior CONTRADICTION rating was withdrawn June 15, 2026)
 
 This entry originally rated the claim a CONTRADICTION, citing a December 2024 vote against a continuing resolution. That was a factual error (see the correction note above).
 
@@ -68,7 +68,24 @@ The corrected December 2024 record, from the House Clerk's roll calls:
 
 Langworthy voted in favor of both December 2024 continuing resolutions, so that record does not support a CONTRADICTION verdict on his "doesn't support shutdowns" statement. A companion entry that had rated a related claim FALSE on the same erroneous vote has also been corrected. See: [Shutdown Statement: Multiple Misleading Claims About Democrats, ICE, and His Own Record](/fact-checks/2026-02-02-shutdown-defund-ice/).
 
-This site is not assigning a new verdict to the underlying "doesn't support shutdowns" statement on the current record.
+**His full record (added November 28, 2026).** We checked every House roll call from January 2023 through November 19, 2026. On every recorded vote to fund the government or end a funding lapse, he voted yes, and he missed none: the stopgap bills of September and November 2023, January and February 2024, September 2024 (including the failed Republican version), December 2024 and September 2025; the full-year funding packages of March 2024, March 2025 and February 2026; the November 12, 2025 vote that ended the fall shutdown; the March 5, 2026 Homeland Security funding bill; and the July 21, 2026 stopgap for fiscal 2027. His only no votes on funding bills were on procedural motions to recommit, plus the April 2024 Ukraine aid bill, which was not a shutdown measure.
+
+| Date | Measure | Result | Langworthy |
+|------|---------|--------|------------|
+| Sep 30, 2023 | H.R. 5860, Continuing Appropriations Act, 2024 (Roll Call 513) | Passed | Yea |
+| Nov 14, 2023 | H.R. 6363, Further Continuing Appropriations Act (Roll Call 658) | Passed | Yea |
+| Jan 18, 2024 | H.R. 2872, Further Additional Continuing Appropriations Act (Roll Call 15) | Passed | Yea |
+| Mar 6 and 22, 2024 | FY2024 funding packages, H.R. 4366 and H.R. 2882 (Roll Calls 64, 102) | Passed | Yea |
+| Sep 25, 2024 | H.R. 9747, Continuing Appropriations Act, 2025 (Roll Call 450) | Passed | Yea |
+| Dec 20, 2024 | H.R. 10545, American Relief Act, 2025 (Roll Call 517) | Passed | Yea |
+| Mar 11, 2025 | H.R. 1968, Full-Year Continuing Appropriations Act (Roll Call 70) | Passed | Yea |
+| Sep 19, 2025 | H.R. 5371, Continuing Appropriations Act, 2026 (Roll Call 281) | Passed House | Yea |
+| Nov 12, 2025 | H.R. 5371, Senate amendment, ending the shutdown (Roll Call 285) | Passed | Yea |
+| Jul 21, 2026 | H.R. 9770, continuing appropriations for FY2027 (Roll Call 272) | Passed | Yea |
+
+The complete list, with every roll call and the Clerk records, is retained in the site's research files.
+
+**Later context.** After this statement, on March 27, 2026, he voted for the rule (H. Res. 1142, Roll Call 108) under which the House did not accept the Senate-passed Homeland Security funding bill (H.R. 7147) and instead sent it back with a House amendment. The Senate tabled the House version on April 2. The House accepted the Senate version by voice vote on April 30, and it became law that day (Public Law 119-86). There is no recorded vote on that final step.
 
 ### The FY2026 Shutdown Record
 
@@ -88,7 +105,7 @@ Langworthy voted **YES** on the November 2025 bill that ended the 43-day shutdow
 
 ## Claim 2: The Pay TSA Act Is a Real Fix
 
-**Verdict: PARTIALLY TRUE — with important context**
+**Verdict: MOSTLY TRUE — with important context**
 
 The bill addresses a genuine structural problem: aviation security fees are being diverted from their stated purpose, and TSA workers bear the financial and professional cost of that diversion and shutdown politics.
 
@@ -189,4 +206,6 @@ The Trump directive may render the Pay TSA Act moot for the current shutdown —
 
 **Note:** This entry documents publicly available information from official agency data, congressional vote records, news organizations, and the representative's own statements. Readers may draw their own conclusions.
 
-*Last updated: June 15, 2026 (corrected)*
+**Verdict label change (November 28, 2026):** The "I don't support government shutdowns" claim, left unrated after the June 15 correction, is now rated TRUE after a check of every House roll call from January 2023 through November 2026. The bill claim and the overall verdict were "PARTIALLY TRUE," which is not one of the site's standard verdicts; both are now MOSTLY TRUE ("accurate but missing context"): the bill is a real fix for paying TSA workers during shutdowns, and it does not prevent shutdowns.
+
+*Last updated: November 28, 2026 (verdict labels; shutdown record). Previously updated June 15, 2026 (corrected)*

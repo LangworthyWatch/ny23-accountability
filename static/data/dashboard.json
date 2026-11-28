@@ -3,29 +3,27 @@
   "total": 191,
   "top_verdict": "MISSING CONTEXT",
   "verdicts": {
-    "MISSING CONTEXT": 68,
-    "MISLEADING": 40,
+    "MISSING CONTEXT": 69,
+    "MISLEADING": 39,
     "DOCUMENTED PATTERN": 36,
+    "MOSTLY TRUE": 13,
     "CONTRADICTION": 13,
-    "MOSTLY TRUE": 11,
     "FALSE": 10,
     "FALSE ATTRIBUTION": 4,
-    "MULTIPLE": 3,
-    "DEFLECTION": 3,
-    "PARTIALLY TRUE": 1,
-    "NON-RESPONSIVE": 1,
-    "INCONSISTENT": 1
+    "DEFLECTION": 4,
+    "MOSTLY FALSE": 2,
+    "NON-RESPONSIVE": 1
   },
   "verdicts_normalized": [
     {
       "label": "MISSING CONTEXT",
-      "count": 68,
-      "pct": 35.6
+      "count": 69,
+      "pct": 36.1
     },
     {
       "label": "MISLEADING",
-      "count": 40,
-      "pct": 20.9
+      "count": 39,
+      "pct": 20.4
     },
     {
       "label": "DOCUMENTED PATTERN",
@@ -33,14 +31,14 @@
       "pct": 18.8
     },
     {
-      "label": "CONTRADICTION",
-      "count": 14,
-      "pct": 7.3
+      "label": "MOSTLY TRUE",
+      "count": 13,
+      "pct": 6.8
     },
     {
-      "label": "MOSTLY TRUE",
-      "count": 12,
-      "pct": 6.3
+      "label": "CONTRADICTION",
+      "count": 13,
+      "pct": 6.8
     },
     {
       "label": "FALSE",
@@ -53,14 +51,14 @@
       "pct": 2.1
     },
     {
-      "label": "MULTIPLE",
-      "count": 3,
-      "pct": 1.6
+      "label": "DEFLECTION",
+      "count": 4,
+      "pct": 2.1
     },
     {
-      "label": "DEFLECTION",
-      "count": 3,
-      "pct": 1.6
+      "label": "MOSTLY FALSE",
+      "count": 2,
+      "pct": 1.0
     },
     {
       "label": "NON-RESPONSIVE",
@@ -999,7 +997,7 @@
     {
       "title": "Pay TSA Act: A Partial Fix \u2014 Pays TSA Workers During Shutdowns, but Doesn't Prevent Them",
       "date": "2026-03-21",
-      "verdict": "PARTIALLY TRUE",
+      "verdict": "MOSTLY TRUE",
       "topic": "Government Operations",
       "url": "/fact-checks/2026-03-21-pay-tsa-act/"
     },
@@ -1041,7 +1039,7 @@
     {
       "title": "Defense Suppliers Visit: Wrong Company Name, Wrong City, Understated Employment",
       "date": "2026-03-08",
-      "verdict": "MISLEADING",
+      "verdict": "MOSTLY TRUE",
       "topic": "Defense",
       "url": "/fact-checks/2026-03-08-defense-suppliers-visit/"
     },
@@ -1083,7 +1081,7 @@
     {
       "title": "Operation Epic Fury: Eight Claims from Langworthy's Statement, Checked Against the Record",
       "date": "2026-02-28",
-      "verdict": "MULTIPLE",
+      "verdict": "MISSING CONTEXT",
       "topic": "Foreign Policy",
       "url": "/fact-checks/2026-02-28-epic-fury-statement/"
     },
@@ -1125,7 +1123,7 @@
     {
       "title": "State of the Union 2026: Nine Claims from Langworthy's Response, Checked Against the Data",
       "date": "2026-02-25",
-      "verdict": "MULTIPLE",
+      "verdict": "MOSTLY FALSE",
       "topic": "Economy",
       "url": "/fact-checks/2026-02-25-sotu-2026-claims/"
     },
@@ -1139,7 +1137,7 @@
     {
       "title": "February 2026 Telephone Town Hall: Claims vs. Record",
       "date": "2026-02-25",
-      "verdict": "MULTIPLE",
+      "verdict": "MOSTLY FALSE",
       "topic": "Constituent Service",
       "url": "/fact-checks/2026-02-telephone-town-hall/"
     },
@@ -1321,7 +1319,7 @@
     {
       "title": "Venezuela/Maduro: Supporting Arrest of Drug Trafficker While Defending Pardon of Another",
       "date": "2026-01-20",
-      "verdict": "INCONSISTENT",
+      "verdict": "DEFLECTION",
       "topic": "Foreign Policy",
       "url": "/fact-checks/2026-01-20-maduro-hernandez-contrast/"
     },

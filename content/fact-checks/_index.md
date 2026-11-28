@@ -150,46 +150,46 @@ Each fact-check includes:
 | ["Big Brother" / FISA Vote](/fact-checks/2026-04-30-bigbrother-fisa-car-surveillance/) | Posted "Big Brother has no place spying on you" same day he voted to extend warrantless FBI surveillance of Americans' communications (FISA 702, Roll 155) | **CONTRADICTION** |
 | [Minnesota Fraud — Comparative](/fact-checks/2026-04-30-minnesota-fraud-comparative/) | Minnesota fraud is real; Arizona had $2.5B Medicaid fraud under a Republican governor with no Langworthy Newsmax appearances; $9B figure is a disputed estimate | **MISSING CONTEXT** |
 |-------|-------|---------|
-| [OBBBA Working Families](/fact-checks/2026-04-17-obbba-working-families/) | CTC "up to $2,200 per child" | **ACCURATE** — Refundable portion capped at $1,700; new SSN requirement limits some families |
+| [OBBBA Working Families](/fact-checks/2026-04-17-obbba-working-families/) | CTC "up to $2,200 per child" | **MOSTLY TRUE** — Refundable portion capped at $1,700; new SSN requirement limits some families |
 | [OBBBA Working Families](/fact-checks/2026-04-17-obbba-working-families/) | Child Care Credit "up to $3,000/$6,000" | **MISLEADING** — Figures are expense caps, not credit amounts; actual credit is 20–50% of those |
-| [OBBBA Working Families](/fact-checks/2026-04-17-obbba-working-families/) | Dependent Care FSA cap to $7,500 | **ACCURATE** with caveat — Effective 2026; employer-dependent; not universally accessible |
-| [OBBBA Working Families](/fact-checks/2026-04-17-obbba-working-families/) | Trump Accounts: $1,000 per newborn | **ACCURATE** with caveat — Not automatic; locked until age 18; Brookings flags workability |
+| [OBBBA Working Families](/fact-checks/2026-04-17-obbba-working-families/) | Dependent Care FSA cap to $7,500 | **MOSTLY TRUE** — Effective 2026; employer-dependent; not universally accessible |
+| [OBBBA Working Families](/fact-checks/2026-04-17-obbba-working-families/) | Trump Accounts: $1,000 per newborn | **MOSTLY TRUE** — Not automatic; locked until age 18; Brookings flags workability |
 | [OBBBA Working Families](/fact-checks/2026-04-17-obbba-working-families/) | Overall: "lower costs for working families" | **MISSING CONTEXT** — Same law cut Medicaid (10M lose coverage) and SNAP ($186B reduction) |
 | [ActBlue Subpoena](/fact-checks/2026-04-16-actblue-subpoena-compliance/) | "We are demanding subpoena compliance" | **MISSING CONTEXT** — Langworthy is a committee member, not a signatory or lead; letter signed by 3 chairmen |
 | [ActBlue Subpoena](/fact-checks/2026-04-16-actblue-subpoena-compliance/) | ActBlue "funneling billions" while "evading scrutiny" | **MISSING CONTEXT** — Legal conduit; investigation is about screening gaps, not the platform's legitimacy; no mention of WinRed |
 | [Crime Victims List](/fact-checks/2026-04-10-immigration-crime-victims-list/) | Seven women listed as "lives stolen by illegals" | **MISLEADING** — Megan Bos: no murder charge filed; cause of death officially undetermined by coroner |
-| [Crime Victims List](/fact-checks/2026-04-10-immigration-crime-victims-list/) | Sheridan Gorman, Laken Riley, Rachel Morin, Nungaray, Tibbetts, Hamilton cases | **CONFIRMED** with minor nuances (Kayla Hamilton entered via formal CBP unaccompanied-minor process) |
-| [WFTC / IRS Refunds](/fact-checks/2026-04-07-wftc-refund-claims/) | "Average IRS tax refund is up 11%" | **CONFIRMED** — IRS data shows 11.1% increase as of March 27, 2026 |
+| [Crime Victims List](/fact-checks/2026-04-10-immigration-crime-victims-list/) | Sheridan Gorman, Laken Riley, Rachel Morin, Nungaray, Tibbetts, Hamilton cases | **MOSTLY TRUE** — confirmed, with minor nuances (Kayla Hamilton entered via formal CBP unaccompanied-minor process) |
+| [WFTC / IRS Refunds](/fact-checks/2026-04-07-wftc-refund-claims/) | "Average IRS tax refund is up 11%" | **TRUE** — IRS data shows 11.1% increase as of March 27, 2026 |
 | [WFTC / IRS Refunds](/fact-checks/2026-04-07-wftc-refund-claims/) | Law "eliminated taxes on tips and overtime" | **MISLEADING** — Creates capped deductions; FICA payroll taxes still apply |
 | [WFTC / IRS Refunds](/fact-checks/2026-04-07-wftc-refund-claims/) | Law "eliminated taxes on Social Security" | **FALSE** — $6,000 deduction for 65+, expires 2028; Social Security taxation rules unchanged |
-| [WFTC / IRS Refunds](/fact-checks/2026-04-07-wftc-refund-claims/) | "5.7 million filed no taxes on tips" | **OVERSTATED** — IRS data shows ~4.6 million |
-| [WFTC / IRS Refunds](/fact-checks/2026-04-07-wftc-refund-claims/) | "23 million filed no taxes on overtime" | **OVERSTATED** — IRS data shows ~20 million |
-| [WFTC / IRS Refunds](/fact-checks/2026-04-07-wftc-refund-claims/) | "Top 1% will pay MORE — over 40% of all federal taxes" | **SELECTIVELY FRAMED** — Income taxes only; comparison uses misleading 2017 pre-TCJA baseline |
-| [WFTC / IRS Refunds](/fact-checks/2026-04-07-wftc-refund-claims/) | "$10,900 increase for family of four" | **INFLATED** — House R&D projection including speculative growth; not confirmed by independent analysts |
+| [WFTC / IRS Refunds](/fact-checks/2026-04-07-wftc-refund-claims/) | "5.7 million filed no taxes on tips" | **NOT SUPPORTED** — No IRS source confirms it; independent estimates put tipped workers at roughly 4 to 6 million |
+| [WFTC / IRS Refunds](/fact-checks/2026-04-07-wftc-refund-claims/) | "23 million filed no taxes on overtime" | **NOT SUPPORTED** — No IRS source confirms it; independent estimates put the overtime-deduction universe below 23 million |
+| [WFTC / IRS Refunds](/fact-checks/2026-04-07-wftc-refund-claims/) | "Top 1% will pay MORE — over 40% of all federal taxes" | **MISLEADING** — Income taxes only; comparison uses misleading 2017 pre-TCJA baseline |
+| [WFTC / IRS Refunds](/fact-checks/2026-04-07-wftc-refund-claims/) | "$10,900 increase for family of four" | **MISSING CONTEXT** — House R&D projection including speculative growth; not confirmed by independent analysts |
 
 ### March 2026
 
 | Topic | Claim | Verdict |
 |-------|-------|---------|
 | [Minnesota Fraud Hearing](/fact-checks/2026-03-08-minnesota-fraud-walz-hearing/) | "$9 billion in stolen tax dollars" | **MISLEADING** — DOJ-charged fraud ~$250M; $9B is a contested, disputed U.S. Attorney projection |
-| [Minnesota Fraud Hearing](/fact-checks/2026-03-08-minnesota-fraud-walz-hearing/) | Whistleblowers "silenced and punished" | **SUBSTANTIALLY SUPPORTED** — Documented retaliation; direct link to Walz/Ellison personally contested |
+| [Minnesota Fraud Hearing](/fact-checks/2026-03-08-minnesota-fraud-walz-hearing/) | Whistleblowers "silenced and punished" | **MOSTLY TRUE** — Documented retaliation; direct link to Walz/Ellison personally contested |
 | [Minnesota Fraud Hearing](/fact-checks/2026-03-08-minnesota-fraud-walz-hearing/) | Fraud tolerated for "a bloc vote in the Somali community" | **NOT SUPPORTED** — Political accusation; no law enforcement body has charged or concluded this motive |
 | [NY Utility Rates Data Investigation](/fact-checks/2026-03-14-nys-utility-rates-data-investigation/) | Clean energy drives NY electricity rate increases | **DOCUMENTED PATTERN** — Clean energy = 4.7% of rate increases; infrastructure, profits, and storms = 63% |
 | [DHS Security Incidents](/fact-checks/2026-03-09-dhs-security-incidents/) | Austin shooting "investigated as terrorism" | **MOSTLY TRUE** — Drops FBI's "potential" qualifier |
-| [DHS Security Incidents](/fact-checks/2026-03-09-dhs-security-incidents/) | "Bomb scares on a plane and at an airport" | **TRUE** but **MISLEADING** — None connected to terrorism; implies false escalation pattern |
-| [DHS Security Incidents](/fact-checks/2026-03-09-dhs-security-incidents/) | "3 IEDs found near Gracie Mansion linked to ISIS" | **PARTIALLY ACCURATE** — Only 2 confirmed IEDs; no connection to Iran |
-| [DHS Security Incidents](/fact-checks/2026-03-09-dhs-security-incidents/) | Democrats keeping DHS "shuttered" at risk to Americans | **ONE-SIDED** — Omits reason for impasse; overstates enforcement disruption |
+| [DHS Security Incidents](/fact-checks/2026-03-09-dhs-security-incidents/) | "Bomb scares on a plane and at an airport" | **MISLEADING** — None connected to terrorism; implies false escalation pattern |
+| [DHS Security Incidents](/fact-checks/2026-03-09-dhs-security-incidents/) | "3 IEDs found near Gracie Mansion linked to ISIS" | **MOSTLY TRUE** — Only 2 confirmed IEDs; the ISIS-inspired investigation is real; no connection to Iran |
+| [DHS Security Incidents](/fact-checks/2026-03-09-dhs-security-incidents/) | Democrats keeping DHS "shuttered" at risk to Americans | **MISLEADING** — Omits reason for impasse; overstates enforcement disruption |
 | [SW Flight 2094](/fact-checks/2026-03-08-southwest-flight-2094/) | Flight diversion used as evidence of terrorism threats | **MISLEADING** — FBI confirmed no credible threat; no charges filed |
 | [Biden Immigration](/fact-checks/2026-03-08-biden-immigration-10-million/) | "Up to 10 million illegal immigrants who flooded into our country" | **MISLEADING** — 10.8M is real CBP encounter data, not unique admissions; ~2.5M released vs. ~2.8M removed; PolitiFact rated parallel claim FALSE |
 | [Biden Immigration](/fact-checks/2026-03-08-biden-immigration-10-million/) | "360 on terrorist watchlist — those are the ones we know about" | **MISLEADING** — "360" is narrow SW-border-only count; broader data shows ~1,700+; nearly all were stopped, not admitted; speculative framing |
-| [Defense Suppliers](/fact-checks/2026-03-08-defense-suppliers-visit/) | "Astonics in Elma" — defense supplier in NY-23 | **INCORRECT** — Wrong name (Astronics) and wrong city (East Aurora) |
-| [Defense Suppliers](/fact-checks/2026-03-08-defense-suppliers-visit/) | "Over 1,000 Western New Yorkers" employed | **UNDERSTATED** — Substantially understated; likely 3,000–4,000+ combined |
+| [Defense Suppliers](/fact-checks/2026-03-08-defense-suppliers-visit/) | "Astonics in Elma" — defense supplier in NY-23 | **MOSTLY TRUE** — Misspelled name (Astronics) and wrong town (East Aurora) |
+| [Defense Suppliers](/fact-checks/2026-03-08-defense-suppliers-visit/) | "Over 1,000 Western New Yorkers" employed | **TRUE** — "Over 1,000" holds; the combined figure is substantially higher |
 | [Mullin DHS Appointment](/fact-checks/2026-03-07-mullin-dhs-appointment/) | Mullin appointment means Democrats should stop blocking DHS | **MISSING CONTEXT** — Omits reason for impasse; some Dems signaled Mullin could enable negotiations |
 | [Great Lakes Award](/fact-checks/2026-03-10-great-lakes-award/) | Received "Champion of the Great Lakes Award" | **MISSING CONTEXT** — Industry shipping award framed as environmental stewardship; 6% LCV score; no position on ballast water or GLRI |
 | [Sexual Misconduct Vote](/fact-checks/2026-03-05-sexual-misconduct-vote/) | "Proud to be one of 65 members who stands for transparency" | **MISSING CONTEXT** — Vote confirmed; but resolution had legitimate survivor-protection concerns; selective given Epstein record |
 | [Seneca Nation Law Enforcement Act](/fact-checks/2026-03-14-seneca-nation-law-enforcement-act/) | Bill framed as drug trafficking / public safety measure | **MISSING CONTEXT** — $10,100 from Seneca Nation not disclosed; civil jurisdiction removal (affecting gaming operations) not addressed |
 | [Agriculture Week](/fact-checks/2026-03-21-agriculture-week-family-farms/) | "Fighting for family farms" during Agriculture Week / Agriculture Day | **MISSING CONTEXT** — Estate tax change affects &lt;1% of farm estates; tariff damage to dairy and grapes omitted |
-| [PAY TSA Act](/fact-checks/2026-03-21-pay-tsa-act/) | Bill pays TSA workers during shutdowns; "I don't support government shutdowns" | **PARTIALLY TRUE** — real structural fix but doesn't prevent shutdowns; the Dec 2024 "voted NO" claim was corrected (Langworthy voted YEA) |
+| [PAY TSA Act](/fact-checks/2026-03-21-pay-tsa-act/) | Bill pays TSA workers during shutdowns; "I don't support government shutdowns" | **MOSTLY TRUE** — real structural fix but doesn't prevent shutdowns; "I don't support government shutdowns" is TRUE on his voting record (the Dec 2024 "voted NO" claim was corrected) |
 | [IDA Donor-Exemption Pattern](/fact-checks/2026-03-21-ida-donor-exemption-pattern/) | IDA tax breaks and political donors in NY-23 | **DOCUMENTED PATTERN** — 74 beneficiaries donated $246K to Langworthy apparatus; received $66.2M in exemptions |
 | [OBBBA / IDA Vote](/fact-checks/2026-03-21-obbba-ida-vote/) | Voted YES on OBBBA making IDA-friendly provisions permanent | **DOCUMENTED PATTERN** — OZ permanent, PAB framework maintained; zero IDA reform legislation introduced |
 | [Shutdown / Immigration](/fact-checks/2026-03-28-shutdown-immigration-scapegoating/) | "41 Days of chaos" — pairs shutdown blame with two murders by undocumented immigrants | **MISLEADING** — Both crimes predate shutdown; ICE fully funded and operational; implies false causal link |
@@ -206,12 +206,12 @@ Each fact-check includes:
 | [Epic Fury](/fact-checks/2026-02-28-epic-fury-statement/) | "Iran is the world's number one sponsor of terror" | **MOSTLY TRUE** — Matches U.S. policy; superlative is rhetorical |
 | [Epic Fury](/fact-checks/2026-02-28-epic-fury-statement/) | "Our strikes are isolated to military targets" | **MOSTLY TRUE** — Per CENTCOM reporting |
 | [Epic Fury](/fact-checks/2026-02-28-epic-fury-statement/) | "Iran has begun indiscriminate bombings of civilian locations" | **TRUE** — Documented by CENTCOM and independent media |
-| [Epic Fury](/fact-checks/2026-02-28-epic-fury-statement/) | No U.S. casualties (implied Feb 28) | **OVERTAKEN** — 4 KIA, 5 seriously wounded confirmed by March 2 |
-| [Epic Fury](/fact-checks/2026-02-28-epic-fury-statement/) | Congressional authorization (omitted from statement) | **NOT ADDRESSED** — No AUMF for Iran; no declaration of war |
+| [Epic Fury](/fact-checks/2026-02-28-epic-fury-statement/) | No U.S. casualties (implied Feb 28) | Not rated — accurate when made; 4 KIA, 5 seriously wounded confirmed by March 2 |
+| [Epic Fury](/fact-checks/2026-02-28-epic-fury-statement/) | Congressional authorization (omitted from statement) | **MISSING CONTEXT** — No AUMF for Iran; no declaration of war |
 | [DHS Shutdown](/fact-checks/2026-02-28-dhs-shutdown-epic-fury/) | DHS is "shuttered" | **MISLEADING** — ~90% of employees working; enforcement agencies fully funded via OBBBA |
-| [DHS Shutdown](/fact-checks/2026-02-28-dhs-shutdown-epic-fury/) | "Democrats are blocking DHS from reopening" | **MOSTLY TRUE** procedurally; **MISLEADING** in context — omits why |
+| [DHS Shutdown](/fact-checks/2026-02-28-dhs-shutdown-epic-fury/) | "Democrats are blocking DHS from reopening" | **MISLEADING** — true procedurally; omits why |
 | [DHS Shutdown](/fact-checks/2026-02-28-dhs-shutdown-epic-fury/) | DHS is "the agency" for counterterrorism and cyber | **MISLEADING** — One of several; FBI leads terror cases; CISA gutted by DOGE |
-| [DHS Shutdown](/fact-checks/2026-02-28-dhs-shutdown-epic-fury/) | "Putting our country at grave risk" during Iran war | **PARTIALLY TRUE** — Real risks for CISA/TSA, but critical ops continued |
+| [DHS Shutdown](/fact-checks/2026-02-28-dhs-shutdown-epic-fury/) | "Putting our country at grave risk" during Iran war | **MISSING CONTEXT** — Real risks for CISA/TSA, but critical ops continued |
 | [SOTU 2026](/fact-checks/2026-02-25-sotu-2026-claims/) | "$18 trillion in global investments" | **FALSE** — White House's own list: $9.6T; no source for $18T |
 | [SOTU 2026](/fact-checks/2026-02-25-sotu-2026-claims/) | "Prices are down" | **FALSE** — CPI up 2.4% YoY; food up 2.9% |
 | [SOTU 2026](/fact-checks/2026-02-25-sotu-2026-claims/) | "Zero illegal crossings last month" | **FALSE** — DHS said "zero releases"; CBP: 34,626 apprehensions |
@@ -223,19 +223,19 @@ Each fact-check includes:
 | [Energy Choice Act](/fact-checks/2026-02-25-energy-choice-act/) | Champions consumer energy choice | **MISLEADING** — NEFI helped draft the bill; 30+ industry endorsers; preempts state/local decisions |
 | [Buffalo Airport](/fact-checks/2026-02-18-buffalo-airport-snow-equipment/) | "Proud to announce" $1.48M for snow equipment | **MISSING CONTEXT** — Airport in NY-26 (Kennedy's district); Kennedy secured $1.8M in same bill |
 | [Jamestown Office](/fact-checks/2026-01-10-jamestown-office-closure/) | "Credible threats" closed Jamestown office | **MISSING CONTEXT** — FOIL: zero threat reports at JPD; one burglar alarm, no staff present |
-| [FY2026 Appropriations](/fact-checks/2026-02-11-fy2026-appropriations-credit/) | "SECURED" / "DELIVERED" 10 earmarks totaling $13.9M | **PARTIALLY MISLEADING** — 5 were joint with Schumer/Gillibrand; sole credit claimed |
+| [FY2026 Appropriations](/fact-checks/2026-02-11-fy2026-appropriations-credit/) | "SECURED" / "DELIVERED" 10 earmarks totaling $13.9M | **MISSING CONTEXT** — 5 were joint with Schumer/Gillibrand; sole credit claimed |
 | [FY2026 Appropriations](/fact-checks/2026-02-11-fy2026-appropriations-credit/) | Newstead "Senior Center" $5M | **MISLEADING** — Actually a Community Center; omits bipartisan Senate partners |
-| [FY2026 Appropriations](/fact-checks/2026-02-11-fy2026-appropriations-credit/) | Elmira College $480K grant | **ACCURATE** — Langworthy-only NIST earmark; funding source never publicly identified |
-| [FY2026 Appropriations](/fact-checks/2026-02-11-fy2026-appropriations-credit/) | Siemens Energy $64M Painted Post | **LEGITIMATE** — Private investment; celebration, not credit claim |
+| [FY2026 Appropriations](/fact-checks/2026-02-11-fy2026-appropriations-credit/) | Elmira College $480K grant | **TRUE** — Langworthy-only NIST earmark; funding source never publicly identified |
+| [FY2026 Appropriations](/fact-checks/2026-02-11-fy2026-appropriations-credit/) | Siemens Energy $64M Painted Post | Not rated — private investment; celebration, not a credit claim |
 | [Voter ID / SAVE Act](/fact-checks/2026-02-10-save-act-voter-id/) | Noncitizens are voting in elections | **NOT SUPPORTED** - ~100 cases in 20+ years out of billions of ballots |
 | [Voter ID / SAVE Act](/fact-checks/2026-02-10-save-act-voter-id/) | 83% support voter ID | **TRUE** but support drops when tradeoffs explained |
 | [Voter ID / SAVE Act](/fact-checks/2026-02-10-save-act-voter-id/) | SAVE Act protects election integrity | **MISLEADING** - Primarily affects eligible citizens, not noncitizens |
 | [Tioga County](/fact-checks/2026-02-10-tioga-county-federal-impact/) | Federal policy impact on Tioga County | **MISSING CONTEXT** - Tax savings ~$42-50/mo; service losses substantially larger |
 | [Minneapolis Shooting](/fact-checks/2026-02-04-minneapolis-renee-good/) | Renee Good was a "violent rioter" who "weaponized her vehicle" | **FALSE** - Contradicted by video evidence per Minneapolis Mayor |
-| [Shutdown](/fact-checks/2026-02-02-shutdown-defund-ice/) | "I have always been opposed to shutdowns" | **CORRECTION** — prior FALSE withdrawn; voted YEA on both Dec 2024 CRs |
+| [Shutdown](/fact-checks/2026-02-02-shutdown-defund-ice/) | "I have always been opposed to shutdowns" | **TRUE** — Yea on every recorded vote to fund the government or end a lapse, 2023–2026 (prior FALSE withdrawn June 15) |
 | [Shutdown](/fact-checks/2026-02-02-shutdown-defund-ice/) | Democrats "refused to fund" DHS | **MISLEADING** - Accepted 2-week CR pending reforms |
 | [Shutdown](/fact-checks/2026-02-02-shutdown-defund-ice/) | Democrats want to "defund ICE" | **MOSTLY FALSE** - Seeking reforms; ICE has $75B from reconciliation |
-| [Town Hall](/fact-checks/2026-02-telephone-town-hall/) | "I'm always against government shutdowns" | **CORRECTION** — prior FALSE withdrawn; voted YEA on both Dec 2024 CRs |
+| [Town Hall](/fact-checks/2026-02-telephone-town-hall/) | "I'm always against government shutdowns" | **TRUE** — Yea on every recorded vote to fund the government or end a lapse, 2023–2026 (prior FALSE withdrawn June 15) |
 | [Town Hall](/fact-checks/2026-02-telephone-town-hall/) | "Obama deported more than three million" | **MISSING CONTEXT** — 3M over 8 years; 85% border removals; different operations |
 | [Town Hall](/fact-checks/2026-02-telephone-town-hall/) | "Upwards of 20 million people came in four years" | **FALSE** — CBP data: ~10.8M encounters; ~12-13M including gotaways |
 | [Town Hall](/fact-checks/2026-02-telephone-town-hall/) | Biden era was "before social media was as prevalent" | **FALSE** — Biden term ended 4 weeks before this call |
@@ -264,7 +264,7 @@ Each fact-check includes:
 |-------|-------|---------|
 | [CEO Hearing](/fact-checks/2026-01-24-ceo-hearing-premiums/) | Demands insurers explain premium increases | **FALSE ATTRIBUTION** - Premiums rose because of subsidies HE voted to end |
 | [Childcare Freeze](/fact-checks/2026-01-31-childcare-freeze/) | Minnesota fraud justifies NY freeze | **MISLEADING** - Different programs; no NY-specific fraud evidence cited |
-| [Maduro/Hernandez](/fact-checks/2026-01-20-maduro-hernandez-contrast/) | Celebrating arrest of drug trafficker | **INCONSISTENT** - While party pardoned convicted drug trafficker Hernandez |
+| [Maduro/Hernandez](/fact-checks/2026-01-20-maduro-hernandez-contrast/) | Celebrating arrest of drug trafficker | **DEFLECTION** - Asked about the pardon of convicted drug trafficker Hernandez, he cited "constitutional authority" and pivoted to Biden |
 | [Epstein Files](/fact-checks/2026-01-14-epstein-files-discharge-petition/) | "I have never opposed the release" / "Working with Oversight colleagues" | **MISSING CONTEXT** - Did not sign petition; did not attend Wexner deposition. Updated Nov. 15: present at 1 of 17 committee Epstein interviews with public transcripts (Bill Clinton); no statement on the Nov. 10 final report |
 | [Premium Tax Credits](/fact-checks/2026-01-14-ptc-pivot/) | Response to constituent asking about PTCs | **DEFLECTION** - Pivoted to unrelated H.R.1 tax provisions |
 | [RFK Jr./MAHA](/fact-checks/2026-01-14-rfk-maha/) | Response to constituent opposing RFK Jr. | **NON-RESPONSIVE** - Praised agenda constituent opposed |

@@ -47,10 +47,16 @@ def entries():
     return out
 
 
+QUALIFIED = re.compile(r"\b(PARTIALLY|ROUGHLY|SUBSTANTIALLY|LARGELY|NARROWLY|SLIGHTLY)\s+[A-Z]", re.I)
+
+
 def bold_labels(cell):
-    """Verdict labels inside **bold** segments of a table cell (the label, not the description)."""
+    """Verdict labels inside **bold** segments of a table cell (the label, not the description).
+    A qualified label such as "PARTIALLY TRUE" is off-list, so it yields nothing."""
     out = []
     for seg in re.findall(r"\*\*(.+?)\*\*", cell):
+        if QUALIFIED.search(seg):
+            return []
         for l in labels_in(seg):
             if l not in out:
                 out.append(l)
@@ -121,6 +127,11 @@ def main():
                 ent = labels_in(E[slug]["verdict"])
                 if ent and ls[0] != ent[0]:
                     problems.append((os.path.relpath(f, ROOT), n, slug, ls, E[slug]["verdict"]))
+
+    std = set(LABELS)
+    for slug, e in sorted(E.items()):
+        if not e["draft"] and e["verdict"] and e["verdict"].upper() not in std:
+            problems.append((e["file"], 0, slug, [e["verdict"]], "frontmatter verdict is not on the standard list"))
 
     for where, n, slug, got, want in problems:
         print(f"MISMATCH  {where}:{n}  {slug}\n          label {got}  vs {want or '(none)'}")

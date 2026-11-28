@@ -76,7 +76,7 @@ The Committee for a Responsible Federal Budget estimated roughly two-thirds of D
 
 ### Claim 2: "Democrats are blocking DHS from reopening"
 
-**Rating: MOSTLY TRUE procedurally / MISLEADING in context**
+**Rating: MISLEADING** (true procedurally, misleading in context)
 
 Democrats did use the Senate filibuster to block DHS funding on two recorded votes. This is procedurally accurate.
 
@@ -119,7 +119,7 @@ The definite article "the" significantly overstates DHS's role. U.S. counterterr
 
 ### Claim 4: Democrats' actions put the country "at grave risk" during "this consequential moment"
 
-**Rating: PARTIALLY TRUE**
+**Rating: MISSING CONTEXT**
 
 Real risks exist from the DHS funding lapse — particularly for CISA's cybersecurity mission and for unpaid TSA and Coast Guard workers. Linking the shutdown to a shooting war with Iran is not unreasonable.
 
@@ -169,10 +169,10 @@ This collapses three distinct issues (a foreign military conflict, a domestic bu
 | Claim | Rating |
 |-------|--------|
 | DHS is "shuttered" | **MISLEADING** — ~90% of employees working; enforcement agencies largely unaffected |
-| Democrats "blocking" DHS | **MOSTLY TRUE** procedurally; **MISLEADING** in context |
+| Democrats "blocking" DHS | **MISLEADING** — true procedurally, misleading in context |
 | Democrats bear sole responsibility | **MISLEADING** — both parties share blame |
 | DHS is "the" counterterrorism/cyber agency | **MISLEADING** — one of several; FBI leads terror investigations |
-| Grave risk during this moment | **PARTIALLY TRUE** — real risks exist, but critical ops continued |
+| Grave risk during this moment | **MISSING CONTEXT** — real risks exist, but critical ops continued |
 
 ---
 
@@ -206,5 +206,7 @@ This collapses three distinct issues (a foreign military conflict, a domestic bu
 * Rep. Langworthy's Facebook post, February 28, 2026
 
 **Note:** This entry documents publicly available information from official records, vote tallies, news organizations, and the representative's own statements. Readers may draw their own conclusions.
+
+**Verdict label change (November 28, 2026):** Two claims carried labels outside the site's standard list. "Democrats are blocking DHS" ("MOSTLY TRUE procedurally / MISLEADING in context") is now MISLEADING; "grave risk" (PARTIALLY TRUE: real risks, but critical operations continued) is now MISSING CONTEXT. The findings and the overall verdict, MISLEADING, are unchanged.
 
 *Last updated: March 2, 2026*

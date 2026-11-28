@@ -46,7 +46,7 @@ Langworthy's post states the shooting is "being investigated as terrorism" — d
 
 ## Claim 2: "Bomb scares on a plane and at an airport"
 
-**Rating: TRUE but creates a false pattern**
+**Rating: MISLEADING** (true, but creates a false pattern)
 
 Multiple bomb scares did occur in early March 2026:
 
@@ -61,7 +61,7 @@ Multiple bomb scares did occur in early March 2026:
 
 ## Claim 3: "3 IEDs found near Gracie Mansion are being linked to ISIS"
 
-**Rating: PARTIALLY ACCURATE — the number is wrong, key context omitted**
+**Rating: MOSTLY TRUE — the number is wrong, key context omitted**
 
 On **March 8, 2026**, two improvised explosive devices were confirmed at protests near Gracie Mansion in Manhattan. A third device, found in a vehicle on East End Avenue, **tested negative for explosive materials**. Langworthy says "3 IEDs" — the confirmed count is **two**, not three.
 
@@ -77,7 +77,7 @@ On **March 8, 2026**, two improvised explosive devices were confirmed at protest
 
 ## Claim 4: "Every day Senate Democrats keep our Department of Homeland Security shuttered is putting Americans at risk"
 
-**Rating: ONE-SIDED — omits the cause and overstates the impact**
+**Rating: MISLEADING — omits the cause and overstates the impact**
 
 ### It is true that:
 - DHS has been in a partial funding lapse since **February 14, 2026** — now entering its fourth week
@@ -115,9 +115,9 @@ These quotes are legitimate presentations of official testimony. The graphic's h
 | Claim | Rating | Key Issue |
 |-------|--------|-----------|
 | Austin shooting "investigated as terrorism" | **MOSTLY TRUE** | Drops FBI's "potential" qualifier; implied link to DHS shutdown unsupported (FBI/DOJ leads, not DHS) |
-| Bomb scares on a plane and at an airport | **TRUE but MISLEADING** | None connected to terrorism; implies false pattern of escalation |
-| "3 IEDs" at Gracie Mansion linked to ISIS | **PARTIALLY ACCURATE** | Only 2 confirmed IEDs; no Iran connection (Tisch: "nothing to connect") |
-| Democrats keeping DHS "shuttered" | **ONE-SIDED** | Omits reason for impasse; overstates operational impact on enforcement |
+| Bomb scares on a plane and at an airport | **MISLEADING** | None connected to terrorism; implies false pattern of escalation |
+| "3 IEDs" at Gracie Mansion linked to ISIS | **MOSTLY TRUE** | Only 2 confirmed IEDs; the ISIS-inspired investigation is real; no Iran connection (Tisch: "nothing to connect") |
+| Democrats keeping DHS "shuttered" | **MISLEADING** | Omits reason for impasse; overstates operational impact on enforcement |
 
 **The overall rhetorical strategy:** Chain together loosely related security incidents — some genuinely alarming (Gracie Mansion), some routine false alarms (the bomb scares) — and assign collective blame to a single political cause. The individual events are real; the implied pattern of connected, DHS-shutdown-enabled threats is not supported by the evidence.
 
@@ -149,5 +149,7 @@ These quotes are legitimate presentations of official testimony. The graphic's h
 ---
 
 **Note:** This entry documents publicly available information from law enforcement statements, news organizations, and official records. Readers may draw their own conclusions.
+
+**Verdict label change (November 28, 2026):** Three claims carried labels outside the site's standard list. The bomb-scares claim ("TRUE but creates a false pattern") is now MISLEADING; the Gracie Mansion claim (PARTIALLY ACCURATE: two devices confirmed, not three, though the ISIS-inspired investigation is real) is now MOSTLY TRUE; the "shuttered" claim (ONE-SIDED) is now MISLEADING, as the companion DHS shutdown entry rates the same claim. The findings and the overall verdict, MISLEADING, are unchanged.
 
 *Last updated: March 10, 2026*

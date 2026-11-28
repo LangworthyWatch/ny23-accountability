@@ -34,27 +34,27 @@ The post was accompanied by Fox News footage of an ICE news conference at which 
 
 ## Case-by-Case Review
 
-**Sheridan Gorman — CONFIRMED**
+**Sheridan Gorman — TRUE**
 
 Gorman, 18, a Loyola University Chicago freshman from New York, was shot and killed on March 19, 2026 — less than three weeks before this post. Jose Medina, charged with first-degree murder, was confirmed by DHS to be a Venezuelan national who entered the U.S. illegally in May 2023 and was released by CBP, then again after a subsequent shoplifting arrest in Chicago.
 
-**Laken Riley — CONFIRMED**
+**Laken Riley — TRUE**
 
 Killed in February 2024. José Antonio Ibarra, a Venezuelan national who entered the U.S. illegally in September 2022 via El Paso and was released by federal authorities, was convicted of her murder.
 
-**Rachel Morin — CONFIRMED**
+**Rachel Morin — TRUE**
 
 Killed in August 2023 in Maryland. Victor Antonio Martinez-Hernandez, who crossed the border illegally while fleeing a murder warrant in El Salvador, was convicted of her rape and murder on April 14, 2025 — nearly a year before this post.
 
-**Jocelyn Nungaray — CONFIRMED (trial pending)**
+**Jocelyn Nungaray — MOSTLY TRUE (trial pending)**
 
 A 12-year-old Houston girl allegedly killed in June 2024 by two Venezuelan men who crossed the border illegally and were released by Border Patrol. Capital murder charges are pending; trial had not concluded as of this writing.
 
-**Mollie Tibbetts — CONFIRMED**
+**Mollie Tibbetts — TRUE**
 
 Killed in July 2018 in Iowa. Cristhian Bahena Rivera, confirmed by USCIS and ICE to have been in the U.S. illegally, was convicted of her first-degree murder.
 
-**Kayla Hamilton — CONFIRMED (with nuance)**
+**Kayla Hamilton — MOSTLY TRUE (with nuance)**
 
 Killed in 2022 in Maryland by Walter Martinez. Martinez entered the U.S. as an unaccompanied minor through official CBP processing in March 2022 — not by evading the border — though he had no lawful immigration status at the time of the crime. The "no business being in our country" framing does not distinguish between different immigration pathways.
 
@@ -100,5 +100,7 @@ Presenting a curated list of named victims as evidence of a systemic pattern is 
 - DHS — Megan Bos statement: https://www.dhs.gov/news/2026/01/28/why-we-fight-dhs-releases-video-honoring-life-megan-bos-victim-illegal-alien-crime
 
 ---
+
+**Verdict label change (November 28, 2026):** The per-name findings said "CONFIRMED," which is not one of the site's standard verdicts. Confirmed cases are now TRUE; the two with a qualification (a trial pending; entry through CBP processing as an unaccompanied minor) are MOSTLY TRUE. The overall verdict, MISLEADING, is unchanged.
 
 *Last updated: April 13, 2026*

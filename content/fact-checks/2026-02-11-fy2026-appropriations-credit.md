@@ -82,10 +82,10 @@ Langworthy requested and received 8 earmarks through the EPA State and Tribal As
 
 | Project | Amount | Langworthy CPF | Senate CDS Match? | Rating |
 |---------|--------|----------------|-------------------|--------|
-| City of Olean Water Plant | $1,000,000 | YES | **No** | **ACCURATE** — sole credit defensible |
-| City of Jamestown Stormwater | $1,250,000 | YES | **No** | **ACCURATE** — sole credit defensible |
-| City of Corning Wastewater Boiler | $984,000 | YES | **No** | **ACCURATE** — sole credit defensible |
-| Town of Randolph Sewer | $1,000,000 | YES | **No** | **ACCURATE** — sole credit defensible |
+| City of Olean Water Plant | $1,000,000 | YES | **No** | **TRUE** — sole credit defensible |
+| City of Jamestown Stormwater | $1,250,000 | YES | **No** | **TRUE** — sole credit defensible |
+| City of Corning Wastewater Boiler | $984,000 | YES | **No** | **TRUE** — sole credit defensible |
+| Town of Randolph Sewer | $1,000,000 | YES | **No** | **TRUE** — sole credit defensible |
 | Town of Dix Water & Sewer | $1,000,000 | YES | **YES — Schumer/Gillibrand** | **Omits Senate partners** |
 | Town of Elma Wastewater | $1,000,000 | YES | **YES — Schumer/Gillibrand** | **Omits Senate partners** |
 | Town of Ellicott Water Extension | $1,000,000 | YES | **YES — Schumer/Gillibrand** | **Omits Senate partners** |
@@ -101,7 +101,7 @@ Langworthy requested and received 8 earmarks through the EPA State and Tribal As
 
 **Langworthy's claim:** "DELIVERED $5 Million TO CONSTRUCT THE NEWSTEAD SENIOR CENTER"
 
-**Verdict: ACCURATE on funding — MISLEADING on sole credit — INACCURATE on project name**
+**Verdict: MISLEADING** (accurate on funding; misleading on sole credit; inaccurate on the project name)
 
 This was a **bipartisan, bicameral effort.** Langworthy submitted the House CPF request; Schumer and Gillibrand submitted matching Senate CDS requests.
 
@@ -122,7 +122,7 @@ This was a **bipartisan, bicameral effort.** Langworthy submitted the House CPF 
 
 **Langworthy's claim:** "I'm proud to deliver this $480,000 grant to Elmira College."
 
-**Verdict: ACCURATE — Langworthy-only earmark, legitimately "secured"**
+**Verdict: TRUE — Langworthy-only earmark, legitimately "secured"**
 
 **Funding source identified from the CJS CPF table:**
 - **Agency:** Department of Commerce
@@ -139,7 +139,7 @@ This is NOT Infrastructure Investment and Jobs Act money. This is NOT a Biden-er
 
 **Langworthy's claim:** "Siemens Energy's $64 million investment in its Painted Post facility is fantastic news for our 23rd Congressional District."
 
-**Verdict: LEGITIMATE — Not a credit claim**
+**Verdict: Not rated — not a credit claim**
 
 This is a private company decision (part of Siemens Energy's $1 billion U.S. expansion) driven by data center and AI electricity demand. Langworthy is celebrating local economic news, not claiming he caused it. No fact-check issue.
 
@@ -238,6 +238,8 @@ The issue is not that Langworthy takes credit — it's that he takes **sole** cr
 ---
 
 *All fact-checks based on publicly available information from Congress.gov, House and Senate Appropriations Committees, official press releases, and local news organizations.*
+
+**Verdict label change (November 28, 2026):** Claim labels outside the site's standard list were converted: ACCURATE is now TRUE; the Newstead claim ("ACCURATE on funding — MISLEADING on sole credit — INACCURATE on project name") is now MISLEADING; the Siemens post (LEGITIMATE) is not rated, since it is not a credit claim. The findings and the overall verdict, MISSING CONTEXT, are unchanged.
 
 **Verdict label change (October 20, 2026):** This entry was published with the overall verdict "MISSING ATTRIBUTION," which is not one of the site's standard verdict labels. It now carries MISSING CONTEXT, the closest standard label: the entry finds the earmarks real and legitimately requested, and finds the announcements incomplete, because they left out that five of the ten projects were also requested by Senators Schumer and Gillibrand. FALSE ATTRIBUTION was not used because he did request every one of the ten earmarks. The findings and the per-project assessments above are unchanged.
 

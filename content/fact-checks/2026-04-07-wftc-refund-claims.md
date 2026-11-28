@@ -48,7 +48,7 @@ The **One Big Beautiful Bill Act (OBBBA, H.R. 1, P.L. 119-21)**, signed into law
 
 ## Claim 1: "Average IRS tax refund is up 11%"
 
-**Verdict: CONFIRMED**
+**Verdict: TRUE**
 
 IRS filing season statistics confirm this. As of the week ending March 27, 2026, the average refund was $3,521, up 11.1% from $3,170 at the same point in 2025. The figure was corroborated by CBS News, The Hill, and CNBC.
 
@@ -94,7 +94,7 @@ See: [Social Security "88%" Claim](/fact-checks/2025-12-social-security-tax/)
 
 ## Claim 3: Average refund "up on average of $3,400"
 
-**Verdict: ROUGHLY ACCURATE (slightly understated)**
+**Verdict: TRUE (slightly understated)**
 
 IRS data shows the average refund was $3,521 (week ending March 27) and $3,462 (week ending April 3). $3,400 is in the right range but slightly understates the actual figures. Not materially wrong.
 
@@ -102,7 +102,7 @@ IRS data shows the average refund was $3,521 (week ending March 27) and $3,462 (
 
 ## Claim 4: "5.7 Million have filed no taxes on tips"
 
-**Verdict: OVERSTATED**
+**Verdict: NOT SUPPORTED**
 
 Independent estimates put the number of beneficiaries well below Langworthy's figure — the Bipartisan Policy Center and Yale Budget Lab estimate roughly 4–6 million tipped workers. Langworthy's 5.7 million figure is not confirmable against any primary IRS source.
 
@@ -110,7 +110,7 @@ Independent estimates put the number of beneficiaries well below Langworthy's fi
 
 ## Claim 5: "23 Million have filed no taxes on overtime"
 
-**Verdict: OVERSTATED**
+**Verdict: NOT SUPPORTED**
 
 Independent estimates (Tax Policy Center / Yale Budget Lab) put the overtime-deduction universe below Langworthy's 23 million figure. The 23 million figure is not confirmable against any primary IRS source.
 
@@ -118,7 +118,7 @@ Independent estimates (Tax Policy Center / Yale Budget Lab) put the overtime-ded
 
 ## Claim 6: "Top 1% will pay MORE in federal taxes than before TCJA — over 40%"
 
-**Verdict: SELECTIVELY FRAMED**
+**Verdict: MISLEADING**
 
 The Tax Foundation confirmed the top 1% paid approximately 40.4% of all federal income taxes in recent data years. But the claim is misleading in two respects:
 
@@ -130,7 +130,7 @@ The CBO's distributional analysis found the OBBBA raises after-tax income for th
 
 ## Claim 7: "$10,900 increase in take-home pay for a family of four"
 
-**Verdict: INFLATED — Republican projection, not independent estimate**
+**Verdict: MISSING CONTEXT — Republican projection, not independent estimate**
 
 This figure originates from the House Ways and Means Committee and explicitly incorporates projected macroeconomic growth effects, not just direct tax savings. Independent analysts — including Penn Wharton Budget Model — project more modest direct benefits for median-income families, with the largest gains concentrated at higher income levels. The $10,900 represents a best-case projection under optimistic growth assumptions, not a consensus estimate.
 
@@ -148,14 +148,14 @@ Additionally, a higher average tax refund indicates taxpayers overwitheld — th
 
 | Claim | Verdict |
 |-------|---------|
-| Average refund up 11% | CONFIRMED |
+| Average refund up 11% | TRUE |
 | "Eliminated taxes on tips and overtime" | MISLEADING — deductions with caps; FICA still applies |
 | "Eliminated taxes on Social Security" | FALSE — $6,000 deduction for 65+; expires 2028 |
-| $3,400 average refund | ROUGHLY ACCURATE (actual: ~$3,462–$3,521) |
-| 5.7 million tips filers | OVERSTATED — independent estimates (BPC, Yale Budget Lab) put tipped workers at ~4–6 million; figure not confirmable against primary IRS data |
-| 23 million overtime filers | OVERSTATED — independent estimates (TPC, Yale Budget Lab) put the overtime universe below 23 million; figure not confirmable against primary IRS data |
-| Top 1% paying >40% of "federal taxes" | SELECTIVELY FRAMED — income taxes only; wrong 2017 baseline |
-| $10,900 family of four | INFLATED — includes growth projections; not independent |
+| $3,400 average refund | TRUE, slightly understated (actual: ~$3,462–$3,521) |
+| 5.7 million tips filers | NOT SUPPORTED — independent estimates (BPC, Yale Budget Lab) put tipped workers at ~4–6 million; figure not confirmable against primary IRS data |
+| 23 million overtime filers | NOT SUPPORTED — independent estimates (TPC, Yale Budget Lab) put the overtime universe below 23 million; figure not confirmable against primary IRS data |
+| Top 1% paying >40% of "federal taxes" | MISLEADING — income taxes only; wrong 2017 baseline |
+| $10,900 family of four | MISSING CONTEXT — includes growth projections; not independent |
 
 ---
 
@@ -184,5 +184,7 @@ Additionally, a higher average tax refund indicates taxpayers overwitheld — th
 - House Ways and Means — $10,900 claim: https://waysandmeans.house.gov/2026/03/17/chairman-smith-working-families-tax-cuts-lowers-the-high-cost-of-raising-a-family/
 
 ---
+
+**Verdict label change (November 28, 2026):** Several claims carried labels outside the site's standard list. CONFIRMED and ROUGHLY ACCURATE (the $3,400 refund, which slightly understated the figure) are now TRUE; the two OVERSTATED claims (5.7 million tips filers, 23 million overtime filers) are now NOT SUPPORTED, because no IRS source confirms either figure; SELECTIVELY FRAMED is now MISLEADING; INFLATED is now MISSING CONTEXT. The findings and the overall verdict, MISLEADING, are unchanged.
 
 *Last updated: April 13, 2026*

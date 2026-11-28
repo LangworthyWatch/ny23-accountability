@@ -7,7 +7,7 @@ claim_date: "March 6, 2026"
 source: "Facebook Post"
 source_url: "https://www.facebook.com/share/p/1AxvTx7dX2/"
 archived_url: ""
-verdict: "MISLEADING"
+verdict: "MOSTLY TRUE"
 tags: ["defense", "skf", "moog", "astronics", "falconer", "east-aurora", "western-new-york", "jobs", "fact-check"]
 counties: ["chautauqua", "erie"]
 ---
@@ -28,13 +28,13 @@ NY-23 is home to a significant aerospace and defense manufacturing cluster that 
 
 ## Claim-by-Claim Analysis
 
-### SKF in Falconer: ACCURATE
+### SKF in Falconer: TRUE
 
 **SKF Aeroengine North America** is located at 1 Maroco Road, **Falconer, NY** (Chautauqua County) — within NY-23. The facility manufactures precision bearing assemblies for commercial and military aircraft.
 
 According to the **Chautauqua County IDA**, the Falconer facility employs **over 600 people** with a payroll exceeding $75 million. SKF is one of the largest manufacturing employers in Chautauqua County.
 
-**Verdict: Confirmed.**
+**Verdict: TRUE.**
 
 ---
 
@@ -46,7 +46,7 @@ Moog is a major publicly traded defense contractor producing motion control syst
 
 **The "over 1,000" figure significantly understates Moog's contribution alone** — the company employs many thousands in the Buffalo-Niagara region. This may reflect only the employees involved in the specific Washington visit or a subset working on the specific programs discussed.
 
-**Verdict: Company and general location confirmed. Employment figure is a significant undercount.**
+**Verdict: TRUE.** Company and general location confirmed. Employment figure is a significant undercount.
 
 ---
 
@@ -64,7 +64,7 @@ Astronics serves the aerospace and defense industries with aircraft power system
 
 These are not ambiguous — Astronics is headquartered at a specific East Aurora address and has been for decades. A congressional office statement about a company whose representatives visited Washington the same week should have the company name and city correct.
 
-**Verdict: Wrong company name and wrong city.**
+**Verdict: MOSTLY TRUE.** A real defense supplier, with the company name misspelled and the wrong town.
 
 ---
 
@@ -82,7 +82,7 @@ The actual combined Western New York employment across these three companies is 
 
 The understated number may reflect only employees in specific defense-related roles, employees who participated in the Washington visit, or a conservative estimate chosen for some other reason. But taken at face value, it significantly undersells these companies' contribution to the regional economy.
 
-**Verdict: Substantially understated.**
+**Verdict: TRUE.** "Over 1,000" is accurate; the actual combined figure is substantially higher.
 
 ---
 
@@ -90,12 +90,12 @@ The understated number may reflect only employees in specific defense-related ro
 
 | Claim | Accuracy |
 |-------|----------|
-| SKF in Falconer | **ACCURATE** |
-| Moog in East Aurora | **ACCURATE** (minor address convention nuance) |
-| "Astonics in Elma" | **INCORRECT** — Astronics Corporation, East Aurora |
-| "Over 1,000 Western New Yorkers" | **UNDERSTATED** — substantially more than 1,000 combined (broader Buffalo-Niagara region) |
+| SKF in Falconer | **TRUE** |
+| Moog in East Aurora | **TRUE** (minor address convention nuance) |
+| "Astonics in Elma" | **MOSTLY TRUE** — name misspelled and wrong town: Astronics Corporation, East Aurora |
+| "Over 1,000 Western New Yorkers" | **TRUE** — "over 1,000" holds; substantially more than 1,000 combined (broader Buffalo-Niagara region) |
 
-The overall thrust — three real WNY defense manufacturers visited Washington — is accurate. The factual errors (wrong company name, wrong city, understated employment) in a formal statement about companies that were present in the same room that week are harder to explain.
+The overall thrust — three real WNY defense manufacturers visited Washington — is accurate. **Overall verdict: MOSTLY TRUE.** The factual errors (wrong company name, wrong city, understated employment) in a formal statement about companies that were present in the same room that week are harder to explain.
 
 ---
 
@@ -116,5 +116,7 @@ The overall thrust — three real WNY defense manufacturers visited Washington �
 ---
 
 **Note:** This entry documents publicly available information from company websites, SEC filings, and county economic development records. Readers may draw their own conclusions.
+
+**Verdict label change (November 28, 2026):** This entry was rated MISLEADING overall, with claim labels outside the site's standard list (ACCURATE, INCORRECT, UNDERSTATED). Converted to standard labels, its four claims are TRUE (SKF in Falconer), TRUE (Moog), MOSTLY TRUE ("Astonics in Elma": a real supplier with the name misspelled and the wrong town) and TRUE ("over 1,000," an undercount that understates his own case). With the entry's own summary calling the overall thrust accurate, the overall verdict is now MOSTLY TRUE. The errors it documents are unchanged.
 
 *Last updated: March 10, 2026*

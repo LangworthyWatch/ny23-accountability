@@ -50,7 +50,7 @@ The FBI described Feeding Our Future as "the largest COVID-19 fraud scheme in th
 
 ## Claim 2: "Whistleblowers came forward to sound the alarm, they were silenced and punished"
 
-**Rating: SUBSTANTIALLY SUPPORTED — retaliation documented; direct chain to Walz/Ellison personally is contested**
+**Rating: MOSTLY TRUE — retaliation documented; direct chain to Walz/Ellison personally is contested**
 
 There is documented evidence of whistleblowers being retaliated against:
 
@@ -90,7 +90,7 @@ The distinction matters: bureaucratic reluctance to police a minority-serving no
 | Claim | Rating | Key Issue |
 |-------|--------|-----------|
 | "$9 billion in stolen tax dollars" | **MISLEADING** | DOJ-charged fraud is ~$250M; $9B is a contested, unsubstantiated U.S. Attorney projection disputed by the state |
-| Whistleblowers "silenced and punished" | **SUBSTANTIALLY SUPPORTED** | Documented cases of retaliation at MDE/DHS; 30+ whistleblowers reported retaliation; direct link to Walz/Ellison personally is contested |
+| Whistleblowers "silenced and punished" | **MOSTLY TRUE** | Documented cases of retaliation at MDE/DHS; 30+ whistleblowers reported retaliation; direct link to Walz/Ellison personally is contested |
 | Fraud allowed for "a bloc vote in the Somali community" | **NOT SUPPORTED** | Political accusation by Republican members of Congress; no law enforcement body has charged or concluded this motive |
 
 ---
@@ -116,5 +116,7 @@ The distinction matters: bureaucratic reluctance to police a minority-serving no
 ---
 
 **Note:** This entry documents publicly available information from court records, government reports, and verified news sources. Readers may draw their own conclusions.
+
+**Verdict label change (November 28, 2026):** The whistleblower claim was rated "SUBSTANTIALLY SUPPORTED," which is not one of the site's standard verdicts. It is now MOSTLY TRUE: retaliation is documented, and the link to Walz or Ellison personally is contested. The overall verdict, MISLEADING, is unchanged.
 
 *Last updated: March 14, 2026*

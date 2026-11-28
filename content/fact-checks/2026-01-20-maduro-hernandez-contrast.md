@@ -7,7 +7,7 @@ claim_date: "January 20-25, 2026"
 source: "Constituent Letter Responses"
 source_url: "https://apnews.com/article/honduras-hernandez-trump-pardon-cocaine"
 archived_url: ""
-verdict: "INCONSISTENT"
+verdict: "DEFLECTION"
 tags: ["foreign-policy", "Venezuela", "drug-trafficking", "pardon", "documented-pattern", "constituent-letter"]
 counties: ["district-wide"]
 ---
@@ -146,5 +146,7 @@ Two foreign leaders. Same core crime: flooding America with cocaine.
 **Hernández** (Honduras): **Convicted** of trafficking 400 tons of cocaine with Sinaloa Cartel ties. Sentenced to 45 years. **Pardoned by Trump.** Langworthy: "The President acted within his constitutional authority."
 
 One gets celebrated as accountability. One gets defended as legal authority. Same crime, opposite treatment.
+
+**Verdict label change (November 28, 2026):** This entry's verdict was "INCONSISTENT," which is not one of the site's standard verdicts. It is now DEFLECTION: asked by a constituent about the Hernandez pardon, he replied that "the President acted within his constitutional authority" and pivoted to Biden's use of the autopen. The documented record in the entry is unchanged.
 
 *Last updated: February 4, 2026*

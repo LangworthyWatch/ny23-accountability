@@ -7,7 +7,7 @@ claim_date: "February 28 – March 1, 2026"
 source: "Official Statement, Facebook Post"
 source_url: "https://www.centcom.mil/MEDIA/PRESS-RELEASES/"
 archived_url: "https://web.archive.org/web/20260414131813/https://www.centcom.mil/MEDIA/PRESS-RELEASES/"
-verdict: "MULTIPLE"
+verdict: "MISSING CONTEXT"
 tags: ["iran", "military", "epic-fury", "foreign-policy", "war-powers", "congress", "fact-check"]
 counties: ["district-wide"]
 ---
@@ -67,7 +67,7 @@ However, "world's number one" is a rhetorical flourish. All four designated Stat
 
 ### Claim 2: Iran "has the blood of thousands of Americans on its hands"
 
-**Rating: PARTIALLY TRUE**
+**Rating: MISLEADING**
 
 Iran has supplied weapons, training, and funding to groups that have killed American service members — most notably Iraqi Shia militias and Hezbollah. The Pentagon has attributed hundreds of American deaths in Iraq to Iranian-supplied explosively formed penetrators (EFPs). Adding broader proxy operations over four decades produces a significant but imprecise number.
 
@@ -104,7 +104,7 @@ Langworthy's characterization of unified regional support does not match reporte
 
 ### Claim 5: "The Gang of 8 was also briefed and has conveyed the grave importance"
 
-**Rating: TRUE procedurally / MISLEADING in framing**
+**Rating: MISLEADING** (true procedurally, misleading in framing)
 
 The White House did brief the Gang of 8 (the four congressional party leaders plus the chairs and ranking members of the intelligence committees) before the strikes began. This is a standard legal obligation under the War Powers Resolution and the National Security Act — not an endorsement, and not a substitute for congressional authorization.
 
@@ -138,7 +138,7 @@ CENTCOM explicitly condemned Iranian strikes on civilian infrastructure, documen
 
 ### Claim 8 (Implied): No U.S. casualties
 
-**Rating: OVERTAKEN BY EVENTS**
+**Rating: Not rated** (accurate when made; overtaken by events)
 
 Langworthy's February 28 statement was issued when CENTCOM reported zero U.S. casualties. This reflected what was publicly known at the time. However:
 
@@ -167,14 +167,16 @@ The absence of explicit congressional authorization is a documented fact that La
 | Claim | Rating |
 |-------|--------|
 | Iran is world's #1 terror sponsor | **MOSTLY TRUE** — matches U.S. policy; superlative is rhetorical |
-| Blood of thousands of Americans | **PARTIALLY TRUE** — many deaths via proxies; "thousands" is escalation |
+| Blood of thousands of Americans | **MISLEADING** — many deaths via proxies; "thousands" is escalation |
 | Numerous chances to deescalate | **MISLEADING** — strikes came during active negotiations |
 | Middle East allies supportive | **MISLEADING** — reactions were mixed |
-| Gang of 8 briefed | **TRUE** — but briefing ≠ authorization |
+| Gang of 8 briefed | **MISLEADING** — the briefing occurred, but briefing ≠ authorization |
 | U.S. strikes on military targets only | **MOSTLY TRUE** per CENTCOM |
 | Iran bombing civilians indiscriminately | **TRUE** — documented by CENTCOM |
-| No U.S. casualties (implied) | **OVERTAKEN** — 4 KIA by March 2 |
-| Congressional authorization (omitted) | **NOT ADDRESSED** in statement |
+| No U.S. casualties (implied) | Not rated — accurate when made; 4 KIA by March 2 |
+| Congressional authorization (omitted) | **MISSING CONTEXT** — not addressed in the statement |
+
+**Overall verdict: MISSING CONTEXT**
 
 ---
 
@@ -202,5 +204,7 @@ The statement also pivots to a domestic political attack on Democrats over DHS f
 * Rep. Langworthy's Facebook post, March 1, 2026
 
 **Note:** This entry documents publicly available information from official military releases, news organizations, and the representative's own statements. Readers may draw their own conclusions.
+
+**Verdict label change (November 28, 2026):** This entry's overall verdict was "MULTIPLE," and several claims carried labels outside the site's standard list. The overall verdict is now MISSING CONTEXT, matching the entry's own summary ("selectively accurate facts within a framing that omits critical context"). Claim labels: "blood of thousands" PARTIALLY TRUE is now MISLEADING; the Gang of 8 claim ("TRUE procedurally / MISLEADING in framing") is now MISLEADING in both the section and the scorecard, which had said TRUE; "no U.S. casualties" (OVERTAKEN) is now not rated, since it was accurate when made; the omitted congressional authorization (NOT ADDRESSED) is now MISSING CONTEXT. The underlying findings did not change.
 
 *Last updated: March 2, 2026*
