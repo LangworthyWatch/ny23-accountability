@@ -1,13 +1,13 @@
 {
   "generated": "2026-11-29",
-  "total": 191,
+  "total": 190,
   "top_verdict": "MISSING CONTEXT",
   "verdicts": {
     "MISSING CONTEXT": 70,
     "MISLEADING": 39,
     "DOCUMENTED PATTERN": 36,
     "MOSTLY TRUE": 13,
-    "CONTRADICTION": 12,
+    "CONTRADICTION": 11,
     "FALSE": 10,
     "FALSE ATTRIBUTION": 4,
     "DEFLECTION": 4,
@@ -18,17 +18,17 @@
     {
       "label": "MISSING CONTEXT",
       "count": 70,
-      "pct": 36.6
+      "pct": 36.8
     },
     {
       "label": "MISLEADING",
       "count": 39,
-      "pct": 20.4
+      "pct": 20.5
     },
     {
       "label": "DOCUMENTED PATTERN",
       "count": 36,
-      "pct": 18.8
+      "pct": 18.9
     },
     {
       "label": "MOSTLY TRUE",
@@ -37,13 +37,13 @@
     },
     {
       "label": "CONTRADICTION",
-      "count": 12,
-      "pct": 6.3
+      "count": 11,
+      "pct": 5.8
     },
     {
       "label": "FALSE",
       "count": 10,
-      "pct": 5.2
+      "pct": 5.3
     },
     {
       "label": "FALSE ATTRIBUTION",
@@ -58,7 +58,7 @@
     {
       "label": "MOSTLY FALSE",
       "count": 2,
-      "pct": 1.0
+      "pct": 1.1
     },
     {
       "label": "NON-RESPONSIVE",
@@ -79,11 +79,11 @@
     "Agriculture": 6,
     "Transparency": 6,
     "Rule of Law": 5,
-    "Veterans": 5,
     "Transportation": 4,
     "Constituent Service": 4,
     "Foreign Policy": 4,
     "Accountability & Governance": 4,
+    "Veterans": 4,
     "Infrastructure": 4,
     "Ethics": 3,
     "Environment": 3,
@@ -112,7 +112,7 @@
     "Campaign": 1
   },
   "by_month": {
-    "2025-12": 20,
+    "2025-12": 19,
     "2026-01": 8,
     "2026-02": 28,
     "2026-03": 15,
@@ -1441,13 +1441,6 @@
       "verdict": "CONTRADICTION",
       "topic": "Government Operations",
       "url": "/fact-checks/2025-07-18-epstein-files-transparency/"
-    },
-    {
-      "title": "Veterans Support: Pro-Veteran Rhetoric During Shutdown That Delayed Military Pay",
-      "date": "2025-12-21",
-      "verdict": "CONTRADICTION",
-      "topic": "Veterans",
-      "url": "/fact-checks/2025-08-veterans-support/"
     },
     {
       "title": "Government Shutdown: Blaming Schumer for the 43-Day Standoff, Leaving Out His Own Side of the ACA Credit Dispute",

@@ -111,7 +111,6 @@ H.R. 6047 passed the House 235–179 on May 21, 2026 (Roll Call 191). Langworthy
 - [Making veterans faster than we care for them: the veterans record](/fact-checks/veterans-record/), including H.R. 9237 and the refinance fee
 - [The Rules Committee gatekeeper pattern](/fact-checks/2026-07-16-rules-committee-gatekeeper-pattern/)
 - [VA Healthcare Shortfall](/fact-checks/2024-08-va-healthcare-shortfall/) — earlier veterans-funding record
-- [Veterans Support](/fact-checks/2025-08-veterans-support/) — prior claims about veterans advocacy
 
 ---
 

@@ -297,7 +297,6 @@ Each fact-check includes:
 | Topic | Claim | Verdict |
 |-------|-------|---------|
 | [Epstein Files](/fact-checks/2025-07-18-epstein-files-transparency/) | Voted NO on Epstein files amendment; later said he "never opposed" release | **CONTRADICTION** — July NO vote documented; November YES on near-identical bill |
-| [Veterans Support](/fact-checks/2025-08-veterans-support/) | "Fighting for our veterans" | **CONTRADICTION** — Voted for OBBBA cutting VA funding; silent on $15B VA shortfall |
 
 ### 2025 and Earlier
 

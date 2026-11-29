@@ -2,7 +2,8 @@
 title: "Veterans Support: Pro-Veteran Rhetoric During Shutdown That Delayed Military Pay"
 date: 2025-12-21
 lastmod: 2026-11-29
-draft: false
+draft: true
+hold_reason: "Unpublished Nov 29, 2026. Before republishing: (1) source both Langworthy quotes to a primary artifact; (2) name and link the veterans group(s) that warned about OBBB; (3) remove or source the troop-pay claims (troops were paid Oct 15 and 31, 2025)."
 topic: "Veterans Affairs"
 claim_date: "October-November 2025"
 source: "Public statements"

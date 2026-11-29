@@ -42,7 +42,7 @@ Langworthy claimed credit for a farm bill that failed in committee and blamed De
 ## Veterans
 
 VA rural healthcare access and service gaps in the district.
-→ [VA rural summary](/fact-checks/2026-02-09-va-rural-impact-summary/) | [Veterans support claim](/fact-checks/2025-08-veterans-support/)
+→ [VA rural summary](/fact-checks/2026-02-09-va-rural-impact-summary/)
 
 ---
 
