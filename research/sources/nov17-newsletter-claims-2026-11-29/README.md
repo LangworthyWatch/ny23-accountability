@@ -1,5 +1,5 @@
 Research for a possible entry on Langworthy's shutdown pay claims (November 2025). Built Nov 29, 2026.
-Not yet an entry. Wayback timestamps below come from the availability API (discovery only); verify by playback before citing.
+Drafted as content/fact-checks/2026-11-29-shutdown-missed-paychecks-claim.md (draft). Archives cited there were verified by playback Nov 29, 2026 (verify_log.txt); the Hornell Sun capture FAILED (bot-check page).
 
 THE STATEMENTS (two versions, both his)
 A. Nov 12, 2025 statement on the vote to reopen, "just received from his office," reprinted by the Hornell Sun
