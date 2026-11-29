@@ -289,7 +289,7 @@ Each fact-check includes:
 
 | Topic | Claim | Verdict |
 |-------|-------|---------|
-| [Government Shutdown / ACA](/fact-checks/2025-10-government-shutdown-aca/) | "Shutting down government is not the solution" — said during the 44-day FY2026 standoff over ACA subsidies | **CONTRADICTION** — participated in the longest shutdown in U.S. history while blaming Democrats |
+| [Government Shutdown / ACA](/fact-checks/2025-10-government-shutdown-aca/) | Blamed the 43-day shutdown on "Senator Chuck Schumer and his allies" turning "governing into political theater" | **MISSING CONTEXT** — voted to keep the government open (Sept 19) and to reopen it (Nov 12), but the impasse was over ACA credits he opposed extending; voted no on the three-year extension (Jan 8, 2026) |
 | [Rural Hospitals / Medicaid](/fact-checks/2025-11-rural-hospitals-medicaid/) | Medicaid cuts won't close rural hospitals | **CONTRADICTION** — 30+ rural hospitals in NY at elevated risk; NY ranks #1 in vulnerability |
 
 ### July–September 2025

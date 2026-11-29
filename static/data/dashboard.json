@@ -1,13 +1,13 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "total": 191,
   "top_verdict": "MISSING CONTEXT",
   "verdicts": {
-    "MISSING CONTEXT": 69,
+    "MISSING CONTEXT": 70,
     "MISLEADING": 39,
     "DOCUMENTED PATTERN": 36,
     "MOSTLY TRUE": 13,
-    "CONTRADICTION": 13,
+    "CONTRADICTION": 12,
     "FALSE": 10,
     "FALSE ATTRIBUTION": 4,
     "DEFLECTION": 4,
@@ -17,8 +17,8 @@
   "verdicts_normalized": [
     {
       "label": "MISSING CONTEXT",
-      "count": 69,
-      "pct": 36.1
+      "count": 70,
+      "pct": 36.6
     },
     {
       "label": "MISLEADING",
@@ -37,8 +37,8 @@
     },
     {
       "label": "CONTRADICTION",
-      "count": 13,
-      "pct": 6.8
+      "count": 12,
+      "pct": 6.3
     },
     {
       "label": "FALSE",
@@ -1450,9 +1450,9 @@
       "url": "/fact-checks/2025-08-veterans-support/"
     },
     {
-      "title": "Government Shutdown: Anti-Shutdown Rhetoric During 44-Day Standoff",
+      "title": "Government Shutdown: Blaming Schumer for the 43-Day Standoff, Leaving Out His Own Side of the ACA Credit Dispute",
       "date": "2025-12-21",
-      "verdict": "CONTRADICTION",
+      "verdict": "MISSING CONTEXT",
       "topic": "Government Operations",
       "url": "/fact-checks/2025-10-government-shutdown-aca/"
     },
