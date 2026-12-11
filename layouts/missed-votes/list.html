@@ -16,7 +16,7 @@
 
     {{ .Content }}
 
-    {{ with .Site.Data.missed_votes_stats }}
+    {{ with hugo.Data.missed_votes_stats }}
     {{ $stats := .statistics }}
 
     <!-- Key Statistics -->
@@ -103,7 +103,7 @@
     {{ end }}
 
     <!-- Missed Votes List (if details data exists) -->
-    {{ with .Site.Data.missed_votes_details }}
+    {{ with hugo.Data.missed_votes_details }}
     <h2 class="f3 fw6 mt5 mb3">Recent Missed Votes</h2>
     <div class="overflow-auto">
       {{ range first 20 .missed_votes }}

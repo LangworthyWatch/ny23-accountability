@@ -4,7 +4,7 @@
     <h1 class="f2 fw7 mb3">{{ .Title }}</h1>
     {{ .Content }}
 
-    {{ with .Site.Data.media_coverage_export }}
+    {{ with hugo.Data.media_coverage_export }}
 
     <!-- Statistics -->
     <div class="mv4 pa3 bg-light-blue">
@@ -22,7 +22,7 @@
         {{ range $category, $items := .by_category }}
         <div class="fl w-50 w-third-l pa2">
           <a href="#{{ $category }}" class="link db pa3 bg-near-white hover-bg-light-blue tc">
-            <div class="f5 fw6">{{ index $.Site.Data.media_coverage_export.by_category $category | len }}</div>
+            <div class="f5 fw6">{{ index hugo.Data.media_coverage_export.by_category $category | len }}</div>
             <div class="f6">
               {{ if eq $category "op-ed" }}Op-Eds{{ end }}
               {{ if eq $category "investigative" }}Investigative{{ end }}

@@ -1911,3 +1911,12 @@ Floor that day: he is recorded on all ten Sept 15 roll calls (4:46-5:27 PM and 9
 - [ ] **Missed-votes refresh (Phase 3, early January).** Since the July 21 cutoff he has cast 47 of 49 votes (through roll 321, Nov 11, 2026); the misses are roll 297, Sept 14, 2026 (H.R. 3276) and roll 320, Nov 11, 2026 (motion to discharge H.Res. 1247, the Major Richard Star Act rule; he is an original cosponsor of H.R. 2102 and did not sign Discharge Petition 22). Attendance still cuts in his favor, and the refresh should say so; the Nov 11 miss belongs in the veterans entry, already updated.
 - [ ] Nuclear bills H.R. 3978 and H.R. 9612 passed Nov 9 (E&C jurisdiction; he's on the Energy subcommittee; not a cosponsor of either). Watch for credit-claim posts.
 - [ ] Wayback: roll 297 save returned 429; retry.
+
+## 2026-12-10: Eight official-page posts, Dec 3–10 (notes: research/sources/triage-2026-12-10/README.md)
+
+- **Permitting reform (BAAJA, P.L. 119-155): possible entry, likely MISSING CONTEXT.** "Democrats and Republicans worked together": House final vote 249–176 with Democrats 46–165 (roll 332). "Two of my bills included": his release names provisions (FLOWS Act secs. 2233–2234; Infrastructure Project Acceleration Act sec. 1105), not the bills whole. TODO: check those sections in the enrolled text, pull the Senate roll 270 party split, look for an independent cost estimate (the "$366/yr" figure is the White House's).
+- **CR posts (Dec 10): no entry.** Roll 343 (Dec 9), 344–74, R 183–24, D 160–50, Langworthy Yea; consistent with his funding-vote record. Add roll 343 to `research/sources/shutdown-record-2026-11-28/README.md`.
+- **Ernie Davis grant ($291,351): credit-claiming tally.** The Appalachian Regional Commission awarded it (his Dec 7 release); he posted "helped secure" Dec 8. Lead: his record on ARC funding (not verified). Retry Fingerlakes1 (520) and WGRZ (403).
+- **COMPACT Act (H.R. 10522): add to beagle-posts tally.** 21 cosponsors (14 D, 7 R); no action since the Sept 21 referral to E&C.
+- **Medicaid work-requirement repost: no entry unless the statute check shows a gap.** Verify the parent-exemption age and the hours standard in P.L. 119-21 sec. 71119 against "do not have dependent children ... 20 hours."
+- **Rubio "Marxism" share: no entry** (opinion).
