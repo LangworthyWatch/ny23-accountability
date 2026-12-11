@@ -1,0 +1,481 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML+RDFa 1.0//EN"
+  "http://www.w3.org/MarkUp/DTD/xhtml-rdfa-1.dtd">
+<!--[if IE 7]><html class="ie7 oldie" lang="en" xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" version="XHTML+RDFa 1.0" dir="ltr"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:sioc="http://rdfs.org/sioc/ns#"
+  xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema#"><![endif]-->
+<!--[if IE 8]><html class="ie8 oldie" lang="en" xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" version="XHTML+RDFa 1.0" dir="ltr"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:sioc="http://rdfs.org/sioc/ns#"
+  xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema#"><![endif]-->
+<!--[if gt IE 8 | !(IE)]><!-->
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" version="XHTML+RDFa 1.0" dir="ltr"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:og="http://ogp.me/ns#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:sioc="http://rdfs.org/sioc/ns#"
+  xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+<!--<![endif]-->
+
+<head profile="http://www.w3.org/1999/xhtml/vocab">
+
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><script type="text/javascript">window.NREUM||(NREUM={}),__nr_require=function(e,n,t){function r(t){if(!n[t]){var o=n[t]={exports:{}};e[t][0].call(o.exports,function(n){var o=e[t][1][n];return r(o||n)},o,o.exports)}return n[t].exports}if("function"==typeof __nr_require)return __nr_require;for(var o=0;o<t.length;o++)r(t[o]);return r}({1:[function(e,n,t){function r(){}function o(e,n,t){return function(){return i(e,[c.now()].concat(u(arguments)),n?null:this,t),n?void 0:this}}var i=e("handle"),a=e(3),u=e(4),f=e("ee").get("tracer"),c=e("loader"),s=NREUM;"undefined"==typeof window.newrelic&&(newrelic=s);var p=["setPageViewName","setCustomAttribute","setErrorHandler","finished","addToTrace","inlineHit","addRelease"],d="api-",l=d+"ixn-";a(p,function(e,n){s[n]=o(d+n,!0,"api")}),s.addPageAction=o(d+"addPageAction",!0),s.setCurrentRouteName=o(d+"routeName",!0),n.exports=newrelic,s.interaction=function(){return(new r).get()};var m=r.prototype={createTracer:function(e,n){var t={},r=this,o="function"==typeof n;return i(l+"tracer",[c.now(),e,t],r),function(){if(f.emit((o?"":"no-")+"fn-start",[c.now(),r,o],t),o)try{return n.apply(this,arguments)}catch(e){throw f.emit("fn-err",[arguments,this,e],t),e}finally{f.emit("fn-end",[c.now()],t)}}}};a("actionText,setName,setAttribute,save,ignore,onEnd,getContext,end,get".split(","),function(e,n){m[n]=o(l+n)}),newrelic.noticeError=function(e,n){"string"==typeof e&&(e=new Error(e)),i("err",[e,c.now(),!1,n])}},{}],2:[function(e,n,t){function r(e,n){if(!o)return!1;if(e!==o)return!1;if(!n)return!0;if(!i)return!1;for(var t=i.split("."),r=n.split("."),a=0;a<r.length;a++)if(r[a]!==t[a])return!1;return!0}var o=null,i=null,a=/Version\/(\S+)\s+Safari/;if(navigator.userAgent){var u=navigator.userAgent,f=u.match(a);f&&u.indexOf("Chrome")===-1&&u.indexOf("Chromium")===-1&&(o="Safari",i=f[1])}n.exports={agent:o,version:i,match:r}},{}],3:[function(e,n,t){function r(e,n){var t=[],r="",i=0;for(r in e)o.call(e,r)&&(t[i]=n(r,e[r]),i+=1);return t}var o=Object.prototype.hasOwnProperty;n.exports=r},{}],4:[function(e,n,t){function r(e,n,t){n||(n=0),"undefined"==typeof t&&(t=e?e.length:0);for(var r=-1,o=t-n||0,i=Array(o<0?0:o);++r<o;)i[r]=e[n+r];return i}n.exports=r},{}],5:[function(e,n,t){n.exports={exists:"undefined"!=typeof window.performance&&window.performance.timing&&"undefined"!=typeof window.performance.timing.navigationStart}},{}],ee:[function(e,n,t){function r(){}function o(e){function n(e){return e&&e instanceof r?e:e?f(e,u,i):i()}function t(t,r,o,i){if(!d.aborted||i){e&&e(t,r,o);for(var a=n(o),u=v(t),f=u.length,c=0;c<f;c++)u[c].apply(a,r);var p=s[y[t]];return p&&p.push([b,t,r,a]),a}}function l(e,n){h[e]=v(e).concat(n)}function m(e,n){var t=h[e];if(t)for(var r=0;r<t.length;r++)t[r]===n&&t.splice(r,1)}function v(e){return h[e]||[]}function g(e){return p[e]=p[e]||o(t)}function w(e,n){c(e,function(e,t){n=n||"feature",y[t]=n,n in s||(s[n]=[])})}var h={},y={},b={on:l,addEventListener:l,removeEventListener:m,emit:t,get:g,listeners:v,context:n,buffer:w,abort:a,aborted:!1};return b}function i(){return new r}function a(){(s.api||s.feature)&&(d.aborted=!0,s=d.backlog={})}var u="nr@context",f=e("gos"),c=e(3),s={},p={},d=n.exports=o();d.backlog=s},{}],gos:[function(e,n,t){function r(e,n,t){if(o.call(e,n))return e[n];var r=t();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(e,n,{value:r,writable:!0,enumerable:!1}),r}catch(i){}return e[n]=r,r}var o=Object.prototype.hasOwnProperty;n.exports=r},{}],handle:[function(e,n,t){function r(e,n,t,r){o.buffer([e],r),o.emit(e,n,t)}var o=e("ee").get("handle");n.exports=r,r.ee=o},{}],id:[function(e,n,t){function r(e){var n=typeof e;return!e||"object"!==n&&"function"!==n?-1:e===window?0:a(e,i,function(){return o++})}var o=1,i="nr@id",a=e("gos");n.exports=r},{}],loader:[function(e,n,t){function r(){if(!E++){var e=x.info=NREUM.info,n=l.getElementsByTagName("script")[0];if(setTimeout(s.abort,3e4),!(e&&e.licenseKey&&e.applicationID&&n))return s.abort();c(y,function(n,t){e[n]||(e[n]=t)}),f("mark",["onload",a()+x.offset],null,"api");var t=l.createElement("script");t.src="https://"+e.agent,n.parentNode.insertBefore(t,n)}}function o(){"complete"===l.readyState&&i()}function i(){f("mark",["domContent",a()+x.offset],null,"api")}function a(){return O.exists&&performance.now?Math.round(performance.now()):(u=Math.max((new Date).getTime(),u))-x.offset}var u=(new Date).getTime(),f=e("handle"),c=e(3),s=e("ee"),p=e(2),d=window,l=d.document,m="addEventListener",v="attachEvent",g=d.XMLHttpRequest,w=g&&g.prototype;NREUM.o={ST:setTimeout,SI:d.setImmediate,CT:clearTimeout,XHR:g,REQ:d.Request,EV:d.Event,PR:d.Promise,MO:d.MutationObserver};var h=""+location,y={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net",agent:"js-agent.newrelic.com/nr-1130.min.js"},b=g&&w&&w[m]&&!/CriOS/.test(navigator.userAgent),x=n.exports={offset:u,now:a,origin:h,features:{},xhrWrappable:b,userAgent:p};e(1),l[m]?(l[m]("DOMContentLoaded",i,!1),d[m]("load",r,!1)):(l[v]("onreadystatechange",o),d[v]("onload",r)),f("mark",["firstbyte",u],null,"api");var E=0,O=e(5)},{}]},{},["loader"]);</script>
+<link rel="shortcut icon" href="https://ag.ny.gov/favicon.ico" type="image/vnd.microsoft.icon" />
+<meta name="description" content="NEW YORK -- Attorney General Eric T. Schneiderman today announced that his office sent letters to four major retailers, GNC, Target, Walmart, and Walgreens, for allegedly selling store brand herbal supplement products in New York that either could not be verified to contain the labeled substance, or which were found to contain ingredients not listed on the labels. The letters," />
+<meta name="rating" content="general" />
+<meta name="generator" content="Drupal 7 (http://drupal.org)" />
+<link rel="image_src" href="https://ag.ny.gov/sites/default/files/oag_seal.png" />
+<link rel="canonical" href="https://ag.ny.gov/press-release/2015/ag-schneiderman-asks-major-retailers-halt-sales-certain-herbal-supplements-dna" />
+<link rel="shortlink" href="https://ag.ny.gov/node/37913" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:site" content="@newyorkstateag" />
+<meta name="twitter:url" content="https://ag.ny.gov/press-release/2015/ag-schneiderman-asks-major-retailers-halt-sales-certain-herbal-supplements-dna" />
+<meta name="twitter:title" content="A.G. Schneiderman Asks Major Retailers To Halt Sales Of Certain" />
+<meta name="twitter:description" content="Read More" />
+<meta name="twitter:image" content="https://ag.ny.gov/sites/default/files/oag_seal.png" />
+  <title>A.G. Schneiderman Asks Major Retailers To Halt Sales Of Certain Herbal Supplements As DNA Tests Fail To Detect Plant Materials Listed On Majority Of Products Tested | New York State Attorney General</title>
+  <link type="text/css" rel="stylesheet" href="https://ag.ny.gov/sites/default/files/css/css_xE-rWrJf-fncB6ztZfd2huxqgxu4WO-qwma6Xer30m4.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://ag.ny.gov/sites/default/files/css/css_GqCqCmGspWzZsDVTgkFoFb2eEt4xaByq4GFNcVi8QG4.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://ag.ny.gov/sites/default/files/css/css_yqIO7Q1cfChVzAw5HClY5mM0bO4YToU6fZnEicVr4Ow.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://ag.ny.gov/sites/default/files/css/css_TKOEXA5sSuU_Bz_n0sZ6WB1jLQN5ePDkSm-y3-tJFiU.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://ag.ny.gov/sites/default/files/css/css_Ryl44qnaJRxXSQuPwwbfShGRNsddr-53A4s9PpZqJNs.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://ag.ny.gov/sites/default/files/css/css_AbpHGcgLb-kRsJGnwFEktk7uzpZOCcBY74-YBdrKVGs.css" media="print" />
+
+<!--[if lte IE 8]>
+<link type="text/css" rel="stylesheet" href="https://ag.ny.gov/sites/default/files/css/css_XTcLZW4ucja_h9Zx-6uy42j6MWXUwDT5APf581sEq1U.css" media="all" />
+<![endif]-->
+
+<!--[if lte IE 7]>
+<link type="text/css" rel="stylesheet" href="https://ag.ny.gov/sites/default/files/css/css_7ts9h4W5q9LJc_8O4uj5ZZ8mtqg8uXA4MjdZoHdfZow.css" media="all" />
+<![endif]-->
+
+<link href="https://plus.google.com/101606518437769595954" rel="publisher"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body class="html not-front not-logged-in one-sidebar sidebar-second page-node page-node- page-node-37913 node-type-press-release group-context group-context-group-75 group-context-node group-context-node-31709" >
+  <div id="outer-wrapper">
+    <div id="skip-link">
+      <a href="#content" class="element-invisible element-focusable">Skip to main content</a>
+    </div>
+        
+
+<div id="page-wrapper" class="clearfix">
+  <div id="header">
+    <div id="header-inner" class="clearfix center-on-page site-branding">
+      <img src="/profiles/openpublic/themes/openpublic_theme/img/ljbanner.png" alt="New York State Office of the Attorney General"  style="border:0" usemap="#BannerMap"/>
+      <map name="BannerMap" id="BannerMap">
+        <area shape="rect" coords="826,5,983,17" class="openDialog" alt="Translate to Another Language" />
+        <area shape="rect" coords="1,1,815,112" href="/" alt="NYS OAG Banner" />
+        <area shape="rect" coords="840,26,967,105" href="/" alt="NYS OAG Seal"/>
+      </map>
+    </div><!-- /#header-inner-->
+  </div> <!--  /#header -->
+  <div id="wrap" class="center-on-page clearfix">
+    <div id="wrap-inner" class="center-on-page clearfix">
+      <div>
+          <div class="region region-main-menu-region">
+    <div id="block-megamenu-main-menu" class="block block-megamenu">
+
+    
+  <div class="content">
+    <ul id="megamenu-main-menu" class="megamenu-menu columnar megamenu-skin-oag"><li id="megamenu-mlid-967" class="megamenu-parent megamenu-parent-0 odd half-1 leaf-0 first menu-967  first"><p class="megamenu-parent-title"><a href="/our-office" title="Our Office">Our Office</a></p><ul class="megamenu-bin megamenu-slots-columnar"><li id="megamenu-mlid-1323" class="megamenu-slot megamenu-slot-0 odd half-1 leaf-0 first  first"><p class="megamenu-slot-title"><a href="/about-attorney-general">Bio of the Attorney General</a></p></li>
+<li id="megamenu-mlid-26151" class="megamenu-slot megamenu-slot-1 even half-1 leaf-1 "><p class="megamenu-slot-title"><a href="/bureaus" title="">Divisions and Bureaus</a></p></li>
+<li id="megamenu-mlid-2979" class="megamenu-slot megamenu-slot-2 odd half-2 leaf-2 "><p class="megamenu-slot-title"><a href="/regional-offices" title="">Executive Offices</a></p><ul class="megamenu-items "><li id="megamenu-mlid-2876" class="megamenu-item megamenu-item-0 odd half-1 leaf-0 first  first"><a href="/albany-office">Albany Office</a></li>
+<li id="megamenu-mlid-2882" class="megamenu-item megamenu-item-1 even half-2 leaf-1 last  last"><a href="/new-york-office">New York Office</a></li>
+</ul></li>
+<li id="megamenu-mlid-699" class="megamenu-slot megamenu-slot-3 even half-2 leaf-3 last  last"><p class="megamenu-slot-title"><a href="/regional-offices" title="">Regional Offices</a></p><ul class="megamenu-items "><li id="megamenu-mlid-2877" class="megamenu-item megamenu-item-0 odd half-1 leaf-0 first  first"><a href="/binghamton-regional-office">Binghamton Office</a></li>
+<li id="megamenu-mlid-2878" class="megamenu-item megamenu-item-1 even half-1 leaf-1 "><a href="/brooklyn-regional-office">Brooklyn Office</a></li>
+<li id="megamenu-mlid-2879" class="megamenu-item megamenu-item-2 odd half-1 leaf-2 "><a href="/buffalo-regional-office">Buffalo Office</a></li>
+<li id="megamenu-mlid-2880" class="megamenu-item megamenu-item-3 even half-1 leaf-3 "><a href="/harlem-regional-office">Harlem Office</a></li>
+<li id="megamenu-mlid-2881" class="megamenu-item megamenu-item-4 odd half-1 leaf-4 "><a href="/nassau-regional-office">Nassau Office</a></li>
+<li id="megamenu-mlid-2883" class="megamenu-item megamenu-item-5 even half-1 leaf-5 "><a href="/plattsburgh-regional-office">Plattsburgh Office</a></li>
+<li id="megamenu-mlid-2884" class="megamenu-item megamenu-item-6 odd half-1 leaf-6 "><a href="/poughkeepsie-regional-office">Poughkeepsie Office</a></li>
+<li id="megamenu-mlid-2885" class="megamenu-item megamenu-item-7 even half-2 leaf-7 "><a href="/rochester-regional-office">Rochester Office</a></li>
+<li id="megamenu-mlid-2886" class="megamenu-item megamenu-item-8 odd half-2 leaf-8 "><a href="/suffolk-regional-office">Suffolk Office</a></li>
+<li id="megamenu-mlid-2887" class="megamenu-item megamenu-item-9 even half-2 leaf-9 "><a href="/syracuse-regional-office">Syracuse Office</a></li>
+<li id="megamenu-mlid-2888" class="megamenu-item megamenu-item-10 odd half-2 leaf-10 "><a href="/utica-regional-office">Utica Office</a></li>
+<li id="megamenu-mlid-2889" class="megamenu-item megamenu-item-11 even half-2 leaf-11 "><a href="/watertown-regional-office">Watertown Office</a></li>
+<li id="megamenu-mlid-2890" class="megamenu-item megamenu-item-12 odd half-2 leaf-12 last  last"><a href="/westchester-regional-office">Westchester Office</a></li>
+</ul></li>
+</ul></li>
+<li id="megamenu-mlid-602" class="megamenu-parent megamenu-parent-1 even half-1 leaf-1 menu-602 "><p class="megamenu-parent-title"><a href="/press-releases" title="">Media</a></p><ul class="megamenu-bin megamenu-slots-columnar"><li id="megamenu-mlid-622" class="megamenu-slot megamenu-slot-0 odd half-1 leaf-0 first  first last"><p class="megamenu-slot-title"><a href="/press-releases" title="">Press Releases</a></p></li>
+</ul></li>
+<li id="megamenu-mlid-604" class="megamenu-parent megamenu-parent-2 odd half-1 leaf-2 menu-604 "><p class="megamenu-parent-title"><a href="/resource-center">Resources</a></p><ul class="megamenu-bin megamenu-slots-columnar"><li id="megamenu-mlid-736" class="megamenu-slot megamenu-slot-0 odd half-1 leaf-0 first  first"><p class="megamenu-slot-title"><a href="https://www.charitiesnys.com/charities_new.html" title="">Charities Registry </a></p></li>
+<li id="megamenu-mlid-976" class="megamenu-slot megamenu-slot-1 even half-1 leaf-1 "><p class="megamenu-slot-title"><a href="/complaint-forms">Complaint Forms</a></p></li>
+<li id="megamenu-mlid-26510" class="megamenu-slot megamenu-slot-2 odd half-1 leaf-2 "><p class="megamenu-slot-title"><a href="https://ag.ny.gov/redirect?path=/internet/data-breach" title="">Data Security Breach Information</a></p></li>
+<li id="megamenu-mlid-26511" class="megamenu-slot megamenu-slot-3 even half-1 leaf-3 "><p class="megamenu-slot-title"><a href="https://ag.ny.gov/redirect?path=/real-estate-finance-bureau/effective-ref-policy-memoranda" title="">Effective REF Policy Memoranda</a></p></li>
+<li id="megamenu-mlid-737" class="megamenu-slot megamenu-slot-4 odd half-1 leaf-4 "><p class="megamenu-slot-title"><a href="/job-postings">Employment Opportunities</a></p></li>
+<li id="megamenu-mlid-3189" class="megamenu-slot megamenu-slot-5 even half-1 leaf-5 "><p class="megamenu-slot-title"><a href="/faqs">FAQs</a></p></li>
+<li id="megamenu-mlid-2543" class="megamenu-slot megamenu-slot-6 odd half-1 leaf-6 "><p class="megamenu-slot-title"><a href="/find-attorney">Find an Attorney</a></p></li>
+<li id="megamenu-mlid-3293" class="megamenu-slot megamenu-slot-7 even half-1 leaf-7 "><p class="megamenu-slot-title"><a href="/forms">Forms</a></p></li>
+<li id="megamenu-mlid-941" class="megamenu-slot megamenu-slot-8 odd half-1 leaf-8 "><p class="megamenu-slot-title"><a href="/consumer-frauds/help-homeowners" title="Help for Homeowners">Help for Homeowners</a></p></li>
+<li id="megamenu-mlid-940" class="megamenu-slot megamenu-slot-9 even half-1 leaf-9 "><p class="megamenu-slot-title"><a href="/consumer-frauds-bureau/identity-theft" title="Identity Theft">Identity Theft</a></p></li>
+<li id="megamenu-mlid-942" class="megamenu-slot megamenu-slot-10 odd half-1 leaf-10 "><p class="megamenu-slot-title"><a href="/consumer-frauds/lemon-law" title="Lemon Law Protections">Lemon Law Protections</a></p></li>
+<li id="megamenu-mlid-26509" class="megamenu-slot megamenu-slot-11 even half-1 leaf-11 "><p class="megamenu-slot-title"><a href="https://ag.ny.gov/redirect?path=/bureau/foil" title="">Make a FOIL Request</a></p></li>
+<li id="megamenu-mlid-3303" class="megamenu-slot megamenu-slot-12 odd half-2 leaf-12 "><p class="megamenu-slot-title"><a href="/real-estate-finance-bureau/database">Offering Plan Data Search</a></p></li>
+<li id="megamenu-mlid-3249" class="megamenu-slot megamenu-slot-13 even half-2 leaf-13 "><p class="megamenu-slot-title"><a href="https://ag.ny.gov/appeals-and-opinions/numerical-index" title="">Opinions</a></p></li>
+<li id="megamenu-mlid-26512" class="megamenu-slot megamenu-slot-14 odd half-2 leaf-14 "><p class="megamenu-slot-title"><a href="/presentation-request" title="">Presentation Request Form</a></p></li>
+<li id="megamenu-mlid-3202" class="megamenu-slot megamenu-slot-15 even half-2 leaf-15 "><p class="megamenu-slot-title"><a href="/intergov-affairs/publications" title="">Publications</a></p></li>
+<li id="megamenu-mlid-11154" class="megamenu-slot megamenu-slot-16 odd half-2 leaf-16 "><p class="megamenu-slot-title"><a href="/quick-links-registration-information">Registrations</a></p></li>
+<li id="megamenu-mlid-20387" class="megamenu-slot megamenu-slot-17 even half-2 leaf-17 "><p class="megamenu-slot-title"><a href="/consumer-frauds/student-lending" title="">Student Lending</a></p></li>
+<li id="megamenu-mlid-26514" class="megamenu-slot megamenu-slot-18 odd half-2 leaf-18 "><p class="megamenu-slot-title"><a href="/service-oag" title="">Service of Process</a></p></li>
+<li id="megamenu-mlid-742" class="megamenu-slot megamenu-slot-19 even half-2 leaf-19 "><p class="megamenu-slot-title"><a href="/consumer-frauds/housing-issues">Tenant’s Rights</a></p></li>
+<li id="megamenu-mlid-24223" class="megamenu-slot megamenu-slot-20 odd half-2 leaf-20 "><p class="megamenu-slot-title"><a href="https://ag.ny.gov/triple-c-awards" title="">Triple C Awards</a></p></li>
+<li id="megamenu-mlid-944" class="megamenu-slot megamenu-slot-21 even half-2 leaf-21 "><p class="megamenu-slot-title"><a href="/intergov-affairs/victim-rights" title="Victims Rights">Victims Rights</a></p></li>
+<li id="megamenu-mlid-11283" class="megamenu-slot megamenu-slot-22 odd half-2 leaf-22 last  last"><p class="megamenu-slot-title"><a href="/zika-consumer-advisory">Zika Consumer Advisory</a></p></li>
+</ul></li>
+<li id="megamenu-mlid-603" class="megamenu-parent megamenu-parent-3 even half-2 leaf-3 menu-603 "><p class="megamenu-parent-title"><a href="/./all-features" title="">Initiatives</a></p><ul class="megamenu-bin megamenu-slots-columnar"><li id="megamenu-mlid-6274" class="megamenu-slot megamenu-slot-0 odd half-1 leaf-0 first  first"><p class="megamenu-slot-title"><a href="/animals">Animal Protection Initiative</a></p><ul class="megamenu-items "><li id="megamenu-mlid-6283" class="megamenu-item megamenu-item-0 odd half-1 leaf-0 first  first"><a href="/animals" title="">Animal Protection Initiative Home</a></li>
+<li id="megamenu-mlid-6275" class="megamenu-item megamenu-item-1 even half-1 leaf-1 "><a href="/prevention-cruelty-animals-and-%E2%80%9Cgateway-crime%E2%80%9D">Prevention of Cruelty to Animals and “Gateway Crime”</a></li>
+<li id="megamenu-mlid-6276" class="megamenu-item megamenu-item-2 odd half-1 leaf-2 "><a href="/protection-consumers-unscrupulous-pet-sellers">Protection of Consumers from Unscrupulous Pet Sellers</a></li>
+<li id="megamenu-mlid-6277" class="megamenu-item megamenu-item-3 even half-2 leaf-3 "><a href="/reporting-animal-cruelty">Reporting Animal Cruelty</a></li>
+<li id="megamenu-mlid-6281" class="megamenu-item megamenu-item-4 odd half-2 leaf-4 last  last"><a href="/consumer-frauds/pet-lemon-law" title="">Pet Lemon Law</a></li>
+</ul></li>
+<li id="megamenu-mlid-3341" class="megamenu-slot megamenu-slot-1 even half-1 leaf-1 "><p class="megamenu-slot-title"><a href="/bureau/conviction-review-bureau" title="">Conviction Review Bureau</a></p></li>
+<li id="megamenu-mlid-26946" class="megamenu-slot megamenu-slot-2 odd half-1 leaf-2 "><p class="megamenu-slot-title"><a href="https://ag.ny.gov/feature/cuffs-initiative" title="">CUFFS</a></p></li>
+<li id="megamenu-mlid-952" class="megamenu-slot megamenu-slot-3 even half-1 leaf-3 "><p class="megamenu-slot-title"><a href="/feature/debt-settlement-companies" title="Debt Settlement &amp; Collection">Debt Settlement &amp; Collection</a></p><ul class="megamenu-items "><li id="megamenu-mlid-3148" class="megamenu-item megamenu-item-0 odd half-1 leaf-0 first  first"><a href="/debt-settlement/tips-debt-settlement-companies">Tips on Debt Settlement Companies</a></li>
+<li id="megamenu-mlid-3150" class="megamenu-item megamenu-item-1 even half-1 leaf-1 "><a href="/debt-settlement/debt-collection-companies">Debt Collection Companies</a></li>
+<li id="megamenu-mlid-3155" class="megamenu-item megamenu-item-2 odd half-1 leaf-2 "><a href="/debt-settlement/attorney-generals-enforcement-actions">The Attorney General&#039;s Enforcement Actions</a></li>
+<li id="megamenu-mlid-3156" class="megamenu-item megamenu-item-3 even half-1 leaf-3 "><a href="/debt-settlement/map-default-judgments-region">Map of Default Judgments by Region</a></li>
+<li id="megamenu-mlid-3157" class="megamenu-item megamenu-item-4 odd half-2 leaf-4 "><a href="/debt-settlement/process-servers">Process Servers: Know Your Rights</a></li>
+<li id="megamenu-mlid-3149" class="megamenu-item megamenu-item-5 even half-2 leaf-5 "><a href="https://ag.ny.gov/bureau/consumer-frauds-bureau" title="">Bureau of Consumer Frauds &amp; Protection</a></li>
+<li id="megamenu-mlid-3158" class="megamenu-item megamenu-item-6 odd half-2 leaf-6 last  last"><a href="/redirect?path=/consumer-frauds/contact" title="">Debt Settlement Contact</a></li>
+</ul></li>
+<li id="megamenu-mlid-946" class="megamenu-slot megamenu-slot-4 odd half-1 leaf-4 "><p class="megamenu-slot-title"><a href="/free-educational-programs-0" title="Free Educational Programs">Free Educational Programs</a></p></li>
+<li id="megamenu-mlid-6273" class="megamenu-slot megamenu-slot-5 even half-1 leaf-5 "><p class="megamenu-slot-title"><a href="https://www.aghomehelp.com/" title="Homeowner Protection Program">Help For Homeowners Initiative</a></p></li>
+<li id="megamenu-mlid-6264" class="megamenu-slot megamenu-slot-6 odd half-1 leaf-6 "><p class="megamenu-slot-title"><a href="/feature/human-trafficking" title="">Human Trafficking Initiative</a></p><ul class="megamenu-items "><li id="megamenu-mlid-6265" class="megamenu-item megamenu-item-0 odd half-1 leaf-0 first  first"><a href="/ht/faqs">Human Trafficking FAQs</a></li>
+<li id="megamenu-mlid-6266" class="megamenu-item megamenu-item-1 even half-1 leaf-1 "><a href="/ht/identifying-human-trafficking">Identifying Human Trafficking</a></li>
+<li id="megamenu-mlid-6267" class="megamenu-item megamenu-item-2 odd half-1 leaf-2 "><a href="/ht/legal-statutes">Legal Statutes</a></li>
+<li id="megamenu-mlid-6268" class="megamenu-item megamenu-item-3 even half-2 leaf-3 "><a href="/ht/fighting-human-trafficking-new-york-state">New York State Task Force</a></li>
+<li id="megamenu-mlid-6269" class="megamenu-item megamenu-item-4 odd half-2 leaf-4 "><a href="/ht/reporting-human-trafficking">Reporting Human Trafficking</a></li>
+<li id="megamenu-mlid-6270" class="megamenu-item megamenu-item-5 even half-2 leaf-5 last  last"><a href="/social-service-providers">Social Service Providers</a></li>
+</ul></li>
+<li id="megamenu-mlid-746" class="megamenu-slot megamenu-slot-7 even half-1 leaf-7 "><p class="megamenu-slot-title"><a href="/feature/immigration-services-fraud" title="">Immigration Services Fraud Initiative</a></p><ul class="megamenu-items "><li id="megamenu-mlid-17901" class="megamenu-item megamenu-item-0 odd half-1 leaf-0 first  first"><a href="/immigration-fraud/aif-restitution-claim">AIF Restitution Claim Form</a></li>
+<li id="megamenu-mlid-2891" class="megamenu-item megamenu-item-1 even half-1 leaf-1 "><a href="/immigration-fraud/dont-be-victim-immigration-fraud">Don’t Be A Victim Of Immigration Fraud</a></li>
+<li id="megamenu-mlid-2892" class="megamenu-item megamenu-item-2 odd half-1 leaf-2 "><a href="/immigration-fraud/beware-target-list-names">Beware! Target List Of Names</a></li>
+<li id="megamenu-mlid-2894" class="megamenu-item megamenu-item-3 even half-1 leaf-3 "><a href="/immigration-fraud/resources" title="Immigration Fraud Resources">Immigration Fraud Resources</a></li>
+<li id="megamenu-mlid-2895" class="megamenu-item megamenu-item-4 odd half-2 leaf-4 "><a href="/finding-assistance">Finding Assistance</a></li>
+<li id="megamenu-mlid-2896" class="megamenu-item megamenu-item-5 even half-2 leaf-5 "><a href="/immigration-fraud/-state-local-laws">Federal, State &amp; Local Laws</a></li>
+<li id="megamenu-mlid-2978" class="megamenu-item megamenu-item-6 odd half-2 leaf-6 last  last"><a href="/redirect?path=/bureau/civil-rights" title="">Civil Rights Bureau</a></li>
+</ul></li>
+<li id="megamenu-mlid-6296" class="megamenu-slot megamenu-slot-8 odd half-1 leaf-8 "><p class="megamenu-slot-title"><a href="/feature/i-stop">I-STOP</a></p><ul class="megamenu-items "><li id="megamenu-mlid-6297" class="megamenu-item megamenu-item-0 odd half-1 leaf-0 first  first"><a href="/report-doctor-or-pharmacist-over-prescription" title="Report Doctor or Pharmacist Over Prescription">Report Doctor or Pharmacist Over Prescription</a></li>
+<li id="megamenu-mlid-6298" class="megamenu-item megamenu-item-1 even half-2 leaf-1 last  last"><a href="https://ag.ny.gov/sites/default/files/pdfs/features/ISTOP/I-STOP%20Radio%20Announcement%20(60%20seconds).mp3" title="">I-STOP Public Service Announcement</a></li>
+</ul></li>
+<li id="megamenu-mlid-6294" class="megamenu-slot megamenu-slot-9 even half-1 leaf-9 "><p class="megamenu-slot-title"><a href="/feature/land-bank-community-revitalization-initiative-land-bank-cri">Land Bank Community Revitalization</a></p><ul class="megamenu-items "><li id="megamenu-mlid-8206" class="megamenu-item megamenu-item-0 odd half-1 leaf-0 first  first"><a href="//ag.ny.gov/sites/default/files/oag_land_bank_report.pdf" title="">Land Bank Report</a></li>
+<li id="megamenu-mlid-8207" class="megamenu-item megamenu-item-1 even half-2 leaf-1 last  last"><a href="/press-release/2016/ag-schneiderman-announces-20-million-new-funding-land-banks-support-communities" title="">Land Bank RFA Press Release</a></li>
+</ul></li>
+<li id="megamenu-mlid-3274" class="megamenu-slot megamenu-slot-10 odd half-2 leaf-10 "><p class="megamenu-slot-title"><a href="http://www.nysmortgagesettlement.com/" title="Mortgage Settlement">Mortgage Settlement</a></p></li>
+<li id="megamenu-mlid-951" class="megamenu-slot megamenu-slot-11 even half-2 leaf-11 "><p class="megamenu-slot-title"><a href="https://nyopengovernment.com/NYOG/index.jsp" title="NYOpenGovernment.com">NY Open Government</a></p></li>
+<li id="megamenu-mlid-744" class="megamenu-slot megamenu-slot-12 odd half-2 leaf-12 "><p class="megamenu-slot-title"><a href="https://www.charitiesnys.com/pfcmap/index.jsp" title="">Pennies for Charity</a></p></li>
+<li id="megamenu-mlid-2893" class="megamenu-slot megamenu-slot-13 even half-2 leaf-13 "><p class="megamenu-slot-title"><a href="/feature/religious-rights" title="">Religious Rights Initiative</a></p><ul class="megamenu-items "><li id="megamenu-mlid-3036" class="megamenu-item megamenu-item-0 odd half-1 leaf-0 first  first"><a href="/religious-rights/know-your-rights">Know Your Rights</a></li>
+<li id="megamenu-mlid-3037" class="megamenu-item megamenu-item-1 even half-1 leaf-1 "><a href="/religious-rights/preventing-discrimination">Preventing Discrimination</a></li>
+<li id="megamenu-mlid-3038" class="megamenu-item megamenu-item-2 odd half-1 leaf-2 "><a href="/religious-rights/resource-center">Religious Rights Initiative Resource Center</a></li>
+<li id="megamenu-mlid-3040" class="megamenu-item megamenu-item-3 even half-2 leaf-3 "><a href="/redirect?path=/sites/default/files/cr-discrimiation-complaint-form-english.pdf" title="">File a Religious Rights Complaint</a></li>
+<li id="megamenu-mlid-3041" class="megamenu-item megamenu-item-4 odd half-2 leaf-4 "><a href="/religious-rights/contact" title="">Contact Religious Rights</a></li>
+<li id="megamenu-mlid-3043" class="megamenu-item megamenu-item-5 even half-2 leaf-5 last  last"><a href="/redirect?path=/bureau/civil-rights" title="">Visit the Civil Rights Bureau</a></li>
+</ul></li>
+<li id="megamenu-mlid-6286" class="megamenu-slot megamenu-slot-14 odd half-2 leaf-14 "><p class="megamenu-slot-title"><a href="/feature/secure-our-smartphones-sos" title="Secure Our Smartphone (S.O.S.)">Secure Our Smartphone (S.O.S.)</a></p><ul class="megamenu-items "><li id="megamenu-mlid-6287" class="megamenu-item megamenu-item-0 odd half-1 leaf-0 first  first"><a href="/sos/secure-our-smartphones-initiative-statement" title="Secure Our Smartphones Initiative Statement">Secure Our Smartphones Initiative Statement</a></li>
+<li id="megamenu-mlid-6288" class="megamenu-item megamenu-item-1 even half-1 leaf-1 "><a href="/sos/initiative-members" title="Secure Our Smartphones Initiative Members">Secure Our Smartphones Initiative Members</a></li>
+<li id="megamenu-mlid-6289" class="megamenu-item megamenu-item-2 odd half-1 leaf-2 "><a href="//ag.ny.gov/sites/default/files/pdfs/features/sos/SOS-Letters.pdf" title="Letters to the Smartphone Industry">Letters to the Smartphone Industry</a></li>
+<li id="megamenu-mlid-6290" class="megamenu-item megamenu-item-3 even half-2 leaf-3 "><a href="/sos/rise-apple-picking-nationwide" title="The Rise of Apple Picking Nationwide">The Rise of Apple Picking Nationwide</a></li>
+<li id="megamenu-mlid-6291" class="megamenu-item megamenu-item-4 odd half-2 leaf-4 last  last"><a href="/sos/rise-apple-picking-new-york-city-san-francisco" title="The Rise in Apple Picking in New York City &amp; San Francisco">The Rise in Apple Picking in New York City &amp; San Francisco</a></li>
+</ul></li>
+<li id="megamenu-mlid-25969" class="megamenu-slot megamenu-slot-15 even half-2 leaf-15 "><p class="megamenu-slot-title"><a href="/smart-seniors" title="">Smart Seniors</a></p></li>
+<li id="megamenu-mlid-25968" class="megamenu-slot megamenu-slot-16 odd half-2 leaf-16 "><p class="megamenu-slot-title"><a href="/SIPU" title="">Special Investigations and Prosecutions Unit</a></p></li>
+<li id="megamenu-mlid-945" class="megamenu-slot megamenu-slot-17 even half-2 leaf-17 "><p class="megamenu-slot-title"><a href="/bureau/taxpayer-protection-bureau" title="Taxpayer Protection Bureau">Taxpayer Protection Initiative</a></p></li>
+<li id="megamenu-mlid-10310" class="megamenu-slot megamenu-slot-18 odd half-2 leaf-18 last  last"><p class="megamenu-slot-title"><a href="/feature/volkswagen-emissions-investigation">Volkswagen Emissions Investigation</a></p></li>
+</ul></li>
+<li id="megamenu-mlid-596" class="megamenu-parent megamenu-parent-4 odd half-2 leaf-4 menu-596 "><p class="megamenu-parent-title"><a href="/contact-attorney-general-letitia-james" title="">Contact Us</a></p></li>
+<li id="megamenu-mlid-14826" class="megamenu-parent megamenu-parent-5 even half-2 leaf-5 last menu-14826  last"><p class="megamenu-parent-title"><a href="https://ag.ny.gov/search?path=/search-nys-oag" title="">Search</a></p></li>
+</ul>  </div>
+</div>
+  </div>
+      </div>
+<!-- #page-wrapper, #wrap, #wrap-inner still open -->
+
+
+  
+  
+  <div id="main-wrapper" class="clearfix"><div id="main" class="clearfix">
+
+    <div id="breadcrumb">
+                    <p class="element-invisible">You are here</p><div class="breadcrumb"><a href="/">Home</a> » <a href="/press-releases">Media Center</a> » <a href="/press-releases">Press Releases</a> » <a href="/press-release/2015/ag-schneiderman-asks-major-retailers-halt-sales-certain-herbal-supplements-dna">February 3rd 2015</a></div>          </div>
+
+    <div id="content" class="column"><div class="section">
+      <a id="main-content"></a>
+      <a href="#sidebar-menu" class="sidebar-menu-link" style="display: none;" >Local Menu</a>
+      
+                    <div class="tabs">
+                  </div>
+      
+
+
+            
+      
+
+
+                  
+  <div class="region region-content">
+    <div id="block-system-main" class="block block-system">
+
+    
+  <div class="content">
+    
+<div id="node-37913" class="node node-press-release node-promoted node--press_release--full"><div class="node-inner node-content">
+
+  
+  
+  
+      <div class="meta">
+
+
+              <div class="submitted">
+
+
+
+
+        </div>
+      
+          </div>
+    <div class="top-right-link"><ul class="links inline"><li class="translation_es first last"><a href="/node/37915" title="Schneiderman Pide  A Grandes Tiendas Detener La Venta De Ciertos Suplementos Herbales  Debido A Que  Pruebas De Adn No Detectaron Las Sustancias Vegetales Publicitadas En La Mayoría De Los Productos Examinados" class="translation-link">Español</a></li>
+</ul></div>
+             <h1 class="title" id="page-title">
+          A.G. Schneiderman Asks Major Retailers To Halt Sales Of Certain Herbal Supplements As DNA Tests Fail To Detect Plant Materials Listed On Majority Of Products Tested        </h1>
+      
+  <div class="content">
+            <div class="field field-name-field-summary field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even"><p>Cease And Desist Letters Sent To GNC, Target, Walgreens And Walmart As Most Store Brand Supplements Were Found To Contain Contaminants Not Identified On Ingredient Labels; Just 21% Of Supplement Tests Identified DNA From Plant Species Listed On Labels</p>
+<p>Schneiderman: Mislabeled Consumer Products Pose Unacceptable Health Hazards</p>
+</div></div></div><div class="field field-name-body field-type-text-with-summary field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>NEW YORK -- Attorney General Eric T. Schneiderman today announced that his office sent letters to four major retailers, GNC, Target, Walmart, and Walgreens, for allegedly selling store brand herbal supplement products in New York that either could not be verified to contain the labeled substance, or which were found to contain ingredients not listed on the labels. The letters, sent Monday, call for the retailers to immediately stop the sale of certain popular products, including Echinacea, Ginseng, St. John’s Wort, and others. Attorney General Schneiderman requested the companies provide detailed information relating to the production, processing and testing of herbal supplements sold at their stores, as well as set forth a thorough explanation of quality control measures in place.<br /><br /> The letters come as DNA testing, performed as part of an ongoing investigation by the Attorney General’s Office, allegedly shows that, overall, just 21% of the test results from store brand herbal supplements verified DNA from the plants listed on the products’ labels — with 79% coming up empty for DNA related to the labeled content or verifying contamination with other plant material. The retailer with the poorest showing for DNA matching products listed on the label was Walmart. Only 4% of the Walmart products tested showed DNA from the plants listed on the products’ labels.</p><p>“This investigation makes one thing abundantly clear: the old adage ‘buyer beware’ may be especially true for consumers of herbal supplements,” said <strong>Attorney General Schneiderman.</strong> "The DNA test results seem to confirm long-standing questions about the herbal supplement industry. Mislabeling, contamination, and false advertising are illegal. They also pose unacceptable risks to New York families—especially those with allergies to hidden ingredients. At the end of the day, American corporations must step up to the plate and ensure that their customers are getting what they pay for, especially when it involves promises of good health.”</p><p>“As the sponsor of a measure that would require labeling that states whether a product has been evaluated by the FDA or not, and legislation to establish a dietary supplements safety committee, I fully support the Attorney General's efforts in this area,” said <strong>New York State Senator Ken LaValle.</strong> “ I will continue to fight for legislation that will provide adequate labeling information for the public.”</p><p>“Since 2005, I have sponsored legislation to create a dietary food supplements safety committee,” said <strong>New York State Assemblymember Felix Ortiz.</strong> “This bill was crafted for the very same reasons the Attorney General is now targeting retailers selling generic supplements that may or may not contain the substances contained on the labels. I support the Attorney General’s efforts and I will continue to push for the passage of my bill (A3548) to help reduce this kind of consumer fraud. We need adequate standards and better enforcement over these dietary supplements so consumers will feel confident knowing what they are buying.”<br /><br /> “The evidence for these herbs' effectiveness is sketchy to begin with," said <strong>David Schardt, Senior Nutritionist of the Center for Science in the Public Interest.</strong> "But when the advertised herbs aren't even in many of the products, it’s a sign that this loosely regulated industry is urgently in need of reform. Until then, and perhaps even after then, consumers should stop wasting their money. Attorney General Schneiderman has done what federal regulators should have done a long time ago.”<br /><br /> “This study undertaken by Attorney General Schneiderman’s office is a well-controlled, scientifically-based documentation of the outrageous degree of adulteration in the herbal supplement industry,” said <strong>Arthur P. Grollman, M.D., Professor of Pharmacological Sciences at Stony Brook University.</strong> “I applaud the New York Attorney General for taking the additional step of seeking to remove these products from the marketplace as they can cause serious harm to consumers unaware of the actual ingredients in the pills and capsules they ingest. Hopefully, this action can prompt other states to follow New York’s example and lead to the reform of federal laws that, in their current form, are doing little to protect the public.”<br /><br /> Using DNA barcoding technology to examine the contents of herbal supplements, the Attorney General’s investigation is focused on what appears to be the practice of substituting contaminants and fillers in the place of authentic product. The investigation looked at six different herbal supplements sold at the four major retail companies in thirteen regions across the state, including Binghamton, Brooklyn, Buffalo, Harlem, Nassau County, Plattsburgh, Poughkeepsie, Rochester, Suffolk County, Syracuse, Utica, Watertown, and Westchester County.<br /><br /> The testing revealed that all of the retailers were selling a large percentage of supplements for which modern DNA barcode technology could not detect the labeled botanical substance.<br /><br /> While overall 21% of the product tests confirmed DNA barcodes from the plant species listed on the labels, 35% of the product tests identified DNA barcodes from plant species not listed on the labels, representing contaminants and fillers. A large number of the tests did not reveal any DNA from a botanical substance of any kind. Some of the contaminants identified include rice, beans, pine, citrus, asparagus, primrose, wheat, houseplant, wild carrot, and others. In many cases, unlisted contaminants were the only plant material found in the product samples.<br /><br /> The U.S. Food and Drug Administration requires companies to verify that their products are safe and properly labeled for their contents, but unlike drugs, supplements do not undergo the agency's rigorous evaluation process, which scrutinizes everything about the drug—from the design of clinical trials to the severity of side effects to the conditions under which the drug is manufactured.</p><p>If the producers of herbal supplements fail to identify all the ingredients on a product’s label, a consumer with food allergies, or who is taking medication for an unrelated illness, is taking a potentially serious health risk every time a contaminated herbal supplement is ingested. The Attorney General's investigation is focused on potential violations of New York's General Business Law and Executive Law, including deceptive practices and deceptive advertising.<br /><br /> An expert in DNA barcoding technology, Dr. James A. Schulte II of Clarkson University in Potsdam, N.Y., was hired by the Attorney General’s office to perform the testing. DNA barcodes are short genetic markers in an organism’s DNA and are used to identify it as belonging to a particular species. Barcodes provide an unbiased, reproducible method of species identification. Barcodes can be used to determine the exact plant species being tested.<br /><br /> The DNA tests were performed on three to four samples of each of the six herbal supplements purchased from the New York stores. Each sample was tested with five distinct sequence runs, meaning each sample was tested five times. Three hundred and ninety tests involving 78 samples were performed overall.<br /><br /><strong><strong>GNC:<strong></strong></strong></strong></p><ul><li>Six “Herbal Plus” brand herbal supplements per store were purchased and analyzed: Gingko Biloba, St. John’s Wort, Ginseng, Garlic, Echinacea, and Saw Palmetto. Purchased from four locations with representative stores in Binghamton, Harlem, Plattsburgh &amp; Suffolk.</li><li>Only one supplement consistently tested for its labeled contents: Garlic. One bottle of Saw Palmetto tested positive for containing DNA from the saw palmetto plant, while three others did not. The remaining four supplement types yielded mixed results, but none revealed DNA from the labeled herb.</li><li>Of 120 DNA tests run on 24 bottles of the herbal products purchased, DNA matched label identification 22% of the time.</li><li>Contaminants identified included asparagus, rice, primrose, alfalfa/clover, spruce, ranuncula, houseplant, allium, legume, saw palmetto, and Echinacea.</li></ul><p><strong><strong>Target:<strong></strong></strong></strong></p><ul><li>Six “Up &amp; Up” brand herbal supplements per store were purchased and analyzed: Gingko Biloba, St. John’s Wort, Valerian Root, Garlic, Echinacea, and Saw Palmetto. Purchased from three locations with representative stores in Nassau County, Poughkeepsie, and Syracuse.</li><li>Three supplements showed nearly consistent presence of the labeled contents: Echinacea (with one sample identifying rice), Garlic, and Saw Palmetto. The remaining three supplements did not revealed DNA from the labeled herb.</li><li>Of 90 DNA tests run on 18 bottles of the herbal products purchased, DNA matched label identification 41% of the time.</li><li>Contaminants identified included allium, French bean, asparagus, pea, wild carrot and saw palmetto.</li></ul><p><strong><strong>Walgreens:<strong></strong></strong></strong></p><ul><li>Six “Finest Nutrition” brand herbal supplements per store were purchased and analyzed: Gingko Biloba, St. John’s Wort, Ginseng, Garlic, Echinacea, and Saw Palmetto. Purchased from three locations with representative stores in Brooklyn, Rochester and Watertown.</li><li>Only one supplement consistently tested for its labeled contents: Saw Palmetto. The remaining five supplements yielded mixed results, with one sample of garlic showing appropriate DNA. The other bottles yielded no DNA from the labeled herb.</li><li>Of the 90 DNA test run on 18 bottles of herbal products purchased, DNA matched label representation 18% of the time.</li><li>Contaminants identified included allium, rice, wheat, palm, daisy, and dracaena (houseplant).</li></ul><p><strong><strong>Walmart:<strong></strong></strong></strong></p><ul><li>Six “Spring Valley” brand herbal supplements per store were purchased and analyzed: Gingko Biloba, St. John’s Wort, Ginseng, Garlic, Echinacea, and Saw Palmetto. Purchased from three geographic locations with representative stores in Buffalo, Utica and Westchester.</li><li>None of the supplements tested consistently revealed DNA from the labeled herb. One bottle of garlic had a minimal showing of garlic DNA, as did one bottle of Saw Palmetto. All remaining bottles failed to produce DNA verifying the labeled herb.</li><li>Of the 90 DNA test run on 18 bottles of herbal products purchased, DNA matched label representation 4% of the time.</li><li>Contaminants identified included allium, pine, wheat/grass, rice mustard, citrus, dracaena (houseplant), and cassava (tropical tree root).</li></ul><p>The Attorney General’s investigation follows an important study conducted by the University of Guelph in 2013 that also found contamination and substitution in herbal products in most of the products tested. As was said at the time by a spokesperson for the University of Guelph, “The industry suffers from unethical activities by some manufacturers.”<br /><br /> The market for herbal supplements is significant. The Natural Products Foundation estimates that the dietary supplement industry contributes $61 billion dollars to the national economy. A 2013 study from the Canadian Institutes of Health Research estimated there are about 65,000 dietary supplements on the market consumed by more than 150 million Americans.<br /><br /> That same study also found that more than half of Food and Drug Administration (FDA) Class I drug recalls between 2004 and 2012 were dietary supplements. Class I recalls are reserved for drugs or supplements for which there is a “reasonable probability that [their use] will cause serious adverse health consequences or death.”<br /><br /> The Attorney General thanks Dr. James A. Schulte II of Clarkson University in Potsdam, N.Y. for providing his expertise in DNA barcode testing for this investigation.<br /><br /> The case is being handled by Executive Deputy Attorney General Marty Mack and Assistant Attorney General Deanna Nelson with the assistance of NYAG’s thirteen regional offices.</p></div></div></div><div class="field field-name-group-audience field-type-group field-label-above"><div class="field-label">Groups audience:&nbsp;</div><div class="field-items"><div class="field-item even"><a href="/albany-office">Albany Office</a></div><div class="field-item odd"><a href="/binghamton-regional-office">Binghamton Regional Office</a></div><div class="field-item even"><a href="/brooklyn-regional-office">Brooklyn Regional Office</a></div><div class="field-item odd"><a href="/buffalo-regional-office">Buffalo Regional Office</a></div><div class="field-item even"><a href="/harlem-regional-office">Harlem Regional Office</a></div><div class="field-item odd"><a href="/nassau-regional-office">Nassau Regional Office</a></div><div class="field-item even"><a href="/plattsburgh-regional-office">Plattsburgh Regional Office</a></div><div class="field-item odd"><a href="/poughkeepsie-regional-office">Poughkeepsie Regional Office</a></div><div class="field-item even"><a href="/rochester-regional-office">Rochester Regional Office</a></div><div class="field-item odd"><a href="/suffolk-regional-office">Suffolk Regional Office</a></div><div class="field-item even"><a href="/syracuse-regional-office">Syracuse Regional Office</a></div><div class="field-item odd"><a href="/utica-regional-office">Utica Regional Office</a></div><div class="field-item even"><a href="/watertown-regional-office">Watertown Regional Office</a></div><div class="field-item odd"><a href="/westchester-regional-office">Westchester Regional Office</a></div></div></div>      </div>
+
+  <!-- <ul class="links inline"><li class="translation_es first last"><a href="/node/37915" title="Schneiderman Pide  A Grandes Tiendas Detener La Venta De Ciertos Suplementos Herbales  Debido A Que  Pruebas De Adn No Detectaron Las Sustancias Vegetales Publicitadas En La Mayoría De Los Productos Examinados" class="translation-link">Español</a></li>
+</ul> -->
+
+</div></div> <!-- /node-inner, /node -->
+  </div>
+</div>
+  </div>
+
+            
+    </div></div> <!-- /.section, /#content -->
+
+  </div><!-- /#main -->
+
+
+         <div id="right-rail">
+       <div id="sidebar-second" class="column sidebar"><div class="section">
+          <div id-not-used="right-rail">
+    <div class="region region-sidebar-second">
+      <div id="block-block-27" class="block block-block">
+
+    
+  <div class="content">
+    <br /><strong>Attorney General’s Press Office:</strong> (212) 416-8060<br /><br /><p>
+<a href="mailto:nyag.pressoffice@ag.ny.gov" title="mail to press office"><strong>nyag.pressoffice@ag.ny.gov</strong></a>
+</p>
+
+<!--<p class="social-icon-container clearfix"><a href="https://www.facebook.com/eric.schneiderman" target="_blank"><i class="social-icon social-icon-facebook"></i></a><a href="http://instagram.com/agschneiderman" target="_blank"><i class="social-icon social-icon-instagram"></i></a><a href="https://twitter.com/AGSchneiderman" target="_blank"><i class="social-icon social-icon-twitter"></i></a><a href="http://www.youtube.com/user/AGSchneiderman" target="_blank"><i class="social-icon social-icon-youtube"></i></a><a href="https://plus.google.com/101606518437769595954" target="_blank"><i class="social-icon social-icon-google"></i></a><a href="https://www.flickr.com/photos/erictschneiderman/"><i class="social-icon social-icon-flickr"></i></a><a href="https://www.linkedin.com/company/office-of-the-attorney-general-of-the-state-of-new-york"><i class="social-icon social-icon-linkedin"></i></a><a href="/news/feed" target="_blank"><i class="social-icon social-icon-rss"></i></a></p>
+<br>-->
+<!--<p><strong><a href="/people-state-new-york-v-maurice-r-greenberg-howard-i-smith">The People of the State of New York v. Maurice R. Greenberg & Howard I. Smith</a></strong></p>-->
+  </div>
+</div>
+<div id="block-views-6a83b678e1de2800742ada3f64e4b625" class="block block-views">
+
+    <h2>Press Release Archive</h2>
+  
+  <div class="content">
+    <div class="view view-archive-press-release-block view-id-archive_press_release_block view-display-id-block view-dom-id-5f5cdb837759d9d1475ebe39e998e021">
+        
+  
+  
+      <div class="view-content">
+      <div class="item-list">
+  <ul class="views-summary">
+      <li><a href="/press-releases-for-month/201909">September 2019</a>
+          </li>
+      <li><a href="/press-releases-for-month/201908">August 2019</a>
+          </li>
+      <li><a href="/press-releases-for-month/201907">July 2019</a>
+          </li>
+      <li><a href="/press-releases-for-month/201906">June 2019</a>
+          </li>
+      <li><a href="/press-releases-for-month/201905">May 2019</a>
+          </li>
+      <li><a href="/press-releases-for-month/201904">April 2019</a>
+          </li>
+      <li><a href="/press-releases-for-month/201903">March 2019</a>
+          </li>
+      <li><a href="/press-releases-for-month/201902">February 2019</a>
+          </li>
+      <li><a href="/press-releases-for-month/201901">January 2019</a>
+          </li>
+      <li><a href="/press-releases-for-month/201812">December 2018</a>
+          </li>
+      <li><a href="/press-releases-for-month/201811">November 2018</a>
+          </li>
+      <li><a href="/press-releases-for-month/201810">October 2018</a>
+          </li>
+    </ul>
+</div>
+    </div>
+  
+  
+  
+      
+<div class="more-link">
+  <a href="/archive-press-releases">
+    View All Press Release Archives  </a>
+</div>
+  
+  
+  
+</div>  </div>
+</div>
+    </div>
+  </div>
+          <div class="region region-sidebar-third">
+    <div id="block-block-21" class="block block-block">
+
+    
+  <div class="content">
+    <br /><br /><style>
+<!--/*--><![CDATA[/* ><!--*/
+
+.search--block .views-exposed-widget .form-submit {
+    margin-top: 3.5em !important;
+}
+.search-label{
+padding-left: 5px;
+}
+
+/*--><!]]>*/
+</style><form action="/search" method="get" id="views-exposed-form-oag-search-page" accept-charset="UTF-8" novalidate="novalidate"><div class="search--block"><div class="views-exposed-form" style="background-color: transparent;">
+  <div class="views-exposed-widgets clearfix">
+          <div id="edit-search-wrapper" class="views-exposed-widget views-widget-filter-search_api_views_fulltext">
+                  
+                        <div class="views-widget">
+          <div class="form-item form-type-textfield form-item-search">
+
+ <label for="search" class="search-label">
+            Search:          </label><input class="form-text form-autocomplete" placeholder="Please enter a search term..." type="text" id="search" name="search" value="" size="30" maxlength="128" /><input type="hidden" id="edit-search-autocomplete" value="" disabled="disabled" /><span class="element-invisible" aria-live="assertive" id="edit-search-autocomplete-aria-live" aria-atomic="true"></span></div>
+        </div>
+              </div>
+                    <div class="views-exposed-widget views-submit-button" style="padding-top:1.6em;">
+      <input type="submit" id="edit-submit-oag-search" name="" value="Search" class="form-submit" style="height: 3.05em; margin-top: 3.8em !important" /></div>
+      </div>
+</div>
+</div></form>
+  </div>
+</div>
+  </div>
+       </div>
+     </div></div> <!-- /.section, /#sidebar-second -->
+  
+
+  </div> <!-- /#main-wrapper -->
+
+
+<head>
+<style>
+.mylist {float: left;
+    font-family: Arial,sans-serif;
+    font-size: 1.083em;
+   
+    letter-spacing: 0;
+    list-style: none outside none;
+    margin: 0 10px 10px 0;
+    text-shadow: 0 2px 2px rgba(0, 0, 0, 0.6);color:#ffffff;}
+    
+    .region-footer .address-location {
+        color: #677B87;
+        font-family: Arial,sans-serif;
+        font-size: 0.917em;
+        padding: 15px 0 25px;
+        text-align: center;
+}
+</style>
+</head>
+
+</div><!--/wrap-inner-->
+</div><!--/wrap-->
+
+  <!--/footer inner-->
+
+
+  </div>
+
+<!--/#footer-->
+
+  <div class="region region-footer">
+    <div id="block-menu-menu-oag-footer2" class="block block-menu">
+
+    <h2>OAG Footer2</h2>
+  
+  <div class="content">
+    <ul class="menu"><li class="first leaf"><a href="/" title="">Home</a></li>
+<li class="leaf"><a href="/contact-attorney-general-letitia-james" title="">Contact Us</a></li>
+<li class="leaf"><a href="/job-postings" title="">Employment</a></li>
+<li class="leaf"><a href="/disclaimer" title="">Disclaimer</a></li>
+<li class="leaf"><a href="/privacy-policy" title="">Privacy Policy</a></li>
+<li class="last leaf"><a href="/accessibility-policy" title="">Accessibility Policy</a></li>
+</ul>  </div>
+</div>
+<div id="block-block-52" class="block block-block">
+
+    <h2>OAG Footer3</h2>
+  
+  <div class="content">
+    <p>© NEW YORK STATE ATTORNEY GENERAL. All rights reserved.</p>
+  </div>
+</div>
+  </div>
+
+      </div>
+  <div id="dialog" style="display:none">
+    <h3 style="font-size: 1.1em;">Select a Language Below&nbsp;/&nbsp;<span lang="es">Seleccione el Idioma Abajo</span></h3>
+    <div id="google_translate_element"></div>
+    <p><strong>Disclaimer</strong></p>
+    <p>This Google&trade; translation feature is provided for informational purposes only.</p>
+    <p>The Office of Attorney General's website is provided in English. However, the "Google Translate" option may assist you in reading it in other languages.</p>
+    <p>Google Translate cannot translate all types of documents, and it may not give you an exact translation all the time. Anyone relying on information obtained from Google Translate does so at his or her own risk.</p>
+    <p>The Office of Attorney General does not make any promises, assurances, or guarantees as to the accuracy of the translations provided. The State of New York, its officers, employees, and/or agents shall not be liable for damages or losses of any kind arising out of, or in connection with, the use or performance of such information, including but not limited to, damages or losses caused by reliance upon the accuracy of any such information, or damages incurred from the viewing, distributing, or copying of such materials.</p>
+    <p>A copy of this disclaimer can also be found on our <a href="/disclaimer" class="closeDialog">Disclaimer</a> page.</p>
+    <p class="closeDialog bxClose">Close this box or use the [ X ]</p>
+  </div>
+  <script type="text/javascript" src="https://ag.ny.gov/sites/default/files/js/js_qikmINIYTWe4jcTUn8cKiMr8bmSDiZB9LQqvceZ6wlM.js"></script>
+<script type="text/javascript" src="https://ag.ny.gov/sites/default/files/js/js_MCR95LGekYDwHX3cAwYVfMjUJupDkfZpK4BUu8CY5kY.js"></script>
+<script type="text/javascript" src="https://ag.ny.gov/sites/default/files/js/js_EfrmagyB4TogsWJdZMNDn5LbiJNaqfTQP8YcuU9UvGU.js"></script>
+<script type="text/javascript" src="https://ag.ny.gov/sites/default/files/js/js_EnL1Br2cgt7QqvGW3iQuU92kc55hB-gvUowH8sKPtiQ.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+(function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,"script","https://ag.ny.gov/sites/default/files/googleanalytics/analytics.js?py5agh","ga");ga("create", "UA-33973995-1", {"cookieDomain":".ag.ny.gov"});ga("require", "linkid", "linkid.js");ga("send", "pageview");(function() {
+    var sz = document.createElement('script'); sz.type = 'text/javascript'; sz.async = true;
+    sz.src = '//siteimproveanalytics.com/js/siteanalyze_606295.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(sz, s);
+})();
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://ag.ny.gov/sites/default/files/js/js_kh_soNTtsxrpVpdpWy2S4FUO4Lm_9JuW9ufZvnqwCGY.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","ajaxPageState":{"theme":"openpublic_theme","theme_token":"2g8w776K5cCl4aEcIijbdlz7N5naAqNFNKiIv8fusk8","js":{"misc\/jquery.js":1,"misc\/jquery-extend-3.4.0.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"misc\/ui\/jquery.ui.core.min.js":1,"misc\/ui\/jquery.ui.widget.min.js":1,"misc\/ui\/jquery.ui.button.min.js":1,"misc\/ui\/jquery.ui.mouse.min.js":1,"misc\/ui\/jquery.ui.draggable.min.js":1,"misc\/ui\/jquery.ui.position.min.js":1,"misc\/ui\/jquery.ui.resizable.min.js":1,"misc\/ui\/jquery.ui.dialog.min.js":1,"profiles\/openpublic\/modules\/contrib\/views\/js\/jquery.ui.dialog.patch.js":1,"profiles\/openpublic\/js\/menu.js":1,"profiles\/openpublic\/modules\/custom\/combineblocks\/combineblocks.js":1,"sites\/all\/modules\/megamenu\/megamenu.js":1,"sites\/all\/modules\/responsive_menus\/styles\/meanMenu\/jquery.meanmenu.min.js":1,"sites\/all\/modules\/responsive_menus\/styles\/meanMenu\/responsive_menus_mean_menu.js":1,"sites\/all\/modules\/google_analytics\/googleanalytics.js":1,"0":1,"profiles\/openpublic\/themes\/openpublic_theme\/js\/theme-support.js":1,"profiles\/openpublic\/themes\/openpublic_theme\/js\/autotrack.js":1},"css":{"modules\/system\/system.base.css":1,"modules\/system\/system.menus.css":1,"modules\/system\/system.messages.css":1,"modules\/system\/system.theme.css":1,"misc\/ui\/jquery.ui.core.css":1,"misc\/ui\/jquery.ui.theme.css":1,"misc\/ui\/jquery.ui.button.css":1,"misc\/ui\/jquery.ui.resizable.css":1,"misc\/ui\/jquery.ui.dialog.css":1,"profiles\/openpublic\/modules\/contrib\/date\/date_api\/date.css":1,"profiles\/openpublic\/modules\/contrib\/date\/date_popup\/themes\/datepicker.1.7.css":1,"modules\/field\/theme\/field.css":1,"modules\/node\/node.css":1,"modules\/user\/user.css":1,"sites\/all\/modules\/webform_confirm_email\/webform_confirm_email.css":1,"sites\/all\/modules\/youtube\/css\/youtube.css":1,"profiles\/openpublic\/modules\/contrib\/views\/css\/views.css":1,"profiles\/openpublic\/css\/menu.css":1,"profiles\/openpublic\/modules\/custom\/combineblocks\/combineblocks.css":1,"profiles\/openpublic\/modules\/contrib\/ctools\/css\/ctools.css":1,"sites\/all\/modules\/megamenu\/megamenu.css":1,"sites\/all\/modules\/megamenu\/megamenu-skins.css":1,"sites\/all\/modules\/responsive_menus\/styles\/meanMenu\/meanmenu.min.css":1,"profiles\/openpublic\/themes\/openpublic_theme\/css\/basics.css":1,"profiles\/openpublic\/themes\/openpublic_theme\/css\/editor.css":1,"profiles\/openpublic\/themes\/openpublic_theme\/css\/openpublic_theme.css":1,"profiles\/openpublic\/themes\/openpublic_theme\/css\/webteam_custom.css":1,"profiles\/openpublic\/themes\/openpublic_theme\/bootstrap\/css\/grid.css":1,"profiles\/openpublic\/themes\/openpublic_theme\/css\/print.css":1,"profiles\/openpublic\/themes\/openpublic_theme\/css\/openpublic_theme_ie8.css":1,"profiles\/openpublic\/themes\/openpublic_theme\/css\/openpublic_theme_ie7.css":1}},"combineblocks_sets":[["#block-views-most-popular-content-block-1","#block-views-most-popular-content-block-2"]],"profile":"openpublic","profile_version":"7.x-1.0-beta1","better_exposed_filters":{"views":{"archive_press_release_block":{"displays":{"block":{"filters":[]}}}}},"megamenu":{"timeout":"500","sizewait":"250","hoverwait":"0"},"responsive_menus":[{"selectors":".block-megamenu .content","container":"body","trigger_txt":"Menu","close_txt":"Close X","close_size":"18px","position":"right","media_size":"808","show_children":"1","expand_children":"1","expand_txt":"+","contract_txt":"-","remove_attrs":"1","responsive_menus_style":"mean_menu"}],"googleanalytics":{"trackOutbound":1,"trackMailto":1,"trackDownload":1,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip","trackDomainMode":1},"og":{"og_context":{"gid":"75","etid":"31709","entity_type":"node","label":"Albany Office","state":"1","created":"1322840601","rdf_mapping":[]}}});
+//--><!]]>
+</script>
+
+  <script src="https://translate.google.com/translate_a/element.js" async></script>
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","licenseKey":"8139b95db9","applicationID":"98717946","transactionName":"b1IGZ0dQWEdQWkAKWFYYJVBBWFlaHldbB1JnRwVUUG5AXVRO","queueTime":0,"applicationTime":653,"atts":"QxUFEQ9KS0k=","errorBeacon":"bam.nr-data.net","agent":""}</script></body>
+</html>

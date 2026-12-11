@@ -58,7 +58,10 @@ def parse_frontmatter(text):
     for line in m.group(1).splitlines():
         if ":" in line:
             k, _, v = line.partition(":")
-            fm[k.strip()] = v.strip().strip('"').strip("'")
+            v = v.strip()
+            if len(v) >= 2 and v[0] == v[-1] and v[0] in "\"'":
+                v = v[1:-1]   # drop one matching pair of YAML quotes; keep quotes inside the title
+            fm[k.strip()] = v
     return fm
 
 entries = []

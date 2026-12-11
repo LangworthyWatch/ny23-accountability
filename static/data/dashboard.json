@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-29",
-  "total": 190,
+  "generated": "2026-12-11",
+  "total": 191,
   "top_verdict": "MISSING CONTEXT",
   "verdicts": {
     "MISSING CONTEXT": 70,
     "MISLEADING": 39,
     "DOCUMENTED PATTERN": 36,
-    "MOSTLY TRUE": 13,
+    "MOSTLY TRUE": 14,
     "CONTRADICTION": 11,
     "FALSE": 10,
     "FALSE ATTRIBUTION": 4,
@@ -18,22 +18,22 @@
     {
       "label": "MISSING CONTEXT",
       "count": 70,
-      "pct": 36.8
+      "pct": 36.6
     },
     {
       "label": "MISLEADING",
       "count": 39,
-      "pct": 20.5
+      "pct": 20.4
     },
     {
       "label": "DOCUMENTED PATTERN",
       "count": 36,
-      "pct": 18.9
+      "pct": 18.8
     },
     {
       "label": "MOSTLY TRUE",
-      "count": 13,
-      "pct": 6.8
+      "count": 14,
+      "pct": 7.3
     },
     {
       "label": "CONTRADICTION",
@@ -43,7 +43,7 @@
     {
       "label": "FALSE",
       "count": 10,
-      "pct": 5.3
+      "pct": 5.2
     },
     {
       "label": "FALSE ATTRIBUTION",
@@ -58,7 +58,7 @@
     {
       "label": "MOSTLY FALSE",
       "count": 2,
-      "pct": 1.1
+      "pct": 1.0
     },
     {
       "label": "NON-RESPONSIVE",
@@ -73,7 +73,7 @@
     "Campaign Finance": 13,
     "Immigration": 10,
     "Other": 10,
-    "Energy": 8,
+    "Energy": 9,
     "Local Impact": 7,
     "Credit-Claiming": 6,
     "Agriculture": 6,
@@ -123,9 +123,17 @@
     "2026-08": 8,
     "2026-09": 13,
     "2026-10": 16,
-    "2026-11": 8
+    "2026-11": 8,
+    "2026-12": 1
   },
   "entries": [
+    {
+      "title": "'Two of My Bills Included' in the Permitting Law Holds Up. 'Democrats and Republicans Worked Together' Does Too, but Most Democrats in Each Chamber Voted No.",
+      "date": "2026-12-10",
+      "verdict": "MOSTLY TRUE",
+      "topic": "Energy",
+      "url": "/fact-checks/2026-12-10-permitting-reform-two-bills/"
+    },
     {
       "title": "He Says the Grid Operator's Shortfall Warning Is 'Exactly' What He Predicted About the Gas Ban. The Report Never Mentions That Law, Which Is Already on Hold.",
       "date": "2026-11-19",
@@ -169,14 +177,14 @@
       "url": "/fact-checks/2026-11-05-health-industry-money-committee-seat/"
     },
     {
-      "title": "A 20-Point Victory, a Mandate': The Returns, Next to His Last Two Races and Every Other New York Republican's",
+      "title": "'A 20-Point Victory, a Mandate': The Returns, Next to His Last Two Races and Every Other New York Republican's",
       "date": "2026-11-04",
       "verdict": "MISSING CONTEXT",
       "topic": "Elections",
       "url": "/fact-checks/2026-11-04-mandate-claim-election-returns/"
     },
     {
-      "title": "Fracking, Explained: What New York Banned, What Pennsylvania Got, and What It Cost. Checked Against His Claim That the Border Counties Are 'East and West Berlin.",
+      "title": "Fracking, Explained: What New York Banned, What Pennsylvania Got, and What It Cost. Checked Against His Claim That the Border Counties Are 'East and West Berlin.'",
       "date": "2026-11-01",
       "verdict": "MISSING CONTEXT",
       "topic": "Energy",
@@ -197,42 +205,42 @@
       "url": "/fact-checks/2026-10-31-pre-election-money-filings/"
     },
     {
-      "title": "Strong Support From Congressman Langworthy' for the Disability Bill. He Signed On October 22, Two Days Before Early Voting, After Voting Twice for the Law That Cuts the Services the Bill Protects.",
+      "title": "'Strong Support From Congressman Langworthy' for the Disability Bill. He Signed On October 22, Two Days Before Early Voting, After Voting Twice for the Law That Cuts the Services the Bill Protects.",
       "date": "2026-10-29",
       "verdict": "MISSING CONTEXT",
       "topic": "Disability",
       "url": "/fact-checks/2026-10-29-reeves-act-strong-support-post/"
     },
     {
-      "title": "Proud to Deliver $1 MILLION' for Jamestown's Brownfields. The City Applied, EPA Chose It in June, the Senators Announced It That Day, and EPA Says the Money Comes From a 2021 Law.",
+      "title": "'Proud to Deliver $1 MILLION' for Jamestown's Brownfields. The City Applied, EPA Chose It in June, the Senators Announced It That Day, and EPA Says the Money Comes From a 2021 Law.",
       "date": "2026-10-28",
       "verdict": "MISSING CONTEXT",
       "topic": "Credit-Claiming",
       "url": "/fact-checks/2026-10-28-jamestown-epa-brownfields-credit-claim/"
     },
     {
-      "title": "The Post-Journal Endorsed Him. The Graphic Quotes the Praise and Cuts the Paragraph Where the Paper Commends His Opponent's Town Halls and Says He 'Has Not Been as Amenable.",
+      "title": "The Post-Journal Endorsed Him. The Graphic Quotes the Praise and Cuts the Paragraph Where the Paper Commends His Opponent's Town Halls and Says He 'Has Not Been as Amenable.'",
       "date": "2026-10-26",
       "verdict": "MISSING CONTEXT",
       "topic": "Constituent Service",
       "url": "/fact-checks/2026-10-26-post-journal-endorsement-graphic/"
     },
     {
-      "title": "Proud to Have Helped Secure' Two Fire Grants. 'Helped' Holds Up: He Voted to Fund the Program, and FEMA Chose the Winners by Score.",
+      "title": "'Proud to Have Helped Secure' Two Fire Grants. 'Helped' Holds Up: He Voted to Fund the Program, and FEMA Chose the Winners by Score.",
       "date": "2026-10-22",
       "verdict": "MOSTLY TRUE",
       "topic": "Credit-Claiming",
       "url": "/fact-checks/2026-10-22-olean-ellicottville-fire-grants/"
     },
     {
-      "title": "I Secured.' 'Proud to Deliver.' Seven Credit Claims He Made in 2026, and What the Record Shows Behind Each One.",
+      "title": "'I Secured.' 'Proud to Deliver.' Seven Credit Claims He Made in 2026, and What the Record Shows Behind Each One.",
       "date": "2026-10-20",
       "verdict": "DOCUMENTED PATTERN",
       "topic": "Credit-Claiming",
       "url": "/fact-checks/2026-10-20-credit-claims-2026-roundup/"
     },
     {
-      "title": "We Took Swift and Decisive Action Against 50 High-Risk Medicaid Providers.' The Numbers Match CMS. The Action Was Taken by CMS, HHS's Inspector General and the States, Not His Committee.",
+      "title": "'We Took Swift and Decisive Action Against 50 High-Risk Medicaid Providers.' The Numbers Match CMS. The Action Was Taken by CMS, HHS's Inspector General and the States, Not His Committee.",
       "date": "2026-10-20",
       "verdict": "MISLEADING",
       "topic": "Credit-Claiming",
@@ -246,14 +254,14 @@
       "url": "/fact-checks/2026-10-19-russia-ukraine-record-sanctions-waiver/"
     },
     {
-      "title": "I'm Proud to Secure $1.4 Million' for Chemung County's Sewers. The Grant Is Real. It Came Through ARC's Review Process, Sen. Schumer Credits a 2021 Law, and He Announced It the Same Day.",
+      "title": "'I'm Proud to Secure $1.4 Million' for Chemung County's Sewers. The Grant Is Real. It Came Through ARC's Review Process, Sen. Schumer Credits a 2021 Law, and He Announced It the Same Day.",
       "date": "2026-10-18",
       "verdict": "MISSING CONTEXT",
       "topic": "Credit-Claiming",
       "url": "/fact-checks/2026-10-18-chemung-arc-sewer-credit-claim/"
     },
     {
-      "title": "I Can Deliver for NY23 Taxpayers': His Energy and Commerce Record, by the Numbers. Productive in Committee; No Bill of His Has Become Law.",
+      "title": "'I Can Deliver for NY23 Taxpayers': His Energy and Commerce Record, by the Numbers. Productive in Committee; No Bill of His Has Become Law.",
       "date": "2026-10-17",
       "verdict": "MISSING CONTEXT",
       "topic": "Legislative Record",
@@ -358,7 +366,7 @@
       "url": "/fact-checks/2026-09-09-town-hall-social-security-tax-credit/"
     },
     {
-      "title": "State of the District: Eight Hospitals on a Federal At-Risk List, 28 Pharmacies Gone Since 2023, and a Congressman Who Says They 'Aren't Going Anywhere",
+      "title": "State of the District: Eight Hospitals on a Federal At-Risk List, 28 Pharmacies Gone Since 2023, and a Congressman Who Says They 'Aren't Going Anywhere'",
       "date": "2026-09-08",
       "verdict": "MISSING CONTEXT",
       "topic": "Local Impact",
@@ -456,7 +464,7 @@
       "url": "/fact-checks/2026-07-17-chautauqua-mental-health-grant-credit/"
     },
     {
-      "title": "He Says Members \\\"Shouldn't Run From a Briefing to a Broker.\\\" His Bill's Own Sponsor Calls That Framing \\\"Accurate but Misleading.\\",
+      "title": "He Says Members \\\"Shouldn't Run From a Briefing to a Broker.\\\" His Bill's Own Sponsor Calls That Framing \\\"Accurate but Misleading.\\\"",
       "date": "2026-07-21",
       "verdict": "MISLEADING",
       "topic": "Ethics",
@@ -561,7 +569,7 @@
       "url": "/fact-checks/2026-07-06-northern-border-security-review-act/"
     },
     {
-      "title": "A Seat at the Table': His Two Committees and What He Did With Them on the Medicaid Cuts",
+      "title": "'A Seat at the Table': His Two Committees and What He Did With Them on the Medicaid Cuts",
       "date": "2026-07-03",
       "verdict": "DOCUMENTED PATTERN",
       "topic": "Healthcare",
@@ -575,7 +583,7 @@
       "url": "/fact-checks/2026-07-03-hr9237-rules-vote-veterans-benefit-cuts/"
     },
     {
-      "title": "Not a Calendar Day': The Committee Votes That Kept the House From Voting to End the Tariffs",
+      "title": "'Not a Calendar Day': The Committee Votes That Kept the House From Voting to End the Tariffs",
       "date": "2026-07-03",
       "verdict": "DOCUMENTED PATTERN",
       "topic": "Economy",
@@ -624,7 +632,7 @@
       "url": "/fact-checks/2026-06-30-largest-tax-cut-anniversary/"
     },
     {
-      "title": "Socialist' Fits, 'Communist' Doesn't \u2014 and the Redistribution Langworthy Condemns in Mamdani He Made Permanent in His Own Tax Law",
+      "title": "'Socialist' Fits, 'Communist' Doesn't \u2014 and the Redistribution Langworthy Condemns in Mamdani He Made Permanent in His Own Tax Law",
       "date": "2026-06-30",
       "verdict": "MISLEADING",
       "topic": "Other",
@@ -694,7 +702,7 @@
       "url": "/fact-checks/2026-06-18-epic-fury-cost-vs-cuts/"
     },
     {
-      "title": "The Federal Watchdog for Disabled Students Was Dismantled. NY-23 Schools Kept Restraining Them. Langworthy Pledged to 'Protect Critical Support Systems.",
+      "title": "The Federal Watchdog for Disabled Students Was Dismantled. NY-23 Schools Kept Restraining Them. Langworthy Pledged to 'Protect Critical Support Systems.'",
       "date": "2026-06-14",
       "verdict": "CONTRADICTION",
       "topic": "Disability & Education",
@@ -785,7 +793,7 @@
       "url": "/fact-checks/2026-06-02-grape-belt-refresco-federal-response/"
     },
     {
-      "title": "$212 Million for Rural Hospitals': What the December 2025 Announcement Said, and What It Left Out",
+      "title": "'$212 Million for Rural Hospitals': What the December 2025 Announcement Said, and What It Left Out",
       "date": "2026-06-02",
       "verdict": "MISSING CONTEXT",
       "topic": "Healthcare",
@@ -925,7 +933,7 @@
       "url": "/fact-checks/2026-04-30-minnesota-fraud-comparative/"
     },
     {
-      "title": "Scotland Golf Resort During a Shutdown \u2014 Then 'I Came to Serve, Not Cash In",
+      "title": "Scotland Golf Resort During a Shutdown \u2014 Then 'I Came to Serve, Not Cash In'",
       "date": "2026-04-30",
       "verdict": "CONTRADICTION",
       "topic": "Ethics",
@@ -967,7 +975,7 @@
       "url": "/fact-checks/2026-04-07-wftc-refund-claims/"
     },
     {
-      "title": "41 Days of Chaos': Langworthy Pairs Shutdown Blame with Immigration Fear in a Single-Day Messaging Blitz",
+      "title": "'41 Days of Chaos': Langworthy Pairs Shutdown Blame with Immigration Fear in a Single-Day Messaging Blitz",
       "date": "2026-03-28",
       "verdict": "MISLEADING",
       "topic": "Government Operations",
@@ -1282,7 +1290,7 @@
       "url": "/fact-checks/2026-01-24-ceo-hearing-premiums/"
     },
     {
-      "title": "One Year. Real Results.': Taking Credit for Biden-Era Progress and Making False Economic Claims",
+      "title": "'One Year. Real Results.': Taking Credit for Biden-Era Progress and Making False Economic Claims",
       "date": "2026-01-22",
       "verdict": "FALSE ATTRIBUTION",
       "topic": "Economy",
@@ -1338,7 +1346,7 @@
       "url": "/fact-checks/2025-12-farm-workforce/"
     },
     {
-      "title": "Infrastructure: Earmarks vs. Formula Grants \u2014 What Langworthy Actually 'Delivered",
+      "title": "Infrastructure: Earmarks vs. Formula Grants \u2014 What Langworthy Actually 'Delivered'",
       "date": "2025-12-30",
       "verdict": "FALSE ATTRIBUTION",
       "topic": "Infrastructure",
@@ -1408,7 +1416,7 @@
       "url": "/fact-checks/2025-10-rural-hospitals-pure-fiction/"
     },
     {
-      "title": "ACA Subsidies: Falsely Claiming High Earners Get 'Free Health Care",
+      "title": "ACA Subsidies: Falsely Claiming High Earners Get 'Free Health Care'",
       "date": "2025-12-22",
       "verdict": "FALSE",
       "topic": "Healthcare",

@@ -1,0 +1,1042 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML+RDFa 1.0//EN"
+  "http://www.w3.org/MarkUp/DTD/xhtml-rdfa-1.dtd">
+<!--[if IE 7]><html class="ie7 oldie" lang="en" xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" version="XHTML+RDFa 1.0" dir="ltr"
+  xmlns:og="http://ogp.me/ns#"
+  xmlns:article="http://ogp.me/ns/article#"
+  xmlns:book="http://ogp.me/ns/book#"
+  xmlns:profile="http://ogp.me/ns/profile#"
+  xmlns:video="http://ogp.me/ns/video#"
+  xmlns:product="http://ogp.me/ns/product#"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:sioc="http://rdfs.org/sioc/ns#"
+  xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema#"><![endif]-->
+<!--[if IE 8]><html class="ie8 oldie" lang="en" xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" version="XHTML+RDFa 1.0" dir="ltr"
+  xmlns:og="http://ogp.me/ns#"
+  xmlns:article="http://ogp.me/ns/article#"
+  xmlns:book="http://ogp.me/ns/book#"
+  xmlns:profile="http://ogp.me/ns/profile#"
+  xmlns:video="http://ogp.me/ns/video#"
+  xmlns:product="http://ogp.me/ns/product#"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:sioc="http://rdfs.org/sioc/ns#"
+  xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema#"><![endif]-->
+<!--[if gt IE 8 | !(IE)]><!-->
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" version="XHTML+RDFa 1.0" dir="ltr"
+  xmlns:og="http://ogp.me/ns#"
+  xmlns:article="http://ogp.me/ns/article#"
+  xmlns:book="http://ogp.me/ns/book#"
+  xmlns:profile="http://ogp.me/ns/profile#"
+  xmlns:video="http://ogp.me/ns/video#"
+  xmlns:product="http://ogp.me/ns/product#"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:sioc="http://rdfs.org/sioc/ns#"
+  xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+<!--<![endif]-->
+
+<head profile="http://www.w3.org/1999/xhtml/vocab">
+
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><script type="text/javascript">(window.NREUM||(NREUM={})).loader_config={licenseKey:"8139b95db9",applicationID:"98717946"};window.NREUM||(NREUM={}),__nr_require=function(e,n,t){function r(t){if(!n[t]){var i=n[t]={exports:{}};e[t][0].call(i.exports,function(n){var i=e[t][1][n];return r(i||n)},i,i.exports)}return n[t].exports}if("function"==typeof __nr_require)return __nr_require;for(var i=0;i<t.length;i++)r(t[i]);return r}({1:[function(e,n,t){function r(){}function i(e,n,t){return function(){return o(e,[u.now()].concat(f(arguments)),n?null:this,t),n?void 0:this}}var o=e("handle"),a=e(4),f=e(5),c=e("ee").get("tracer"),u=e("loader"),s=NREUM;"undefined"==typeof window.newrelic&&(newrelic=s);var p=["setPageViewName","setCustomAttribute","setErrorHandler","finished","addToTrace","inlineHit","addRelease"],l="api-",d=l+"ixn-";a(p,function(e,n){s[n]=i(l+n,!0,"api")}),s.addPageAction=i(l+"addPageAction",!0),s.setCurrentRouteName=i(l+"routeName",!0),n.exports=newrelic,s.interaction=function(){return(new r).get()};var m=r.prototype={createTracer:function(e,n){var t={},r=this,i="function"==typeof n;return o(d+"tracer",[u.now(),e,t],r),function(){if(c.emit((i?"":"no-")+"fn-start",[u.now(),r,i],t),i)try{return n.apply(this,arguments)}catch(e){throw c.emit("fn-err",[arguments,this,e],t),e}finally{c.emit("fn-end",[u.now()],t)}}}};a("actionText,setName,setAttribute,save,ignore,onEnd,getContext,end,get".split(","),function(e,n){m[n]=i(d+n)}),newrelic.noticeError=function(e,n){"string"==typeof e&&(e=new Error(e)),o("err",[e,u.now(),!1,n])}},{}],2:[function(e,n,t){function r(e,n){var t=e.getEntries();t.forEach(function(e){"first-paint"===e.name?c("timing",["fp",Math.floor(e.startTime)]):"first-contentful-paint"===e.name&&c("timing",["fcp",Math.floor(e.startTime)])})}function i(e,n){var t=e.getEntries();t.length>0&&c("lcp",[t[t.length-1]])}function o(e){if(e instanceof s&&!l){var n,t=Math.round(e.timeStamp);n=t>1e12?Date.now()-t:u.now()-t,l=!0,c("timing",["fi",t,{type:e.type,fid:n}])}}if(!("init"in NREUM&&"page_view_timing"in NREUM.init&&"enabled"in NREUM.init.page_view_timing&&NREUM.init.page_view_timing.enabled===!1)){var a,f,c=e("handle"),u=e("loader"),s=NREUM.o.EV;if("PerformanceObserver"in window&&"function"==typeof window.PerformanceObserver){a=new PerformanceObserver(r),f=new PerformanceObserver(i);try{a.observe({entryTypes:["paint"]}),f.observe({entryTypes:["largest-contentful-paint"]})}catch(p){}}if("addEventListener"in document){var l=!1,d=["click","keydown","mousedown","pointerdown","touchstart"];d.forEach(function(e){document.addEventListener(e,o,!1)})}}},{}],3:[function(e,n,t){function r(e,n){if(!i)return!1;if(e!==i)return!1;if(!n)return!0;if(!o)return!1;for(var t=o.split("."),r=n.split("."),a=0;a<r.length;a++)if(r[a]!==t[a])return!1;return!0}var i=null,o=null,a=/Version\/(\S+)\s+Safari/;if(navigator.userAgent){var f=navigator.userAgent,c=f.match(a);c&&f.indexOf("Chrome")===-1&&f.indexOf("Chromium")===-1&&(i="Safari",o=c[1])}n.exports={agent:i,version:o,match:r}},{}],4:[function(e,n,t){function r(e,n){var t=[],r="",o=0;for(r in e)i.call(e,r)&&(t[o]=n(r,e[r]),o+=1);return t}var i=Object.prototype.hasOwnProperty;n.exports=r},{}],5:[function(e,n,t){function r(e,n,t){n||(n=0),"undefined"==typeof t&&(t=e?e.length:0);for(var r=-1,i=t-n||0,o=Array(i<0?0:i);++r<i;)o[r]=e[n+r];return o}n.exports=r},{}],6:[function(e,n,t){n.exports={exists:"undefined"!=typeof window.performance&&window.performance.timing&&"undefined"!=typeof window.performance.timing.navigationStart}},{}],ee:[function(e,n,t){function r(){}function i(e){function n(e){return e&&e instanceof r?e:e?c(e,f,o):o()}function t(t,r,i,o){if(!l.aborted||o){e&&e(t,r,i);for(var a=n(i),f=v(t),c=f.length,u=0;u<c;u++)f[u].apply(a,r);var p=s[y[t]];return p&&p.push([b,t,r,a]),a}}function d(e,n){h[e]=v(e).concat(n)}function m(e,n){var t=h[e];if(t)for(var r=0;r<t.length;r++)t[r]===n&&t.splice(r,1)}function v(e){return h[e]||[]}function g(e){return p[e]=p[e]||i(t)}function w(e,n){u(e,function(e,t){n=n||"feature",y[t]=n,n in s||(s[n]=[])})}var h={},y={},b={on:d,addEventListener:d,removeEventListener:m,emit:t,get:g,listeners:v,context:n,buffer:w,abort:a,aborted:!1};return b}function o(){return new r}function a(){(s.api||s.feature)&&(l.aborted=!0,s=l.backlog={})}var f="nr@context",c=e("gos"),u=e(4),s={},p={},l=n.exports=i();l.backlog=s},{}],gos:[function(e,n,t){function r(e,n,t){if(i.call(e,n))return e[n];var r=t();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(e,n,{value:r,writable:!0,enumerable:!1}),r}catch(o){}return e[n]=r,r}var i=Object.prototype.hasOwnProperty;n.exports=r},{}],handle:[function(e,n,t){function r(e,n,t,r){i.buffer([e],r),i.emit(e,n,t)}var i=e("ee").get("handle");n.exports=r,r.ee=i},{}],id:[function(e,n,t){function r(e){var n=typeof e;return!e||"object"!==n&&"function"!==n?-1:e===window?0:a(e,o,function(){return i++})}var i=1,o="nr@id",a=e("gos");n.exports=r},{}],loader:[function(e,n,t){function r(){if(!x++){var e=E.info=NREUM.info,n=d.getElementsByTagName("script")[0];if(setTimeout(s.abort,3e4),!(e&&e.licenseKey&&e.applicationID&&n))return s.abort();u(y,function(n,t){e[n]||(e[n]=t)}),c("mark",["onload",a()+E.offset],null,"api");var t=d.createElement("script");t.src="https://"+e.agent,n.parentNode.insertBefore(t,n)}}function i(){"complete"===d.readyState&&o()}function o(){c("mark",["domContent",a()+E.offset],null,"api")}function a(){return O.exists&&performance.now?Math.round(performance.now()):(f=Math.max((new Date).getTime(),f))-E.offset}var f=(new Date).getTime(),c=e("handle"),u=e(4),s=e("ee"),p=e(3),l=window,d=l.document,m="addEventListener",v="attachEvent",g=l.XMLHttpRequest,w=g&&g.prototype;NREUM.o={ST:setTimeout,SI:l.setImmediate,CT:clearTimeout,XHR:g,REQ:l.Request,EV:l.Event,PR:l.Promise,MO:l.MutationObserver};var h=""+location,y={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net",agent:"js-agent.newrelic.com/nr-1173.min.js"},b=g&&w&&w[m]&&!/CriOS/.test(navigator.userAgent),E=n.exports={offset:f,now:a,origin:h,features:{},xhrWrappable:b,userAgent:p};e(1),e(2),d[m]?(d[m]("DOMContentLoaded",o,!1),l[m]("load",r,!1)):(d[v]("onreadystatechange",i),l[v]("onload",r)),c("mark",["firstbyte",f],null,"api");var x=0,O=e(6)},{}],"wrap-function":[function(e,n,t){function r(e){return!(e&&e instanceof Function&&e.apply&&!e[a])}var i=e("ee"),o=e(5),a="nr@original",f=Object.prototype.hasOwnProperty,c=!1;n.exports=function(e,n){function t(e,n,t,i){function nrWrapper(){var r,a,f,c;try{a=this,r=o(arguments),f="function"==typeof t?t(r,a):t||{}}catch(u){l([u,"",[r,a,i],f])}s(n+"start",[r,a,i],f);try{return c=e.apply(a,r)}catch(p){throw s(n+"err",[r,a,p],f),p}finally{s(n+"end",[r,a,c],f)}}return r(e)?e:(n||(n=""),nrWrapper[a]=e,p(e,nrWrapper),nrWrapper)}function u(e,n,i,o){i||(i="");var a,f,c,u="-"===i.charAt(0);for(c=0;c<n.length;c++)f=n[c],a=e[f],r(a)||(e[f]=t(a,u?f+i:i,o,f))}function s(t,r,i){if(!c||n){var o=c;c=!0;try{e.emit(t,r,i,n)}catch(a){l([a,t,r,i])}c=o}}function p(e,n){if(Object.defineProperty&&Object.keys)try{var t=Object.keys(e);return t.forEach(function(t){Object.defineProperty(n,t,{get:function(){return e[t]},set:function(n){return e[t]=n,n}})}),n}catch(r){l([r])}for(var i in e)f.call(e,i)&&(n[i]=e[i]);return n}function l(n){try{e.emit("internal-error",n)}catch(t){}}return e||(e=i),t.inPlace=u,t.flag=a,t}},{}]},{},["loader"]);</script>
+<link rel="shortcut icon" href="https://ag.ny.gov/favicon.ico" type="image/vnd.microsoft.icon" />
+<meta name="rating" content="general" />
+<meta name="generator" content="Drupal 7 (http://drupal.org)" />
+<link rel="image_src" href="https://ag.ny.gov/sites/default/files/oag_seal.png" />
+<link rel="canonical" href="https://ag.ny.gov/press-release/2015/ag-schneiderman-announces-agreement-gnc-implement-landmark-reforms-herbal" />
+<link rel="shortlink" href="https://ag.ny.gov/node/38092" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://ag.ny.gov/press-release/2015/ag-schneiderman-announces-agreement-gnc-implement-landmark-reforms-herbal" />
+<meta property="og:image" content="https://ag.ny.gov/sites/default/files/default_images/oag_seal_1_1.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@newyorkstateag" />
+<meta name="twitter:url" content="https://ag.ny.gov/press-release/2015/ag-schneiderman-announces-agreement-gnc-implement-landmark-reforms-herbal" />
+<meta name="twitter:image" content="https://ag.ny.gov/sites/default/files/default_images/oag_seal_1_1.png" />
+  <title>A.G. Schneiderman Announces Agreement With GNC To Implement Landmark Reforms For Herbal Supplements | New York State Attorney General</title>
+  <link type="text/css" rel="stylesheet" href="https://ag.ny.gov/sites/default/files/css/css_xE-rWrJf-fncB6ztZfd2huxqgxu4WO-qwma6Xer30m4.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://ag.ny.gov/sites/default/files/css/css_GqCqCmGspWzZsDVTgkFoFb2eEt4xaByq4GFNcVi8QG4.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://ag.ny.gov/sites/default/files/css/css_yqIO7Q1cfChVzAw5HClY5mM0bO4YToU6fZnEicVr4Ow.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://ag.ny.gov/sites/default/files/css/css_TKOEXA5sSuU_Bz_n0sZ6WB1jLQN5ePDkSm-y3-tJFiU.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://ag.ny.gov/sites/default/files/css/css_m4GC0R4AJGkT0edBVUeoqJvL_HDJwS0rujH2lY-_q4s.css" media="all" />
+<link type="text/css" rel="stylesheet" href="https://ag.ny.gov/sites/default/files/css/css_AbpHGcgLb-kRsJGnwFEktk7uzpZOCcBY74-YBdrKVGs.css" media="print" />
+
+<!--[if lte IE 8]>
+<link type="text/css" rel="stylesheet" href="https://ag.ny.gov/sites/default/files/css/css_XTcLZW4ucja_h9Zx-6uy42j6MWXUwDT5APf581sEq1U.css" media="all" />
+<![endif]-->
+
+<!--[if lte IE 7]>
+<link type="text/css" rel="stylesheet" href="https://ag.ny.gov/sites/default/files/css/css_7ts9h4W5q9LJc_8O4uj5ZZ8mtqg8uXA4MjdZoHdfZow.css" media="all" />
+<![endif]-->
+
+<link href="https://plus.google.com/101606518437769595954" rel="publisher"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body class="html not-front not-logged-in one-sidebar sidebar-second page-node page-node- page-node-38092 node-type-press-release group-context group-context-group-44 group-context-node group-context-node-875" >
+  <div id="outer-wrapper">
+    <div id="skip-link">
+      <a href="#content" class="element-invisible element-focusable">Skip to main content</a>
+    </div>
+        
+<div id="page-wrapper" class="clearfix">
+  <div id="header">
+    <div id="header-inner" class="clearfix center-on-page site-branding">
+      <img src="/profiles/openpublic/themes/openpublic_theme/img/press-release-archive-banner.png" alt="New York State Office of the Attorney General"  style="border:0" usemap="#BannerMap"/>
+      <map name="BannerMap" id="BannerMap">
+        <area shape="rect" coords="826,5,983,17" class="openDialog" alt="Translate to Another Language" />
+        <area shape="rect" coords="1,1,815,112" href="/" alt="NYS OAG Banner" />
+        <area shape="rect" coords="840,26,967,105" href="/" alt="NYS OAG Seal"/>
+      </map>
+    </div><!-- /#header-inner-->
+  </div> <!--  /#header -->
+  <div id="wrap" class="center-on-page clearfix">
+    <div id="wrap-inner" class="center-on-page clearfix">
+      <div>
+          <div class="region region-main-menu-region">
+    <div id="block-megamenu-main-menu" class="block block-megamenu">
+
+    
+  <div class="content">
+    <ul id="megamenu-main-menu" class="megamenu-menu columnar megamenu-skin-oag"><li id="megamenu-mlid-967" class="megamenu-parent megamenu-parent-0 odd half-1 leaf-0 first menu-967  first"><p class="megamenu-parent-title"><a href="/our-office" title="Our Office">Our Office</a></p><ul class="megamenu-bin megamenu-slots-columnar"><li id="megamenu-mlid-1323" class="megamenu-slot megamenu-slot-0 odd half-1 leaf-0 first  first"><p class="megamenu-slot-title"><a href="/about-attorney-general">Bio of the Attorney General</a></p></li>
+<li id="megamenu-mlid-28208" class="megamenu-slot megamenu-slot-1 even half-1 leaf-1 "><p class="megamenu-slot-title"><a href="https://ag.ny.gov/2019-year-in-review" title="">2019 Year in Review</a></p></li>
+<li id="megamenu-mlid-26151" class="megamenu-slot megamenu-slot-2 odd half-2 leaf-2 "><p class="megamenu-slot-title"><a href="/bureaus" title="">Divisions and Bureaus</a></p></li>
+<li id="megamenu-mlid-699" class="megamenu-slot megamenu-slot-3 even half-2 leaf-3 last  last"><p class="megamenu-slot-title"><a href="/regional-offices" title="">Regional Offices</a></p><ul class="megamenu-items "><li id="megamenu-mlid-29335" class="megamenu-item megamenu-item-0 odd half-1 leaf-0 first  first last"><a href="/regional-office-contact-information">Regional Office Contact Information</a></li>
+</ul></li>
+</ul></li>
+<li id="megamenu-mlid-602" class="megamenu-parent megamenu-parent-1 even half-1 leaf-1 menu-602 "><p class="megamenu-parent-title"><a href="/press-releases" title="">Media</a></p><ul class="megamenu-bin megamenu-slots-columnar"><li id="megamenu-mlid-622" class="megamenu-slot megamenu-slot-0 odd half-1 leaf-0 first  first"><p class="megamenu-slot-title"><a href="/press-releases" title="">Press Releases</a></p></li>
+<li id="megamenu-mlid-30838" class="megamenu-slot megamenu-slot-1 even half-2 leaf-1 last  last"><p class="megamenu-slot-title"><a href="/livestream" title="">Livestream</a></p></li>
+</ul></li>
+<li id="megamenu-mlid-604" class="megamenu-parent megamenu-parent-2 odd half-1 leaf-2 menu-604 "><p class="megamenu-parent-title"><a href="/resource-center">Resources</a></p><ul class="megamenu-bin megamenu-slots-columnar"><li id="megamenu-mlid-736" class="megamenu-slot megamenu-slot-0 odd half-1 leaf-0 first  first"><p class="megamenu-slot-title"><a href="https://www.charitiesnys.com/charities_new.html" title="">Charities Registry </a></p></li>
+<li id="megamenu-mlid-28209" class="megamenu-slot megamenu-slot-1 even half-1 leaf-1 "><p class="megamenu-slot-title"><a href="/complaint-forms" title="">Complaint Forms</a></p></li>
+<li id="megamenu-mlid-27303" class="megamenu-slot megamenu-slot-2 odd half-1 leaf-2 "><p class="megamenu-slot-title"><a href="/redirect?path=/consumer-frauds/resource-center" title="">Consumer Frauds and Protection Resource Center</a></p></li>
+<li id="megamenu-mlid-26510" class="megamenu-slot megamenu-slot-3 even half-1 leaf-3 "><p class="megamenu-slot-title"><a href="https://ag.ny.gov/redirect?path=/internet/data-breach" title="">Data Security Breach Information</a></p></li>
+<li id="megamenu-mlid-26511" class="megamenu-slot megamenu-slot-4 odd half-1 leaf-4 "><p class="megamenu-slot-title"><a href="https://ag.ny.gov/redirect?path=/real-estate-finance-bureau/effective-ref-policy-memoranda" title="">Effective REF Policy Memoranda</a></p></li>
+<li id="megamenu-mlid-737" class="megamenu-slot megamenu-slot-5 even half-1 leaf-5 "><p class="megamenu-slot-title"><a href="/job-postings">Employment Opportunities</a></p></li>
+<li id="megamenu-mlid-3189" class="megamenu-slot megamenu-slot-6 odd half-1 leaf-6 "><p class="megamenu-slot-title"><a href="/faqs">FAQs</a></p></li>
+<li id="megamenu-mlid-2543" class="megamenu-slot megamenu-slot-7 even half-1 leaf-7 "><p class="megamenu-slot-title"><a href="/find-attorney">Find an Attorney</a></p></li>
+<li id="megamenu-mlid-3293" class="megamenu-slot megamenu-slot-8 odd half-1 leaf-8 "><p class="megamenu-slot-title"><a href="/forms">Forms</a></p></li>
+<li id="megamenu-mlid-941" class="megamenu-slot megamenu-slot-9 even half-1 leaf-9 "><p class="megamenu-slot-title"><a href="/consumer-frauds/help-homeowners" title="Help for Homeowners">Help for Homeowners</a></p></li>
+<li id="megamenu-mlid-940" class="megamenu-slot megamenu-slot-10 odd half-1 leaf-10 "><p class="megamenu-slot-title"><a href="/consumer-frauds-bureau/identity-theft" title="Identity Theft">Identity Theft</a></p></li>
+<li id="megamenu-mlid-942" class="megamenu-slot megamenu-slot-11 even half-2 leaf-11 "><p class="megamenu-slot-title"><a href="/consumer-frauds/lemon-law" title="Lemon Law Protections">Lemon Law Protections</a></p></li>
+<li id="megamenu-mlid-26509" class="megamenu-slot megamenu-slot-12 odd half-2 leaf-12 "><p class="megamenu-slot-title"><a href="https://ag.ny.gov/redirect?path=/bureau/foil" title="">Make a FOIL Request</a></p></li>
+<li id="megamenu-mlid-3303" class="megamenu-slot megamenu-slot-13 even half-2 leaf-13 "><p class="megamenu-slot-title"><a href="/real-estate-finance-bureau/database">Offering Plan Data Search</a></p></li>
+<li id="megamenu-mlid-3249" class="megamenu-slot megamenu-slot-14 odd half-2 leaf-14 "><p class="megamenu-slot-title"><a href="https://ag.ny.gov/appeals-and-opinions/numerical-index" title="">Opinions</a></p></li>
+<li id="megamenu-mlid-26512" class="megamenu-slot megamenu-slot-15 even half-2 leaf-15 "><p class="megamenu-slot-title"><a href="/presentation-request" title="">Presentation Request Form</a></p></li>
+<li id="megamenu-mlid-3202" class="megamenu-slot megamenu-slot-16 odd half-2 leaf-16 "><p class="megamenu-slot-title"><a href="/intergov-affairs/publications" title="">Publications</a></p></li>
+<li id="megamenu-mlid-11154" class="megamenu-slot megamenu-slot-17 even half-2 leaf-17 "><p class="megamenu-slot-title"><a href="/quick-links-registration-information">Registrations</a></p></li>
+<li id="megamenu-mlid-20387" class="megamenu-slot megamenu-slot-18 odd half-2 leaf-18 "><p class="megamenu-slot-title"><a href="/consumer-frauds/student-lending" title="">Student Lending</a></p></li>
+<li id="megamenu-mlid-742" class="megamenu-slot megamenu-slot-19 even half-2 leaf-19 "><p class="megamenu-slot-title"><a href="/consumer-frauds/housing-issues">Tenants’ Rights</a></p></li>
+<li id="megamenu-mlid-28626" class="megamenu-slot megamenu-slot-20 odd half-2 leaf-20 "><p class="megamenu-slot-title"><a href="/triple-c-awards">Triple C Awards</a></p></li>
+<li id="megamenu-mlid-944" class="megamenu-slot megamenu-slot-21 even half-2 leaf-21 last  last"><p class="megamenu-slot-title"><a href="/intergov-affairs/victim-rights" title="Victims Rights">Victims’ Rights</a></p></li>
+</ul></li>
+<li id="megamenu-mlid-603" class="megamenu-parent megamenu-parent-3 even half-2 leaf-3 menu-603 "><p class="megamenu-parent-title"><a href="/./all-features" title="">Initiatives</a></p><ul class="megamenu-bin megamenu-slots-columnar"><li id="megamenu-mlid-27310" class="megamenu-slot megamenu-slot-0 odd half-1 leaf-0 first  first"><p class="megamenu-slot-title"><a href="/animals" title="">Animal Protection Initiative</a></p></li>
+<li id="megamenu-mlid-3341" class="megamenu-slot megamenu-slot-1 even half-1 leaf-1 "><p class="megamenu-slot-title"><a href="/bureau/conviction-review-bureau" title="">Conviction Review Bureau</a></p></li>
+<li id="megamenu-mlid-26946" class="megamenu-slot megamenu-slot-2 odd half-1 leaf-2 "><p class="megamenu-slot-title"><a href="https://ag.ny.gov/feature/cuffs-initiative" title="">CUFFS</a></p></li>
+<li id="megamenu-mlid-29694" class="megamenu-slot megamenu-slot-3 even half-1 leaf-3 "><p class="megamenu-slot-title"><a href="/feature/combating-new-yorks-opioid-epidemic" title="">Combating New York’s Opioid Epidemic</a></p></li>
+<li id="megamenu-mlid-952" class="megamenu-slot megamenu-slot-4 odd half-1 leaf-4 "><p class="megamenu-slot-title"><a href="/feature/debt-settlement-companies" title="Debt Settlement &amp; Collection">Debt Settlement &amp; Collection</a></p><ul class="megamenu-items "><li id="megamenu-mlid-3148" class="megamenu-item megamenu-item-0 odd half-1 leaf-0 first  first"><a href="/debt-settlement/tips-debt-settlement-companies">Tips on Debt Settlement Companies</a></li>
+<li id="megamenu-mlid-3150" class="megamenu-item megamenu-item-1 even half-1 leaf-1 "><a href="/debt-settlement/debt-collection-companies">Debt Collection Companies</a></li>
+<li id="megamenu-mlid-3155" class="megamenu-item megamenu-item-2 odd half-1 leaf-2 "><a href="/debt-settlement/attorney-generals-enforcement-actions">The Attorney General&#039;s Enforcement Actions</a></li>
+<li id="megamenu-mlid-3156" class="megamenu-item megamenu-item-3 even half-1 leaf-3 "><a href="/debt-settlement/map-default-judgments-region">Map of Default Judgments by Region</a></li>
+<li id="megamenu-mlid-3157" class="megamenu-item megamenu-item-4 odd half-2 leaf-4 "><a href="/debt-settlement/process-servers">Process Servers: Know Your Rights</a></li>
+<li id="megamenu-mlid-3149" class="megamenu-item megamenu-item-5 even half-2 leaf-5 "><a href="https://ag.ny.gov/bureau/consumer-frauds-bureau" title="">Bureau of Consumer Frauds &amp; Protection</a></li>
+<li id="megamenu-mlid-3158" class="megamenu-item megamenu-item-6 odd half-2 leaf-6 last  last"><a href="/redirect?path=/consumer-frauds/contact" title="">Debt Settlement Contact</a></li>
+</ul></li>
+<li id="megamenu-mlid-946" class="megamenu-slot megamenu-slot-5 even half-1 leaf-5 "><p class="megamenu-slot-title"><a href="/free-educational-programs-0" title="Free Educational Programs">Free Educational Programs</a></p></li>
+<li id="megamenu-mlid-6264" class="megamenu-slot megamenu-slot-6 odd half-1 leaf-6 "><p class="megamenu-slot-title"><a href="/feature/human-trafficking" title="">Human Trafficking Initiative</a></p></li>
+<li id="megamenu-mlid-746" class="megamenu-slot megamenu-slot-7 even half-1 leaf-7 "><p class="megamenu-slot-title"><a href="/feature/immigration-services-fraud">Immigration Services Fraud Initiative</a></p><ul class="megamenu-items "><li id="megamenu-mlid-2978" class="megamenu-item megamenu-item-0 odd half-1 leaf-0 first  first last"><a href="/redirect?path=/bureau/civil-rights" title="">Civil Rights Bureau</a></li>
+</ul></li>
+<li id="megamenu-mlid-6294" class="megamenu-slot megamenu-slot-8 odd half-2 leaf-8 "><p class="megamenu-slot-title"><a href="/feature/land-bank-community-revitalization-initiative-land-bank-cri">Land Bank Community Revitalization</a></p><ul class="megamenu-items "><li id="megamenu-mlid-8206" class="megamenu-item megamenu-item-0 odd half-1 leaf-0 first  first last"><a href="//ag.ny.gov/sites/default/files/oag_land_bank_report.pdf" title="">Land Bank Report</a></li>
+</ul></li>
+<li id="megamenu-mlid-951" class="megamenu-slot megamenu-slot-9 even half-2 leaf-9 "><p class="megamenu-slot-title"><a href="https://nyopengovernment.com/NYOG/index.jsp" title="NYOpenGovernment.com">NY Open Government</a></p></li>
+<li id="megamenu-mlid-744" class="megamenu-slot megamenu-slot-10 odd half-2 leaf-10 "><p class="megamenu-slot-title"><a href="https://www.charitiesnys.com/pfcmap/index.jsp" title="">Pennies for Charity</a></p></li>
+<li id="megamenu-mlid-28269" class="megamenu-slot megamenu-slot-11 even half-2 leaf-11 "><p class="megamenu-slot-title"><a href="/protect-our-homes" title="">Protect Our Homes</a></p></li>
+<li id="megamenu-mlid-25969" class="megamenu-slot megamenu-slot-12 odd half-2 leaf-12 "><p class="megamenu-slot-title"><a href="/smart-seniors" title="">Smart Seniors</a></p></li>
+<li id="megamenu-mlid-25968" class="megamenu-slot megamenu-slot-13 even half-2 leaf-13 "><p class="megamenu-slot-title"><a href="/SIPU" title="">Special Investigations and Prosecutions Unit</a></p></li>
+<li id="megamenu-mlid-28625" class="megamenu-slot megamenu-slot-14 odd half-2 leaf-14 "><p class="megamenu-slot-title"><a href="/source-income-discrimination" title="">Source of Income Discrimination</a></p></li>
+<li id="megamenu-mlid-945" class="megamenu-slot megamenu-slot-15 even half-2 leaf-15 last  last"><p class="megamenu-slot-title"><a href="/bureau/taxpayer-protection-bureau" title="Taxpayer Protection Bureau">Taxpayer Protection Initiative</a></p></li>
+</ul></li>
+<li id="megamenu-mlid-596" class="megamenu-parent megamenu-parent-4 odd half-2 leaf-4 menu-596 "><p class="megamenu-parent-title"><a href="/contact-attorney-general-letitia-james" title="">Contact Us</a></p></li>
+<li id="megamenu-mlid-14826" class="megamenu-parent megamenu-parent-5 even half-2 leaf-5 last menu-14826  last"><p class="megamenu-parent-title"><a href="https://ag.ny.gov/search?path=/search-nys-oag" title="">Search</a></p></li>
+</ul>  </div>
+</div>
+  </div>
+      </div>
+
+
+
+  
+  
+  <div id="main-wrapper" class="clearfix"><div id="main" class="clearfix">
+
+
+
+    <div id="content" class="column"><div class="section">
+      <a id="main-content"></a>
+      <a href="#sidebar-menu" class="sidebar-menu-link" style="display: none;" >Local Menu</a>
+      
+                    <div class="tabs">
+                  </div>
+      
+
+
+            
+            <div class="messages warning">
+        <p style="margin-bottom: 0;"><strong>NOTICE:</strong> This is an archived press release. Information contained on this page may be outdated. Please refer to our <a href="/press-releases"><strong>latest press releases</strong></a> for up-to-date information.</p>
+      </div>
+
+
+      <br/>
+
+<div class="views-field views-field-created" style="text-align: right">
+        <span class="views-label views-label-created">Post date: </span>
+        <span class="field-content">March 30 2015        </span>
+      </div>
+
+
+                  
+  <div class="region region-content">
+    <div id="block-system-main" class="block block-system">
+
+    
+  <div class="content">
+    
+<div id="node-38092" class="node node-press-release node-promoted node--press_release--full"><div class="node-inner node-content">
+
+
+
+  
+  
+  
+      <div class="meta">
+
+
+              <div class="submitted">
+
+
+
+
+        </div>
+      
+          </div>
+    <div class="top-right-link"><ul class="links inline"><li class="translation_es first last"><a href="/node/38093" title="Schneiderman Anuncia Acuerdo Con GNC Para Implementar Las Reformas Históricas Para Los Suplementos De Hierbas" class="translation-link">Español</a></li>
+</ul></div>
+             <h1 class="title" id="page-title">
+          A.G. Schneiderman Announces Agreement With GNC To Implement Landmark Reforms For Herbal Supplements        </h1>
+      
+  <div class="content">
+            <div class="field field-name-field-summary field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even"><p>GNC To Use DNA Barcoding To Authenticate Plants Used In Supplements; Adopt New Testing Standards To Prevent Contamination; Improve Transparency For Consumers</p>
+<p>Reforms – Which Exceed FDA Standards — Follows A.G. Investigation That Found Majority Of Tested Supplements Didn’t Contain DNA From Listed Plant</p>
+<p>Schneiderman: I Urge All Herbal Supplements Manufacturers And Retailers To Join GNC In Working With Us To Ensure Consumer Safety</p>
+</div></div></div><div class="field field-name-body field-type-text-with-summary field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded">
+<iframe style="width: 600px; height: 400px" src="//www.youtube.com/embed/PIn0ssQ4QIA"" title="GNC To Implement Landmark Herbal Supplement Reforms"></iframe>
+
+
+
+<p>NEW YORK &ndash; Attorney General Eric T. Schneiderman today announced a&nbsp;<a href="/pdfs/NYAG-GNC%20AGREEMENT.%20FINAL%20AGREEMENT.%203.28.2015..pdf">landmark agreement</a>&nbsp;with Pennsylvania-based retail giant GNC to implement new standards in authenticating herbal supplements, ensuring their purity, and educating consumers about their chemical content. Under today&rsquo;s agreement, GNC will perform DNA barcoding on the &ldquo;active&rdquo; plant ingredients used in its products; implement testing for contamination with allergens, both before and after production; and post prominent signage advising consumers of the processed, chemical nature of extracts. GNC will be required to implement these new procedures in all of its more than 6,000 stores nationwide, making this agreement the first in the nation to require testing standards for herbal supplements that exceed current FDA requirements.</p><p>&ldquo;When consumers take an herbal supplement, they should be able to do so with full knowledge of what is in that product and confidence that every precaution was taken to ensure its authenticity and purity,&rdquo; said&nbsp;<strong>Attorney General Schneiderman</strong>. &ldquo;When it comes to consumer health, we expect companies to reach a high safety bar. Without tests and safeguards, including those that rule out dangerous allergens, these supplements pose unacceptable risks to New York families. I urge all herbal supplements manufacturers and retailers to join GNC in working with my office to increase transparency and put the safety of their customers first.&rdquo;</p><p>Last month, Attorney General Schneiderman sent cease-and-desist letters to GNC, Target, Walgreens and Walmart, after a study commissioned by his office failed to detect identifiable genetic material for the plants depicted on the labels in most of the four retailers&rsquo; herbal supplement products. The study further detected DNA associated with plants not listed on the labels, as well as the presence of potential allergens. In launching his investigation, the Attorney General raised concerns about the measures put in place by manufacturers and retailers to ensure the authenticity and purity of herbal supplements &ndash; which are taken by more than half of all American adults &ndash; and the sufficiency of federal standards regulating this $60 billion worldwide industry. Earlier this month, joined by the Connecticut and Indiana state attorneys general and the Puerto Rico Secretary of Consumer Affairs, Attorney General Schneiderman formed a coalition to further investigate the business practices of the herbal supplement industry.</p><p>&ldquo;This agreement provides stronger consumer protections for these GNC supplements and highlights the relative weak federal standards,&quot; said&nbsp;<strong>Indiana Attorney General Greg Zoeller</strong>, whose office is not party to today&#39;s agreement but is part of the multistate coalition. &quot;Hopefully this will lead others in the supplement industry to follow suit and encourage the FDA to review the existing national standards that are currently in place that has resulted in attorneys general making efforts to ensure better consumer protections for dietary and herbal supplements.&quot;</p><p>&quot;Consumers should be able to expect that the product they are purchasing actually contains the ingredients that are listed on the label,&quot; said&nbsp;<strong>Connecticut Attorney General George Jepsen</strong>. &quot;GNC has taken a laudable step toward ensuring the highest level of transparency in the products it offers to consumers. The testing and disclosures included in this agreement are truly landmark and will provide important information about these products to consumers in New York, Connecticut and across the country so that they can make educated decisions when choosing to use a supplement. I commend Attorney General Schneiderman for his continued leadership on this issue.&quot;</p><p>&quot;GNC and the NY Attorney General&rsquo;s office are to be congratulated for so promptly reaching agreement on the means of providing monitoring of herbal supplements so as to more effectively ensure safety of consumers who purchase these products,&quot; said&nbsp;<strong>Arthur P. Grollman, M.D., Professor of Pharmacological Sciences at Stony Brook University</strong>. &quot;This agreement should serve as a model for other companies and, hopefully, for the federal government to enact similar regulations. Adoption of DNA barcoding to confirm the authenticity of all plants prior to processing is a major step forward in the regulation of herbs.&quot;</p><p><strong>New York State Assembly Assistant Speaker Felix W. Ortiz</strong>&nbsp;said, &quot;The health &amp; safety of New Yorkers is always important. This agreement insures that consumers know what they are buying and that the product quality is guaranteed. I applaud the Attorney General for his initiative.&quot;</p><p><strong>David Schardt, Senior Nutritionist, Center for Science in the Public Interest</strong>&nbsp;said, &quot;The agreement GNC reached with New York State represents important progress in ensuring that supplements contain what they claim to. But Congress should pass reform that would allow the FDA to police this marketplace and remove products that are dishonestly marketed or potentially dangerous.</p><p><strong>Jane L. Delgado, President and CEO of the National Alliance for Hispanic Health</strong>&nbsp;said, &quot;All consumers deserve to know that what is on the label is actually in the supplements they are using. It is time for all manufacturers to adopt higher standards of DNA technologies to ensure authenticity of components and strict testing for contaminants.&quot;</p><p><strong>David S. Seres, M.D., Director of Medical Nutrition at Columbia University Medical Center</strong>&nbsp;said, &ldquo;When federal law prohibits the kind of regulation that we demand on all other products used for health benefits, the Attorney General&rsquo;s actions represent an important step in reining in the supplement industry and assuring that the consumer can trust what is in the bottle.&rdquo;</p><p><strong>Tod Cooperman, M.D., President of ConsumerLab.com</strong>&nbsp;said, &ldquo;FDA&rsquo;s rules focus on making sure a supplement is produced the same way each time, but not necessarily with high-quality, authentic ingredients. Companies are allowed to choose their own tests and set their own standards. The additional tests outlined by this agreement are a positive step toward making sure that herbal supplements are actually made from the plants on their labels.&rdquo;</p><p><strong>Josh Bloom, Director of Chemical and Pharmaceutical Science, American Council on Science and Health&nbsp;</strong>said,&nbsp;&ldquo;Although this agreement is certainly an improvement from the standards that have been in place, and Attorney General Schneiderman should be applauded for his work in this area, this is only the first step. Congress has stripped the FDA of the ability to approve or reject these products, which are essentially unregulated drugs.&quot;</p><p>While the Attorney General&rsquo;s Office found that GNC&rsquo;s herbal supplements were produced in compliance with FDA regulations requiring the use of current good manufacturing practices, the investigation raised questions regarding the sufficiency of those requirements in relation to state consumer protection laws.</p><p>For instance, the FDA does not mandate the use of DNA-based technologies, like barcoding, to authenticate herbal supplements. Instead, the FDA allows companies to support their claims through other methodologies. Given the existence of chemically-similar natural or synthetic substitutes, the Attorney General&rsquo;s Office remains concerned that these alternate methodologies do not provide adequate assurances of the authenticity of herbal supplements. Current FDA regulations allow for low levels of inadvertent contamination, including from allergens, and there is no federal testing required to confirm that contamination falls below relevant safety thresholds.</p><p>Contamination in herbal supplements could pose a significant danger to those who have food allergies or take medication &ndash; and there have been a number of examples of supplements endangering consumer safety. A 2013 outbreak of hepatitis that struck at least 72 people in 16 states was traced to a tainted supplement. Last October, an infant at a Connecticut hospital died when doctors gave the child a popular probiotic supplement that was later found to be contaminated with yeast.</p><p>DNA barcoding is a technique used to authenticate organic materials using unique reference sequences of DNA, which holds great promise as a scientific technique for the verification of plant species. GNC will commit to implementing this procedure during herbal supplement production, enhancing other aspects of its operations, and leading the industry to adopt the same standards, as follows:</p><p><strong>Authentication:</strong>&nbsp;Within 18 months, GNC will begin utilizing DNA barcoding to confirm the authenticity of all plants used as sources for its herbal supplements products prior to processing. This will ensure the presence of a biological connection between the source plant and the extract that is eventually included in GNC&rsquo;s supplements. In cases where no DNA barcode is yet available for the relevant species, GNC has committed to perform its own sample collection &ndash; DNA isolation and sequencing &ndash; to create a DNA barcode for that plant ingredient. GNC will contribute any new barcodes, and the scientific methods used to identify them, to a publicly accessible database within 24 months.&nbsp;<br /> GNC will also require that all herbal ingredients used in its products are manufactured in facilities that are certified as good manufacturing compliant by a third-party accreditation body, such as ISO, USP, or NSF.</p><p><strong>Broad Testing For Contaminants:</strong>&nbsp;GNC will implement a sweeping, randomized testing protocol for the eight most common allergens &ndash; defined by the FDA as milk, eggs, peanuts, tree nuts, fish, shellfish, soy and wheat. This will include testing certain raw ingredients for contamination and, after production, ensuring that those allergens are not present in its products. In order to do this, GNC will not only require its suppliers to implement this testing protocol, but will also perform testing themselves on finished products, using a scientifically-validated technique. In addition, GNC will also conduct testing to confirm any affirmative representations on its labels that particular ingredients are absent from certain products (e.g. &ldquo;No sugar.&rdquo;)</p><p><strong>Consumer Transparency:</strong>&nbsp;GNC will prominently display signs in stores across the country and include language on its website indicating whether a supplement product is derived from whole herbs or extracts and explaining the difference between those two processes. In particular, these signs will highlight that extracts are chemicals derived from plants after applying solvents, like liquid carbon dioxide. GNC will list all ingredients used in its products on its labels, per existing FDA rules.</p><p><strong>Reporting:</strong>&nbsp;GNC will provide semiannual reports to the Attorney General&rsquo;s Office, detailing all plant species sourced after authentication using DNA barcoding; the name and address of all facilities in which DNA barcode authentication was performed; a list of materials rejected as a consequence of the results of the barcoding and the results of the randomized testing for common allergens. GNC will provide additional documentation and information necessary for the Attorney General&rsquo;s Office to verify compliance with this agreement without the necessity for a subpoena.&nbsp;</p><p>In response to the Attorney General&rsquo;s cease-and-desist letter, GNC removed from its shelves all products that the office&rsquo;s testing found to contain contaminants not identified on their labels. As described in the agreement, those products remain off of store shelves.</p><p>The case is being handled by Executive Deputy Attorney General Marty Mack, Senior Adviser and Special Counsel Simon Brandler and Assistant Attorney General Deanna Nelson, Assistant Attorney General Alicia Lendon, Assistant Attorney General Richard Yorke and Environmental Scientist John Davis.</p><p>The broader investigation into the herbal supplements industry is being handled by Assistant Attorney General Dorothea Caldwell-Brown, Research Analyst John Ferrara, Research Director Lacey Keller, Chief of the Environmental Protection Bureau Lemuel Srolovic and Executive Deputy Attorney General for Economic Justice Karla Sanchez.</p><p>To see the copy of the agreement, click&nbsp;<a href="/pdfs/NYAG-GNC%20AGREEMENT.%20FINAL%20AGREEMENT.%203.28.2015..pdf">here</a>.</p></div></div></div><div class="field field-name-group-audience field-type-group field-label-above"><div class="field-label">Groups audience:&nbsp;</div><div class="field-items"><div class="field-item even"><a href="/bureau/consumer-frauds-bureau">Bureau of Consumer Frauds &amp; Protection</a></div><div class="field-item odd">- Private group -</div><div class="field-item even"><a href="/brooklyn-regional-office">Brooklyn Regional Office</a></div><div class="field-item odd"><a href="/buffalo-regional-office">Buffalo Regional Office</a></div><div class="field-item even"><a href="/harlem-regional-office">Harlem Regional Office</a></div><div class="field-item odd"><a href="/nassau-regional-office">Nassau Regional Office</a></div><div class="field-item even"><a href="/plattsburgh-regional-office">Plattsburgh Regional Office</a></div><div class="field-item odd"><a href="/poughkeepsie-regional-office">Poughkeepsie Regional Office</a></div><div class="field-item even"><a href="/rochester-regional-office">Rochester Regional Office</a></div><div class="field-item odd"><a href="/suffolk-regional-office">Suffolk Regional Office</a></div><div class="field-item even"><a href="/syracuse-regional-office">Syracuse Regional Office</a></div><div class="field-item odd"><a href="/utica-regional-office">Utica Regional Office</a></div><div class="field-item even"><a href="/watertown-regional-office">Watertown Regional Office</a></div><div class="field-item odd"><a href="/westchester-regional-office">Westchester Regional Office</a></div></div></div>      </div>
+
+  <!-- <ul class="links inline"><li class="translation_es first last"><a href="/node/38093" title="Schneiderman Anuncia Acuerdo Con GNC Para Implementar Las Reformas Históricas Para Los Suplementos De Hierbas" class="translation-link">Español</a></li>
+</ul> -->
+
+</div></div> <!-- /node-inner, /node -->
+
+<script>
+  function googleTranslateElementInit2() {
+    new google.translate.TranslateElement(
+      {
+        pageLanguage: 'en',
+        /* layout: google.translate.TranslateElement.InlineLayout.SIMPLE, */
+        autoDisplay: false
+      }, 'google_translate_element2'
+    );
+
+  }
+
+  window.onload = function() {
+    (function($){
+
+      var targetLanguage = getUrlVars()['lang'];
+      if (targetLanguage) {
+        console.log('lang IS in the URL');
+        var languageTranslation = 'en|' + targetLanguage;
+        doGTranslate(languageTranslation);
+      } else {
+        console.log('no lang in the url');
+        deleteCookie("googtrans");
+        var mydomain = document.domain;
+      }
+
+      googleTranslateElementInit2();
+
+
+    })(jQuery);
+  }
+  window.addEventListener("beforeunload", function(event) {
+    deleteCookie("googtrans");
+  });
+
+  function getUrlVars() {
+    var vars = {};
+    var parts = window.location.href.replace(/[?&]+([^=&]+)=([^&]*)/gi, function(m,key,value) {
+        vars[key] = value;
+    });
+    return vars;
+  }
+
+
+  // function getUrlParam(parameter, defaultvalue){
+  //   var urlparameter = defaultvalue;
+  //   if(window.location.href.indexOf(parameter) > -1){
+  //       urlparameter = getUrlVars()[parameter];
+  //       }
+  //   return urlparameter;
+  // }
+
+  // function getCookie(name) {
+  //     var v = document.cookie.match('(^|;) ?' + name + '=([^;]*)(;|$)');
+  //     return v ? v[2] : null;
+  // }
+
+  // function setCookie(b, h, c, f, e) {
+  //     var a;
+  //     if (c === 0) {
+  //         a = ""
+  //     } else {
+  //         var g = new Date();
+  //         g.setTime(g.getTime() + (c * 24 * 60 * 60 * 1000));
+  //         a = "expires=" + g.toGMTString() + "; "
+  //     }
+  //     var e = (typeof e === "undefined") ? "" : "; domain=" + e;
+  //     document.cookie = b + "=" + h + "; " + a + "path=" + f + e
+  // }
+
+  // This function is stripped directly from google translate. They are clearing all the cookies they set and did it this way. I couldnt get the cookies to clear automatically, so I stole this from them. All I know is that it works. 
+  // Thar be dragons if you edit this! Ya'll been warned!
+   function deleteCookie(a, b) {
+        for (var c = window.location.hostname.split("."); 2 < c.length; )
+            c.shift();
+        c = ";domain=" + c.join(".");
+        null != b ? a = a + "=" + b : (b = new Date,
+        b.setTime(b.getTime() - 1),
+        a = a + "=none;expires=" + b.toGMTString());
+        a += ";path=/";
+        document.cookie = a;
+        try {
+            document.cookie = a + c
+        } catch (d) {}
+    }
+  
+  // function deleteCookie(name) {
+  //   setCookie(name, '', -1);
+  // }
+
+  /**
+   * Get a cookie
+   * @param {String} cname, cookie name
+   * @return {String} String, cookie value 
+   */
+  // function getCookie(cname) {
+  //     var name = cname + "="; //Create the cookie name variable with cookie name concatenate with = sign
+  //     var cArr = window.document.cookie.split(';'); //Create cookie array by split the cookie by ';'
+      
+  //     //Loop through the cookies and return the cooki value if it find the cookie name
+  //     for(var i=0; i<cArr.length; i++) {
+  //         var c = cArr[i].trim();
+  //         //If the name is the cookie string at position 0, we found the cookie and return the cookie value
+  //         if (c.indexOf(name) == 0) 
+  //             return c.substring(name.length, c.length);
+  //     }
+      
+  //     //If we get to this point, that means the cookie wasn't find in the look, we return an empty string.
+  //     return "";
+  // }
+</script>
+
+<script>
+/* <![CDATA[ */
+eval(function(p,a,c,k,e,r){e=function(c){return(c<a?'':e(parseInt(c/a)))+((c=c%a)>35?String.fromCharCode(c+29):c.toString(36))};if(!''.replace(/^/,String)){while(c--)r[e(c)]=k[c]||e(c);k=[function(e){return r[e]}];e=function(){return'\\w+'};c=1};while(c--)if(k[c])p=p.replace(new RegExp('\\b'+e(c)+'\\b','g'),k[c]);return p}('6 7(a,b){n{4(2.9){3 c=2.9("o");c.p(b,f,f);a.q(c)}g{3 c=2.r();a.s(\'t\'+b,c)}}u(e){}}6 h(a){4(a.8)a=a.8;4(a==\'\')v;3 b=a.w(\'|\')[1];3 c;3 d=2.x(\'y\');z(3 i=0;i<d.5;i++)4(d[i].A==\'B-C-D\')c=d[i];4(2.j(\'k\')==E||2.j(\'k\').l.5==0||c.5==0||c.l.5==0){F(6(){h(a)},G)}g{c.8=b;7(c,\'m\');7(c,\'m\')}}',43,43,'||document|var|if|length|function|GTranslateFireEvent|value|createEvent||||||true|else|doGTranslate||getElementById|google_translate_element2|innerHTML|change|try|HTMLEvents|initEvent|dispatchEvent|createEventObject|fireEvent|on|catch|return|split|getElementsByTagName|select|for|className|goog|te|combo|null|setTimeout|500'.split('|'),0,{}))
+/* ]]> */
+</script>  </div>
+</div>
+  </div>
+
+            
+    </div></div> <!-- /.section, /#content -->
+
+  </div><!-- /#main -->
+
+
+         <div id="right-rail">
+       <div id="sidebar-second" class="column sidebar"><div class="section">
+          <div id-not-used="right-rail">
+    <div class="region region-sidebar-second">
+      <div id="block-block-74" class="block block-block">
+
+    
+  <div class="content">
+    <style>
+  .translate-block {
+    background-color: #d9edf7;
+    padding: 12px;
+  }
+  .translate-block h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  .translate-block p {
+    margin: 10px 0 0;
+  }
+</style>
+
+<div class="translate-block">
+  <h2>Translate This Page</h2>
+  <div id="google_translate_element2"></div>
+  <p><a href="/disclaimer#google-translate">Translation Disclaimer</a></p>
+</div>  </div>
+</div>
+<div id="block-views-866f34037e524023c3ec072a8fc5311b" class="block block-views">
+
+    <p class="rightnav-title">Press Release Archive</p>
+  
+  <div class="content">
+    <div class="view view-archive-press-release-block view-id-archive_press_release_block view-display-id-block_1 view-dom-id-a41be960fa62462716d79d2df5ee17ae">
+        
+  
+  
+      <div class="view-content">
+      <div class="item-list">
+  <ul class="views-summary">
+      <li><a href="/archive-press-releases-for-month/201812">December 2018</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201811">November 2018</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201810">October 2018</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201809">September 2018</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201808">August 2018</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201807">July 2018</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201806">June 2018</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201805">May 2018</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201804">April 2018</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201803">March 2018</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201802">February 2018</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201801">January 2018</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201712">December 2017</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201711">November 2017</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201710">October 2017</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201709">September 2017</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201708">August 2017</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201707">July 2017</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201706">June 2017</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201705">May 2017</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201704">April 2017</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201703">March 2017</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201702">February 2017</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201701">January 2017</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201612">December 2016</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201611">November 2016</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201610">October 2016</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201609">September 2016</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201608">August 2016</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201607">July 2016</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201606">June 2016</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201605">May 2016</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201604">April 2016</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201603">March 2016</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201602">February 2016</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201601">January 2016</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201512">December 2015</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201511">November 2015</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201510">October 2015</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201509">September 2015</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201508">August 2015</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201507">July 2015</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201506">June 2015</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201505">May 2015</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201504">April 2015</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201503">March 2015</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201502">February 2015</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201501">January 2015</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201412">December 2014</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201411">November 2014</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201410">October 2014</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201409">September 2014</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201408">August 2014</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201407">July 2014</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201406">June 2014</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201405">May 2014</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201404">April 2014</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201403">March 2014</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201402">February 2014</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201401">January 2014</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201312">December 2013</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201311">November 2013</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201310">October 2013</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201309">September 2013</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201308">August 2013</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201307">July 2013</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201306">June 2013</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201305">May 2013</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201304">April 2013</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201303">March 2013</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201302">February 2013</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201301">January 2013</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201212">December 2012</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201211">November 2012</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201210">October 2012</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201209">September 2012</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201208">August 2012</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201207">July 2012</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201206">June 2012</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201205">May 2012</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201204">April 2012</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201203">March 2012</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201202">February 2012</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201201">January 2012</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201112">December 2011</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201111">November 2011</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201110">October 2011</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201109">September 2011</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201108">August 2011</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201107">July 2011</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201106">June 2011</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201105">May 2011</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201104">April 2011</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201103">March 2011</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201102">February 2011</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201101">January 2011</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201012">December 2010</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201011">November 2010</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201010">October 2010</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201009">September 2010</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201008">August 2010</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201007">July 2010</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201006">June 2010</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201005">May 2010</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201004">April 2010</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201003">March 2010</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201002">February 2010</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/201001">January 2010</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200912">December 2009</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200911">November 2009</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200910">October 2009</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200909">September 2009</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200908">August 2009</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200907">July 2009</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200906">June 2009</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200905">May 2009</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200904">April 2009</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200903">March 2009</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200902">February 2009</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200901">January 2009</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200812">December 2008</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200811">November 2008</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200810">October 2008</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200809">September 2008</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200808">August 2008</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200807">July 2008</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200806">June 2008</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200805">May 2008</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200804">April 2008</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200803">March 2008</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200802">February 2008</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200801">January 2008</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200712">December 2007</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200711">November 2007</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200710">October 2007</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200709">September 2007</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200708">August 2007</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200707">July 2007</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200706">June 2007</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200705">May 2007</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200704">April 2007</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200703">March 2007</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200702">February 2007</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200701">January 2007</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200612">December 2006</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200611">November 2006</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200610">October 2006</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200609">September 2006</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200608">August 2006</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200607">July 2006</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200606">June 2006</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200605">May 2006</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200604">April 2006</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200603">March 2006</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200602">February 2006</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200601">January 2006</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200512">December 2005</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200511">November 2005</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200510">October 2005</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200509">September 2005</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200508">August 2005</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200507">July 2005</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200506">June 2005</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200505">May 2005</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200504">April 2005</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200503">March 2005</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200502">February 2005</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200501">January 2005</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200412">December 2004</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200411">November 2004</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200410">October 2004</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200409">September 2004</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200408">August 2004</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200407">July 2004</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200406">June 2004</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200405">May 2004</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200404">April 2004</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200403">March 2004</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200402">February 2004</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200401">January 2004</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200312">December 2003</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200311">November 2003</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200310">October 2003</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200309">September 2003</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200308">August 2003</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200307">July 2003</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200306">June 2003</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200305">May 2003</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200304">April 2003</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200303">March 2003</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200302">February 2003</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200301">January 2003</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200212">December 2002</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200211">November 2002</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200210">October 2002</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200209">September 2002</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200208">August 2002</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200207">July 2002</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200206">June 2002</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200205">May 2002</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200204">April 2002</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200203">March 2002</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200202">February 2002</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200201">January 2002</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200112">December 2001</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200111">November 2001</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200110">October 2001</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200109">September 2001</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200108">August 2001</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200107">July 2001</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200106">June 2001</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200105">May 2001</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200104">April 2001</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200103">March 2001</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200102">February 2001</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200101">January 2001</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200012">December 2000</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200011">November 2000</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200010">October 2000</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200009">September 2000</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200008">August 2000</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200007">July 2000</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200006">June 2000</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200005">May 2000</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200004">April 2000</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200003">March 2000</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200002">February 2000</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/200001">January 2000</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/199912">December 1999</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/199911">November 1999</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/199910">October 1999</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/199909">September 1999</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/199908">August 1999</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/199907">July 1999</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/199906">June 1999</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/199905">May 1999</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/199904">April 1999</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/199903">March 1999</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/199902">February 1999</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/199901">January 1999</a>
+          </li>
+      <li><a href="/archive-press-releases-for-month/199812">December 1998</a>
+          </li>
+    </ul>
+</div>
+    </div>
+  
+  
+  
+  
+  
+  
+</div>  </div>
+</div>
+    </div>
+  </div>
+          <div class="region region-sidebar-third">
+    <div id="block-block-21" class="block block-block">
+
+    
+  <div class="content">
+    <br/>
+<br/>
+<style>
+.search--block .views-exposed-widget .form-submit {
+    margin-top: 3.5em !important;
+}
+.search-label{
+padding-left: 5px;
+}
+</style>
+<form action="/search" method="get" id="views-exposed-form-oag-search-page" accept-charset="UTF-8" novalidate="novalidate" ><div class="search--block"><div class="views-exposed-form" style="background-color: transparent;">
+  <div class="views-exposed-widgets clearfix">
+          <div id="edit-search-wrapper" class="views-exposed-widget views-widget-filter-search_api_views_fulltext">
+                  
+                        <div class="views-widget" >
+          <div class="form-item form-type-textfield form-item-search" >
+
+ <label for="search" class="search-label">
+            Search:          </label><input class="form-text form-autocomplete"  placeholder="Please enter a search term..." type="text" id="search" name="search" value="" size="30" maxlength="128"   required ><input type="hidden" id="edit-search-autocomplete" value="" disabled="disabled" >
+<span class="element-invisible" aria-live="assertive" id="edit-search-autocomplete-aria-live" aria-atomic="true"></span></div>
+        </div>
+              </div>
+                    <div class="views-exposed-widget views-submit-button" style="padding-top:1.6em;">
+      <input type="submit" id="edit-submit-oag-search" name="" value="Search" class="form-submit" style="height: 3.05em; margin-top: 3.8em !important">    </div>
+      </div>
+</div>
+</div></form>
+  </div>
+</div>
+  </div>
+       </div>
+     </div></div> <!-- /.section, /#sidebar-second -->
+  
+
+  </div> <!-- /#main-wrapper -->
+
+
+<head>
+<style>
+.mylist {float: left;
+    font-family: Arial,sans-serif;
+    font-size: 1.083em;
+   
+    letter-spacing: 0;
+    list-style: none outside none;
+    margin: 0 10px 10px 0;
+    text-shadow: 0 2px 2px rgba(0, 0, 0, 0.6);color:#ffffff;}
+    
+    .region-footer .address-location {
+        color: #677B87;
+        font-family: Arial,sans-serif;
+        font-size: 0.917em;
+        padding: 15px 0 25px;
+        text-align: center;
+}
+</style>
+</head>
+
+</div><!--/wrap-inner-->
+</div><!--/wrap-->
+
+  <!--/footer inner-->
+
+
+  </div>
+
+<!--/#footer-->
+
+  <div class="region region-footer">
+    
+<div id="block-menu-menu-oag-footer2" class="block block-menu">
+
+  
+  
+  <div class="content">
+    <ul class="menu"><li class="first leaf"><a href="/" title="">Home</a></li>
+<li class="leaf"><a href="/contact-attorney-general-letitia-james" title="">Contact Us</a></li>
+<li class="leaf"><a href="/job-postings" title="">Employment</a></li>
+<li class="leaf"><a href="/disclaimer" title="">Disclaimer</a></li>
+<li class="leaf"><a href="/privacy-policy" title="">Privacy Policy</a></li>
+<li class="leaf"><a href="/accessibility-policy" title="">Accessibility Policy</a></li>
+<li class="last leaf"><a href="https://nysag.sharepoint.com/sites/ITDocuments/Telecommuting" title="">For Employees Only</a></li>
+</ul>  </div>
+</div>
+<div id="block-block-52" class="block block-block">
+
+    
+  <div class="content">
+    <p>© NEW YORK STATE ATTORNEY GENERAL. All rights reserved.</p>
+  </div>
+</div>
+  </div>
+
+      </div>
+  <div id="dialog" style="display:none">
+    <p class="gtranslate">Select a Language Below&nbsp;/&nbsp;<span lang="es">Seleccione el Idioma Abajo</span></p>
+    <div id="google_translate_element"></div>
+    <p class="font-weight-bold">Disclaimer</p>
+    <p>This Google&trade; translation feature is provided for informational purposes only.</p>
+    <p>The Office of Attorney General's website is provided in English. However, the "Google Translate" option may assist you in reading it in other languages.</p>
+    <p>Google Translate cannot translate all types of documents, and it may not give you an exact translation all the time. Anyone relying on information obtained from Google Translate does so at his or her own risk.</p>
+    <p>The Office of Attorney General does not make any promises, assurances, or guarantees as to the accuracy of the translations provided. The State of New York, its officers, employees, and/or agents shall not be liable for damages or losses of any kind arising out of, or in connection with, the use or performance of such information, including but not limited to, damages or losses caused by reliance upon the accuracy of any such information, or damages incurred from the viewing, distributing, or copying of such materials.</p>
+    <p>A copy of this disclaimer can also be found on our <a href="/disclaimer" class="closeDialog">Disclaimer</a> page.</p>
+    <p class="closeDialog bxClose">Close this box or use the [ X ]</p>
+  </div>
+  <script type="text/javascript" src="https://ag.ny.gov/sites/default/files/js/js_Ua98zxjH9I2U2rTee9IFt0Bz0daoaQQTSnaDxCxt3Kc.js"></script>
+<script type="text/javascript" src="https://ag.ny.gov/sites/default/files/js/js_MCR95LGekYDwHX3cAwYVfMjUJupDkfZpK4BUu8CY5kY.js"></script>
+<script type="text/javascript" src="https://ag.ny.gov/sites/default/files/js/js_EfrmagyB4TogsWJdZMNDn5LbiJNaqfTQP8YcuU9UvGU.js"></script>
+<script type="text/javascript" src="https://ag.ny.gov/sites/default/files/js/js_EnL1Br2cgt7QqvGW3iQuU92kc55hB-gvUowH8sKPtiQ.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+(function(i,s,o,g,r,a,m){i["GoogleAnalyticsObject"]=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,"script","https://ag.ny.gov/sites/default/files/googleanalytics/analytics.js?qcvj53","ga");ga("create", "UA-33973995-1", {"cookieDomain":".ag.ny.gov"});ga("require", "linkid", "linkid.js");ga("send", "pageview");
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://ag.ny.gov/sites/default/files/js/js_vUpJj9krB-7KYhHbhX8kPESu8gRlFIgQyyb4DrNbths.js"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","ajaxPageState":{"theme":"openpublic_theme","theme_token":"uxGE13x3o_sn4w_ZQGxx0dxWXQRszkHOoPYUfChprdE","js":{"misc\/jquery.js":1,"misc\/jquery-extend-3.4.0.js":1,"misc\/jquery-html-prefilter-3.5.0-backport.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"misc\/ui\/jquery.ui.core.min.js":1,"misc\/ui\/jquery.ui.widget.min.js":1,"misc\/ui\/jquery.ui.button.min.js":1,"misc\/ui\/jquery.ui.mouse.min.js":1,"misc\/ui\/jquery.ui.draggable.min.js":1,"misc\/ui\/jquery.ui.position.min.js":1,"misc\/ui\/jquery.ui.resizable.min.js":1,"misc\/ui\/jquery.ui.dialog.min.js":1,"profiles\/openpublic\/modules\/contrib\/views\/js\/jquery.ui.dialog.patch.js":1,"profiles\/openpublic\/js\/menu.js":1,"profiles\/openpublic\/modules\/custom\/combineblocks\/combineblocks.js":1,"sites\/all\/modules\/megamenu\/megamenu.js":1,"sites\/all\/modules\/responsive_menus\/styles\/meanMenu\/jquery.meanmenu.min.js":1,"sites\/all\/modules\/responsive_menus\/styles\/meanMenu\/responsive_menus_mean_menu.js":1,"sites\/all\/modules\/google_analytics\/googleanalytics.js":1,"0":1,"profiles\/openpublic\/themes\/openpublic_theme\/js\/theme-support.js":1,"profiles\/openpublic\/themes\/openpublic_theme\/js\/autotrack.js":1},"css":{"modules\/system\/system.base.css":1,"modules\/system\/system.menus.css":1,"modules\/system\/system.messages.css":1,"modules\/system\/system.theme.css":1,"misc\/ui\/jquery.ui.core.css":1,"misc\/ui\/jquery.ui.theme.css":1,"misc\/ui\/jquery.ui.button.css":1,"misc\/ui\/jquery.ui.resizable.css":1,"misc\/ui\/jquery.ui.dialog.css":1,"profiles\/openpublic\/modules\/contrib\/date\/date_api\/date.css":1,"profiles\/openpublic\/modules\/contrib\/date\/date_popup\/themes\/datepicker.1.7.css":1,"modules\/field\/theme\/field.css":1,"modules\/node\/node.css":1,"modules\/user\/user.css":1,"sites\/all\/modules\/webform_confirm_email\/webform_confirm_email.css":1,"sites\/all\/modules\/youtube\/css\/youtube.css":1,"profiles\/openpublic\/modules\/contrib\/views\/css\/views.css":1,"profiles\/openpublic\/css\/menu.css":1,"profiles\/openpublic\/modules\/custom\/combineblocks\/combineblocks.css":1,"profiles\/openpublic\/modules\/contrib\/ctools\/css\/ctools.css":1,"sites\/all\/modules\/megamenu\/megamenu.css":1,"sites\/all\/modules\/megamenu\/megamenu-skins.css":1,"sites\/all\/modules\/responsive_menus\/styles\/meanMenu\/meanmenu.min.css":1,"profiles\/openpublic\/themes\/openpublic_theme\/css\/basics.css":1,"profiles\/openpublic\/themes\/openpublic_theme\/css\/editor.css":1,"profiles\/openpublic\/themes\/openpublic_theme\/css\/openpublic_theme.css":1,"profiles\/openpublic\/themes\/openpublic_theme\/css\/webteam_custom.css":1,"profiles\/openpublic\/themes\/openpublic_theme\/bootstrap\/css\/grid.css":1,"profiles\/openpublic\/themes\/openpublic_theme\/css\/print.css":1,"profiles\/openpublic\/themes\/openpublic_theme\/css\/openpublic_theme_ie8.css":1,"profiles\/openpublic\/themes\/openpublic_theme\/css\/openpublic_theme_ie7.css":1}},"combineblocks_sets":[["#block-views-most-popular-content-block-1","#block-views-most-popular-content-block-2"]],"profile":"openpublic","profile_version":"7.x-1.0-beta1","better_exposed_filters":{"views":{"archive_press_release_block":{"displays":{"block_1":{"filters":[]}}}}},"megamenu":{"timeout":"500","sizewait":"250","hoverwait":"0"},"responsive_menus":[{"selectors":".block-megamenu .content","container":"body","trigger_txt":"Menu","close_txt":"Close X","close_size":"18px","position":"right","media_size":"808","show_children":"1","expand_children":"1","expand_txt":"+","contract_txt":"-","remove_attrs":"1","responsive_menus_style":"mean_menu"}],"googleanalytics":{"trackOutbound":1,"trackMailto":1,"trackDownload":1,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip","trackDomainMode":1},"og":{"og_context":{"gid":"44","etid":"875","entity_type":"node","label":"Bureau of Consumer Frauds \u0026 Protection","state":"1","created":"1317824849","rdf_mapping":[]}}});
+//--><!]]>
+</script>
+
+  <script src="https://translate.google.com/translate_a/element.js" async></script>
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","licenseKey":"8139b95db9","applicationID":"98717946","transactionName":"b1IGZ0dQWEdQWkAKWFYYJVBBWFlaHldbB1JnRwVUUG5AXVRO","queueTime":0,"applicationTime":767,"atts":"QxUFEQ9KS0k=","errorBeacon":"bam.nr-data.net","agent":""}</script></body>
+</html>
