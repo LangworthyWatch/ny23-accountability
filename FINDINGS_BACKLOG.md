@@ -1914,9 +1914,16 @@ Floor that day: he is recorded on all ten Sept 15 roll calls (4:46-5:27 PM and 9
 
 ## 2026-12-10: Eight official-page posts, Dec 3–10 (notes: research/sources/triage-2026-12-10/README.md)
 
-- **Permitting reform (BAAJA, P.L. 119-155): possible entry, likely MISSING CONTEXT.** "Democrats and Republicans worked together": House final vote 249–176 with Democrats 46–165 (roll 332). "Two of my bills included": his release names provisions (FLOWS Act secs. 2233–2234; Infrastructure Project Acceleration Act sec. 1105), not the bills whole. TODO: check those sections in the enrolled text, pull the Senate roll 270 party split, look for an independent cost estimate (the "$366/yr" figure is the White House's).
+- **Permitting reform (BAAJA, P.L. 119-155): DONE, published Dec 10 as MOSTLY TRUE (`2026-12-10-permitting-reform-two-bills`), HELD UP card made.** Original note: "Democrats and Republicans worked together": House final vote 249–176 with Democrats 46–165 (roll 332). "Two of my bills included": his release names provisions (FLOWS Act secs. 2233–2234; Infrastructure Project Acceleration Act sec. 1105), not the bills whole. TODO: check those sections in the enrolled text, pull the Senate roll 270 party split, look for an independent cost estimate (the "$366/yr" figure is the White House's).
 - **CR posts (Dec 10): no entry.** Roll 343 (Dec 9), 344–74, R 183–24, D 160–50, Langworthy Yea; consistent with his funding-vote record. Add roll 343 to `research/sources/shutdown-record-2026-11-28/README.md`.
 - **Ernie Davis grant ($291,351): credit-claiming tally.** The Appalachian Regional Commission awarded it (his Dec 7 release); he posted "helped secure" Dec 8. Lead: his record on ARC funding (not verified). Retry Fingerlakes1 (520) and WGRZ (403).
 - **COMPACT Act (H.R. 10522): add to beagle-posts tally.** 21 cosponsors (14 D, 7 R); no action since the Sept 21 referral to E&C.
 - **Medicaid work-requirement repost: no entry unless the statute check shows a gap.** Verify the parent-exemption age and the hours standard in P.L. 119-21 sec. 71119 against "do not have dependent children ... 20 hours."
 - **Rubio "Marxism" share: no entry** (opinion).
+
+## 2026-12-16: Five official-page posts, Dec 14–16 (notes: research/sources/triage-2026-12-16/README.md)
+
+- **Farm bill, "six of my bills" (H.R. 11270, roll 355, 376–43): HELD UP candidate.** All six named provisions found in the engrossed text (FEED, GRAPE broadened, MAPLE, SAP, CAREERS, Rural Telehealth). A seventh, unclaimed: Sec. 1202 dairy processing-cost reporting matches his H.R. 295. All 43 no votes were Republicans. Not law yet (Senate).
+- **Health package, "two of my signature bills" (H.R. 2290 via H.Res. 1697, roll 356, 358–6): possible entry, likely MOSTLY TRUE.** Biosimilars (H.R. 9661) = Sec. 602, fully in. CHECK Act (H.R. 9117): Sec. 703 covers the same idea in different text; CHECK's EOB and itemized-bill sections absent; Walberg presented the provision on the floor. TODO: find Sec. 703's source bill before drafting.
+- **Food drive posts (Response to Love Center, Buffalo's East Side): no standalone entry; roundup item possible.** The city of Buffalo is entirely in NY-26 (Census CD119 relationship file), so both posts are about an out-of-district appearance. The posts don't claim otherwise. State neutrally; no motive.
+

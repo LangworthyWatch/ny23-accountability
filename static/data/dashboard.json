@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-11",
-  "total": 191,
+  "generated": "2026-12-16",
+  "total": 192,
   "top_verdict": "MISSING CONTEXT",
   "verdicts": {
     "MISSING CONTEXT": 70,
     "MISLEADING": 39,
     "DOCUMENTED PATTERN": 36,
-    "MOSTLY TRUE": 14,
+    "MOSTLY TRUE": 15,
     "CONTRADICTION": 11,
     "FALSE": 10,
     "FALSE ATTRIBUTION": 4,
@@ -18,12 +18,12 @@
     {
       "label": "MISSING CONTEXT",
       "count": 70,
-      "pct": 36.6
+      "pct": 36.5
     },
     {
       "label": "MISLEADING",
       "count": 39,
-      "pct": 20.4
+      "pct": 20.3
     },
     {
       "label": "DOCUMENTED PATTERN",
@@ -32,13 +32,13 @@
     },
     {
       "label": "MOSTLY TRUE",
-      "count": 14,
-      "pct": 7.3
+      "count": 15,
+      "pct": 7.8
     },
     {
       "label": "CONTRADICTION",
       "count": 11,
-      "pct": 5.8
+      "pct": 5.7
     },
     {
       "label": "FALSE",
@@ -85,10 +85,10 @@
     "Accountability & Governance": 4,
     "Veterans": 4,
     "Infrastructure": 4,
+    "Legislative Record": 3,
     "Ethics": 3,
     "Environment": 3,
     "Elections": 2,
-    "Legislative Record": 2,
     "Public Safety": 2,
     "Labor": 2,
     "Housing": 2,
@@ -124,9 +124,16 @@
     "2026-09": 13,
     "2026-10": 16,
     "2026-11": 8,
-    "2026-12": 1
+    "2026-12": 2
   },
   "entries": [
+    {
+      "title": "'Six of My Bills' in the Farm Bill Holds Up. 'Two of My Signature Bills' in the Health Package Holds Up for One; the Other's Section Tracks a Different Member's Bill.",
+      "date": "2026-12-16",
+      "verdict": "MOSTLY TRUE",
+      "topic": "Legislative Record",
+      "url": "/fact-checks/2026-12-16-farm-bill-health-package-my-bills/"
+    },
     {
       "title": "'Two of My Bills Included' in the Permitting Law Holds Up. 'Democrats and Republicans Worked Together' Does Too, but Most Democrats in Each Chamber Voted No.",
       "date": "2026-12-10",
