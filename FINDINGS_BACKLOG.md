@@ -1927,3 +1927,10 @@ Floor that day: he is recorded on all ten Sept 15 roll calls (4:46-5:27 PM and 9
 - **Health package, "two of my signature bills" (H.R. 2290 via H.Res. 1697, roll 356, 358–6): possible entry, likely MOSTLY TRUE.** Biosimilars (H.R. 9661) = Sec. 602, fully in. CHECK Act (H.R. 9117): Sec. 703 covers the same idea in different text; CHECK's EOB and itemized-bill sections absent; Walberg presented the provision on the floor. TODO: find Sec. 703's source bill before drafting.
 - **Food drive posts (Response to Love Center, Buffalo's East Side): no standalone entry; roundup item possible.** The city of Buffalo is entirely in NY-26 (Census CD119 relationship file), so both posts are about an out-of-district appearance. The posts don't claim otherwise. State neutrally; no motive.
 
+
+## Dec 17, 2026 triage (4 posts; notes in `research/sources/triage-2026-12-17/README.md`)
+
+- **Mamdani "voted for a bill that would keep minors from prosecution"** (campaign page, ~Dec 15). Candidate entry, leaning MISLEADING. Mamdani voted Yes on and cosponsored Raise the Lower Age (S4051-A/A4982-A, 2021, 102-47), which set the floor at 12 with a homicide exception; the accused was 12, so it doesn't apply. Open: statute behind the 18-month cap; confirm which bill he means is our inference. Scope call needed (NYC mayor, campaign page).
+- **Mamdani "finally spoke days later"** after the Dec 8 rally (campaign page, ~Dec 11). Leaning MISSING CONTEXT: Mamdani's statements came Dec 2 and Dec 4, before the rally; the rally speech did omit Liang. Could combine with the item above in one entry.
+- **Rules ranking member** (official page, Dec 16). No entry. Release claims "only the third New Yorker" in Rules leadership: verify against the House historian's chairs list before using. Release quote says "my first two years" on Rules; he joined Jan 23, 2023. Roundup line possible.
+- **Dec 7 Liang condolence post.** Opinion; no entry.
