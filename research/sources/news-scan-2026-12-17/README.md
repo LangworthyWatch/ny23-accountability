@@ -23,3 +23,21 @@ Retained: `email-top-appointment.*` and `email-not-giving-up-ny.*` (Archive of P
 - Ranking members table (starts 1947; page marks the leadership list "incomplete"): the only New Yorkers are Solomon (1991-95) and Slaughter (2005-07, 2011-18). Lists Langworthy as "2027 Designate."
 - So adding post-1947 ranking members adds no new names; the count of distinct New Yorkers in chair or ranking roles is five before him. Pre-1947 ranking members are not listed anywhere we found.
 - Also lists Langworthy as chair of the Legislative and Budget Process subcommittee in the 119th Congress, and Joseph Morelle (D-N.Y.) as that subcommittee's chair in the 117th. If "Rules Committee leadership" were read to include subcommittee chairs, the count of New Yorkers only grows.
+
+## Second sweep, Dec 17, 2026 (votes/, releases/, fec/)
+
+### Votes, rolls 357-380 (Dec 14-17), Clerk XML in votes/
+- **Epstein Files Transparency Act II (H.R. 185, sponsor McGovern; Massie moved it):** he voted Yea on passage Dec 1 (roll 333, 419-4) and Yea to override the President's Dec 16 veto on Dec 17 (roll 379, 415-5). Update for the existing entries 2025-07-18-epstein-files-transparency (CONTRADICTION) and 2026-01-14-epstein-files-discharge-petition. No public statement from him found. In his favor; roundup item.
+- **NDAA FY2027 (H.R. 11244):** the rule (H.Res. 1699) failed 212-216 on Dec 15 (4 R no); he voted Aye. Suspension vote failed 205-216 on Dec 16; he voted Yea. Context for his new Rules role.
+- **Citizens-only voting constitutional amendment (H.J.Res. 152):** failed under suspension 250-173 (needed 2/3); he voted Yea. Watch for claims about noncitizen voting.
+- **Fuel Freedom Act (H.R. 11115):** failed 117-301; he voted Nay (97 R also Nay). Unexplained; check the bill before drawing anything.
+
+### Releases not yet checked (releases/)
+- Nov 19 NYISO / gas-ban release: already covered by 2026-11-19-nyiso-shortfall-gas-ban.
+- Nov 19-20 FEMA ($2.1M Dunkirk/Bath/Steuben; +$264,939.64 Canisteo): Stafford Act Sec. 406 reimbursements; fits the existing FEMA/credit-claiming entries. Release itself says FEMA covers 75%. Low priority.
+- Dec 7 ARC $291,351 Elmira (Ernie Davis Center) and Dec 11 ARC $280,160 Westfield: release credits the state's $7M+ BRICKS award fairly; Westfield's director credits him for unsticking a stalled application. Low priority; no claim to check.
+
+### FEC (fec/2054028.fec, post-general, Oct 15-Nov 23)
+- Receipts $145,709.14; disbursements $266,978.02; cash on hand $1,872,907.82; no debts.
+- Largest payees: Arena LLC $48,500; American Express $41,211.13; Capelianis Consulting $28,176.39; NY Republican Assembly Campaign Committee $20,000; David Collins Production $18,000; NRCC $15,250; Defending Main Street SuperPAC $15,000; Erie County Republican Committee $10,000.
+- No payment to Liberty Strategies in this report. One $1,000 "finance consulting" payment to an individual surnamed Baker at the campaign's own PO box; surname alone proves nothing; do not infer any relationship. Memo rows not excluded in the payee totals above beyond memo flag X; verify against OpenFEC before publishing any figure.

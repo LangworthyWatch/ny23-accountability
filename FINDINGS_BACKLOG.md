@@ -1943,3 +1943,8 @@ Floor that day: he is recorded on all ten Sept 15 roll calls (4:46-5:27 PM and 9
 
 ## Dec 17, 2026 press-release change check (`research/sources/site-changes-2026-12-17/FINDINGS.md`)
 - 448 releases compared, earliest archive vs live. Two substantive silent edits: Lawler quote on northern vs southern border apprehensions corrected within 10 days (June 2024); SHARE IT Act software spending cut from "$12 billion" to "$6 billion" ~3 months later (Nov 29, 2024 to Jan 1, 2025), plus an Atlassian quote edited to drop his name. Rest are typo/title fixes. Low priority; possible methodology note on silent corrections, not an entry.
+
+## Dec 17, 2026 second sweep (see `research/sources/news-scan-2026-12-17/README.md`)
+- **Epstein Files Transparency Act II:** voted Yea on passage (roll 333, Dec 1) and to override the veto (roll 379, Dec 17). Add a dated update to the two Epstein entries; IN HIS FAVOR roundup item.
+- **"First member in more than 160 years":** holds only if Speakers are excluded (Kaufman 1849, 3rd Congress; Keifer 1881, 3rd Congress, as Speaker). User chose not to update the entry (Dec 17).
+- **Citizens-only voting amendment (H.J.Res. 152):** voted Yea; failed. Watch for related claims.

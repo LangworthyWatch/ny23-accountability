@@ -394,3 +394,28 @@ On the Democratic side, Subramanyam and Walkinshaw attended 15 each, Khanna 12, 
 - His output: [press-release index](https://langworthy.house.gov/media/press-releases) as of November 15, 2026 ([archived](https://web.archive.org/web/20261115165118/https://langworthy.house.gov/media/press-releases))
 
 *Last updated: November 15, 2026*
+
+---
+
+## Update: December 17, 2026: He Voted for the Second Epstein Files Bill, Including the Veto Override
+
+The Epstein Files Transparency Act II (H.R. 185) passed the House on December 1, 2026, by 419 to 4, on a motion by Rep. Thomas Massie (R-Ky.) to suspend the rules. **He voted yes.** The Senate passed it by unanimous consent on December 2, and the President vetoed it on December 16. On December 17 the House voted 415 to 5 to pass the bill over the veto. **He voted yes again.** The Senate must also vote to override before the bill becomes law.
+
+| Vote | Date | Result | Langworthy |
+|---|---|---|---|
+| House passage (Roll 333) | Dec. 1, 2026 | 419 to 4 | Yes |
+| Veto override (Roll 379) | Dec. 17, 2026 | 415 to 5 | Yes |
+
+His office's press-release index, checked December 17, lists no release on the bill, the veto or the override vote. We did not review his Facebook pages for this update.
+
+This entry's verdict concerns his February 2026 constituent letter and his participation in the Oversight Committee's investigation; these votes do not change it. They do add to the record on the floor, where he has now voted yes on both Epstein files bills.
+
+**In plain language:** On the second Epstein files bill, he voted yes twice, including the vote to pass it over the President's veto.
+
+**Sources for this update** (Clerk roll-call XML and the bill's status file retained at `research/sources/news-scan-2026-12-17/votes/`):
+- House Clerk, [Roll Call 333](https://clerk.house.gov/Votes/2026333), December 1, 2026 ([archived](https://web.archive.org/web/20261217153625/https://clerk.house.gov/Votes/2026333))
+- House Clerk, [Roll Call 379](https://clerk.house.gov/Votes/2026379), December 17, 2026 ([archived](https://web.archive.org/web/20261217161226/https://clerk.house.gov/Votes/2026379))
+- Congress.gov, [H.R. 185 all actions](https://www.congress.gov/bill/119th-congress/house-bill/185/all-actions) ([archived](https://web.archive.org/web/20261217171710/https://www.congress.gov/bill/119th-congress/house-bill/185/all-actions))
+- His [press-release index](https://langworthy.house.gov/media/press-releases) as of December 17, 2026 ([archived](https://web.archive.org/web/20261217184120/https://langworthy.house.gov/media/press-releases))
+
+*Last updated: December 17, 2026*
