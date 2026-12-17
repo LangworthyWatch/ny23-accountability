@@ -1934,3 +1934,9 @@ Floor that day: he is recorded on all ten Sept 15 roll calls (4:46-5:27 PM and 9
 - **Mamdani "finally spoke days later"** after the Dec 8 rally (campaign page, ~Dec 11). Leaning MISSING CONTEXT: Mamdani's statements came Dec 2 and Dec 4, before the rally; the rally speech did omit Liang. Could combine with the item above in one entry.
 - **Rules ranking member** (official page, Dec 16). No entry. Release claims "only the third New Yorker" in Rules leadership: verify against the House historian's chairs list before using. Release quote says "my first two years" on Rules; he joined Jan 23, 2023. Roundup line possible.
 - **Dec 7 Liang condolence post.** Opinion; no entry.
+
+## Dec 17, 2026 news scan (notes in `research/sources/news-scan-2026-12-17/README.md`)
+
+- **"Only the third New Yorker to serve in Rules Committee leadership"** (Dec 16 release, repeated by the Observer). Biographical Directory shows Snell, O'Connor and Delaney also chaired Rules, so at least five New Yorkers before him. Leaning FALSE; short entry or roundup item. Ask his office for the basis first.
+- **"First member in more than 160 years"** to reach Rules leadership so early: unchecked.
+- **Press releases blocked to the public** (from the site-change check): the Nov 19, 2025 Energy Choice Act release and the Dec 21, 2023 natural-gas letter release now return 403; both archived. Don't infer why.

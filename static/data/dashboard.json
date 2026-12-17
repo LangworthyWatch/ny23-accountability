@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-16",
-  "total": 193,
+  "generated": "2026-12-17",
+  "total": 194,
   "top_verdict": "MISSING CONTEXT",
   "verdicts": {
     "MISSING CONTEXT": 70,
     "MISLEADING": 40,
     "DOCUMENTED PATTERN": 36,
     "MOSTLY TRUE": 15,
+    "FALSE": 11,
     "CONTRADICTION": 11,
-    "FALSE": 10,
     "FALSE ATTRIBUTION": 4,
     "DEFLECTION": 4,
     "MOSTLY FALSE": 2,
@@ -18,32 +18,32 @@
     {
       "label": "MISSING CONTEXT",
       "count": 70,
-      "pct": 36.3
+      "pct": 36.1
     },
     {
       "label": "MISLEADING",
       "count": 40,
-      "pct": 20.7
+      "pct": 20.6
     },
     {
       "label": "DOCUMENTED PATTERN",
       "count": 36,
-      "pct": 18.7
+      "pct": 18.6
     },
     {
       "label": "MOSTLY TRUE",
       "count": 15,
-      "pct": 7.8
+      "pct": 7.7
+    },
+    {
+      "label": "FALSE",
+      "count": 11,
+      "pct": 5.7
     },
     {
       "label": "CONTRADICTION",
       "count": 11,
       "pct": 5.7
-    },
-    {
-      "label": "FALSE",
-      "count": 10,
-      "pct": 5.2
     },
     {
       "label": "FALSE ATTRIBUTION",
@@ -69,7 +69,7 @@
   "by_topic": {
     "Healthcare": 24,
     "Economy": 18,
-    "Government Operations": 16,
+    "Government Operations": 17,
     "Campaign Finance": 13,
     "Immigration": 10,
     "Other": 10,
@@ -124,9 +124,16 @@
     "2026-09": 13,
     "2026-10": 16,
     "2026-11": 8,
-    "2026-12": 3
+    "2026-12": 4
   },
   "entries": [
+    {
+      "title": "His Office Said He'd Be 'Only the Third New Yorker' to Lead the Rules Committee, and Local News Repeated It. The Committee's Own History Lists Five Before Him.",
+      "date": "2026-12-17",
+      "verdict": "FALSE",
+      "topic": "Government Operations",
+      "url": "/fact-checks/2026-12-17-rules-committee-third-new-yorker/"
+    },
     {
       "title": "'Six of My Bills' in the Farm Bill Holds Up. 'Two of My Signature Bills' in the Health Package Holds Up for One; the Other's Section Tracks a Different Member's Bill.",
       "date": "2026-12-16",
