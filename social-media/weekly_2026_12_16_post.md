@@ -1,4 +1,4 @@
-# DRAFT Dec 16, 2026 (weekly roundup, Nov 28 to Dec 16; entries 2026-12-16-farm-bill-health-package-my-bills and 2026-12-10-permitting-reform-two-bills)
+# POSTED Dec 17, 2026 (weekly roundup, Nov 28 to Dec 16; entries 2026-12-16-farm-bill-health-package-my-bills and 2026-12-10-permitting-reform-two-bills)
 # Card: weekly_2026_12_16_card.png (create_weekly_2026_12_16_card.py, v2 template C)
 
 Rep. Langworthy says the new health care package includes two of his signature bills. One is in it. The section credited to the other mostly follows a different congressman's bill. Our roundup, November 28 to December 16:
