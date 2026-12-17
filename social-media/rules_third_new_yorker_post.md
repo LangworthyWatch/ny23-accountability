@@ -1,4 +1,4 @@
-# DRAFT Dec 17, 2026 (card: rules_third_new_yorker_card.png; entry: 2026-12-17-rules-committee-third-new-yorker, FALSE)
+# POSTED Dec 17, 2026 (card: rules_third_new_yorker_card.png; entry: 2026-12-17-rules-committee-third-new-yorker, FALSE)
 
 Rep. Langworthy's office says he'll be "only the third New Yorker" to serve in Rules Committee leadership. The committee's own history page lists five New Yorkers who chaired it before him.
 
