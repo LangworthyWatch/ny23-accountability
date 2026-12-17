@@ -1,4 +1,4 @@
-# DRAFT Dec 16, 2026 (entry 2026-12-16-mamdani-minors-bill-jacky-liang, MISLEADING)
+# POSTED Dec 17, 2026 (entry 2026-12-16-mamdani-minors-bill-jacky-liang, MISLEADING)
 # Card: mamdani_minors_bill_card.png (create_mamdani_minors_bill_card.py, v2 parts, age-bar version). Bill claim only; the "finally spoke days later" timeline claim goes in the next roundup. Both posts are on the campaign page. Do not name the minors charged; no one has been convicted.
 
 Jacky Liang, a 42-year-old chef, was beaten on the subway on his way home from work on November 25 and died nine days later.
